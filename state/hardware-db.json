@@ -333,7 +333,7 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-11-29",
       "notes": [
         {
           "date": "2026-11-19",
@@ -470,7 +470,7 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-11-29",
       "notes": [
         {
           "date": "2026-11-20",
@@ -511,7 +511,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-11-29",
       "notes": [
         {
           "date": "2026-11-20",
@@ -551,7 +551,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-11-29",
       "notes": [
         {
           "date": "2026-11-20",
@@ -1770,7 +1770,9 @@
       ],
       "bootloader": "Rootable over USB via i.MX ROM recovery mode (unfr0zen)",
       "secure_boot": "Some secure-boot revisions refused by unfr0zen app",
-      "alt_firmware": "unfr0zen (nestlocal: MQTT, Matter Wi-Fi/Thread, Zigbee); Fledge (HA on screen)",
+      "alt_firmware": [
+        "unfr0zen (nestlocal: MQTT, Matter Wi-Fi/Thread, Zigbee); Fledge (HA on screen)"
+      ],
       "power": "24V HVAC / backplate",
       "evidence": "experimental",
       "india_price": {
@@ -1807,7 +1809,9 @@
       ],
       "bootloader": "OMAP boot ROM USB (DFU)",
       "secure_boot": "none known",
-      "alt_firmware": "unfr0zen; Fledge (MQTT tested); NoLongerEvil",
+      "alt_firmware": [
+        "unfr0zen; Fledge (MQTT tested); NoLongerEvil"
+      ],
       "power": "24V HVAC",
       "evidence": "experimental",
       "india_price": {
@@ -1844,7 +1848,9 @@
       ],
       "bootloader": "n/a (no firmware change; plug-in module)",
       "secure_boot": "n/a",
-      "alt_firmware": "bluestar-ac-esphome (ESP32-C3 ESPHome)",
+      "alt_firmware": [
+        "bluestar-ac-esphome (ESP32-C3 ESPHome)"
+      ],
       "power": "mains",
       "evidence": "proven",
       "india_price": {
@@ -1882,7 +1888,9 @@
       ],
       "bootloader": "PY32 flashable via 2 soldered wires, then OTA over Zigbee",
       "secure_boot": "none",
-      "alt_firmware": "Open Dimmer (PY32); tuya-zigbee-switch fork (Zigbee side)",
+      "alt_firmware": [
+        "Open Dimmer (PY32); tuya-zigbee-switch fork (Zigbee side)"
+      ],
       "power": "mains 230V/50Hz",
       "evidence": "proven",
       "india_price": {
@@ -1920,7 +1928,9 @@
       ],
       "bootloader": "Debug-locked; device erase unlocks (factory fw lost)",
       "secure_boot": "debug lock",
-      "alt_firmware": "hacking-imagotags firmware",
+      "alt_firmware": [
+        "hacking-imagotags firmware"
+      ],
       "power": "3.3V rail, no battery",
       "evidence": "experimental",
       "india_price": {
@@ -1957,7 +1967,9 @@
       ],
       "bootloader": "Locked; SWD unlock erases factory fw (no backup)",
       "secure_boot": "debug lock",
-      "alt_firmware": "pin16 (Web Bluetooth slideshow, OTA)",
+      "alt_firmware": [
+        "pin16 (Web Bluetooth slideshow, OTA)"
+      ],
       "power": "CR2450",
       "evidence": "experimental",
       "india_price": {
@@ -1994,7 +2006,9 @@
       ],
       "bootloader": "Flashable with programmer",
       "secure_boot": "none",
-      "alt_firmware": "OpenEPaperLink; openESL",
+      "alt_firmware": [
+        "OpenEPaperLink; openESL"
+      ],
       "power": "coin cell",
       "evidence": "proven",
       "india_price": {
@@ -2032,7 +2046,9 @@
       ],
       "bootloader": "Flashable to Thingino",
       "secure_boot": "none known on T31",
-      "alt_firmware": "Thingino; thingino-ai detectors",
+      "alt_firmware": [
+        "Thingino; thingino-ai detectors"
+      ],
       "power": "5V USB",
       "evidence": "experimental",
       "india_price": {
@@ -2067,7 +2083,9 @@
       "interfaces": [],
       "bootloader": "n/a (no reflash)",
       "secure_boot": "cert checking may tighten in future firmware",
-      "alt_firmware": "qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA)",
+      "alt_firmware": [
+        "qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA)"
+      ],
       "power": "mains",
       "evidence": "experimental",
       "india_price": {
@@ -2105,7 +2123,9 @@
       ],
       "bootloader": "UART download mode via test pads",
       "secure_boot": "none noted",
-      "alt_firmware": "meross-mss110-fw (LibreTiny)",
+      "alt_firmware": [
+        "meross-mss110-fw (LibreTiny)"
+      ],
       "power": "mains",
       "evidence": "proven",
       "india_price": {
@@ -2142,7 +2162,9 @@
       ],
       "bootloader": "Linux with open ADB",
       "secure_boot": "n/a",
-      "alt_firmware": "ha-aciq-thermostat (local API pushed via ADB)",
+      "alt_firmware": [
+        "ha-aciq-thermostat (local API pushed via ADB)"
+      ],
       "power": "24V HVAC",
       "evidence": "proven",
       "india_price": {
@@ -2177,7 +2199,9 @@
       "interfaces": [],
       "bootloader": "n/a",
       "secure_boot": "n/a",
-      "alt_firmware": "ha-local-babyphone (local video/audio)",
+      "alt_firmware": [
+        "ha-local-babyphone (local video/audio)"
+      ],
       "power": "mains",
       "evidence": "experimental",
       "india_price": {
@@ -2214,7 +2238,9 @@
       ],
       "bootloader": "ESP32 serial flash",
       "secure_boot": "unknown",
-      "alt_firmware": "levoit-matter (untested on hardware)",
+      "alt_firmware": [
+        "levoit-matter (untested on hardware)"
+      ],
       "power": "mains",
       "evidence": "theoretical",
       "india_price": {
@@ -2249,7 +2275,9 @@
       "interfaces": [],
       "bootloader": "n/a",
       "secure_boot": "n/a",
-      "alt_firmware": "sharkboard (read-only console, 3 captured frames)",
+      "alt_firmware": [
+        "sharkboard (read-only console, 3 captured frames)"
+      ],
       "power": "battery",
       "evidence": "experimental",
       "india_price": {
@@ -2998,7 +3026,9 @@
       ],
       "bootloader": "Not touched; root via LAN",
       "secure_boot": "A/B slots; read-only squashfs rootfs",
-      "alt_firmware": "ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map)",
+      "alt_firmware": [
+        "ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map)"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3036,7 +3066,9 @@
       ],
       "bootloader": "U-Boot bootdelay=0, Ctrl-C at power-on",
       "secure_boot": "Not reported",
-      "alt_firmware": "Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0",
+      "alt_firmware": [
+        "Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3073,7 +3105,9 @@
       ],
       "bootloader": "Not reported",
       "secure_boot": "mTLS with client cert extracted from app APK",
-      "alt_firmware": "project_loona SDK; loona-cloud self-hosted cloud (alpha)",
+      "alt_firmware": [
+        "project_loona SDK; loona-cloud self-hosted cloud (alpha)"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3110,7 +3144,9 @@
       ],
       "bootloader": "Not reported",
       "secure_boot": "Endpoints compiled into firmware; 803 honors disable_verify",
-      "alt_firmware": "OpenMoxie (jbeghtol); moxie-robot-saver (clean-room backend + simulator)",
+      "alt_firmware": [
+        "OpenMoxie (jbeghtol); moxie-robot-saver (clean-room backend + simulator)"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3147,7 +3183,9 @@
       ],
       "bootloader": "RCM/device patch path; OOBE OTA path under test",
       "secure_boot": "Historical *.jibo.com cert chain accepted with 2017-era NTP time (candidate path)",
-      "alt_firmware": "OpenJibo cloud (runtime preview); 5x1 public server (BEefy)",
+      "alt_firmware": [
+        "OpenJibo cloud (runtime preview); 5x1 public server (BEefy)"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3184,7 +3222,9 @@
       ],
       "bootloader": "Not reported",
       "secure_boot": "",
-      "alt_firmware": "PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd",
+      "alt_firmware": [
+        "PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3222,7 +3262,9 @@
       ],
       "bootloader": "Unlockable via community (wire-pod / WireOS)",
       "secure_boot": "",
-      "alt_firmware": "wire-pod; WireOS; MBot (PC-hosted mind, raw 4-mic audio shim)",
+      "alt_firmware": [
+        "wire-pod; WireOS; MBot (PC-hosted mind, raw 4-mic audio shim)"
+      ],
       "power": "",
       "evidence": "proven",
       "india_price": {
@@ -3260,7 +3302,9 @@
       ],
       "bootloader": "Retained OEM bootloader; app at +0xA000",
       "secure_boot": "None reported",
-      "alt_firmware": "BoB patched mower firmware + ESP32-CAM dashboard",
+      "alt_firmware": [
+        "BoB patched mower firmware + ESP32-CAM dashboard"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3297,7 +3341,9 @@
       ],
       "bootloader": "SWD dump/restore works",
       "secure_boot": "None reported",
-      "alt_firmware": "mower-stock-reverse (decompiled; custom chip1 firmware boots but wheels never spun)",
+      "alt_firmware": [
+        "mower-stock-reverse (decompiled; custom chip1 firmware boots but wheels never spun)"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3334,7 +3380,9 @@
       ],
       "bootloader": "Not touched",
       "secure_boot": "",
-      "alt_firmware": "DumbyLuba (BLE control via on-robot phone/ESP32 gateway)",
+      "alt_firmware": [
+        "DumbyLuba (BLE control via on-robot phone/ESP32 gateway)"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3372,7 +3420,9 @@
       ],
       "bootloader": "STM32 reflash of stock board",
       "secure_boot": "",
-      "alt_firmware": "MowgliNext v1.7.0 (ROS 2 Lyrical, Nav2, GTSAM, LiDAR)",
+      "alt_firmware": [
+        "MowgliNext v1.7.0 (ROS 2 Lyrical, Nav2, GTSAM, LiDAR)"
+      ],
       "power": "",
       "evidence": "proven",
       "india_price": {
@@ -3409,7 +3459,9 @@
       ],
       "bootloader": "Not touched",
       "secure_boot": "",
-      "alt_firmware": "rcn1-joystick (Linux uinput gamepad); dji-fcc-esp32",
+      "alt_firmware": [
+        "rcn1-joystick (Linux uinput gamepad); dji-fcc-esp32"
+      ],
       "power": "",
       "evidence": "experimental",
       "india_price": {
@@ -3446,7 +3498,9 @@
       ],
       "bootloader": "Not touched",
       "secure_boot": "",
-      "alt_firmware": "neo2-open-research (receive-only USB telemetry viewer)",
+      "alt_firmware": [
+        "neo2-open-research (receive-only USB telemetry viewer)"
+      ],
       "power": "",
       "evidence": "theoretical",
       "india_price": {
@@ -3464,6 +3518,649 @@
         {
           "date": "2026-11-26",
           "text": "Receive-only research; WebRTC camera preview verified in a separate fork; no flight SDK or replacement firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-kodak-charmera-jh5408",
+      "name": "Kodak Charmera keychain camera",
+      "maker": "Kodak (licensed)",
+      "model": "Charmera",
+      "revision": "JH5408 / sensor OV9732 or SP140A",
+      "sector": "G",
+      "soc": "not verified (two sensor builds: OV9732, SP140A)",
+      "ram": "",
+      "storage": "2 MB SPI NOR + microSD",
+      "connectivity": "none (USB-C)",
+      "interfaces": [
+        "USB-C",
+        "SPI flash (needs soldered wires)"
+      ],
+      "bootloader": "SD-card updater accepts modified images; no signature reported",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "charmera-film-mods (HACK.BIN loader, 12 film looks)",
+        "charmera-toolkit (CFW builder + Android app)",
+        "keychain-camera-plus (UVC webcam toolkit)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Three independent CFW projects Oct-Nov 2026; film-mods tested on one camera (fw 202505201029); toolkit warns the two sensor builds need different firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-opal-c1",
+      "name": "Opal C1 4K webcam",
+      "maker": "Opal",
+      "model": "C1",
+      "revision": "fw 4.10, bootloader 0.0.29",
+      "sector": "G",
+      "soc": "Intel Movidius Myriad X (Luxonis DepthAI)",
+      "ram": "",
+      "storage": "32 MB NOR",
+      "connectivity": "USB (UVC, UAC2, XLink bulk)",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Luxonis bootloader; flash backup/update via XLink per opal-c1-revive",
+      "secure_boot": "not reported",
+      "alt_firmware": [
+        "opal-c1-revive (macOS control app, flash backup/update)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Myriad X VPU inside a webcam runs a DepthAI pipeline incl. face-detection network; writing firmware from scratch not realistic (proprietary SDK), but pipeline is replaceable per README."
+        }
+      ]
+    },
+    {
+      "id": "dev-r36s-clone-v27-hichip-e3100",
+      "name": "R36S V2.7 clone handheld (HiChip E3100)",
+      "maker": "unbranded",
+      "model": "R36S clone",
+      "revision": "V2.7, board HC16E3100V20",
+      "sector": "G",
+      "soc": "HiChip E3100 (MIPS 74Kc, MIPS32r2 + FPU)",
+      "ram": "256 MB DDR3 (stock Linux sees ~42 MB)",
+      "storage": "512 KB NOR + microSD",
+      "connectivity": "Wi-Fi/BT via NZEUS (adapter details not verified)",
+      "interfaces": [
+        "UART debug pads",
+        "mini-HDMI",
+        "USB"
+      ],
+      "bootloader": "Factory bootloader loads ChaCha20-wrapped uImage from SD; no signature check found",
+      "secure_boot": "none (per NZEUS write-up)",
+      "alt_firmware": [
+        "NZEUS Deck (Linux 7.2 + Debian 12, SD-only install)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "NZEUS write-up (Oct 2026) says Claude helped write much of the code; NOR never written; uninstall restores stock. Most R36S units are Rockchip and NOT this board."
+        }
+      ]
+    },
+    {
+      "id": "dev-anbernic-rg-ds",
+      "name": "Anbernic RG DS",
+      "maker": "Anbernic",
+      "model": "RG DS",
+      "revision": "",
+      "sector": "G",
+      "soc": "Rockchip RK3568 (4x A55, Mali-G52)",
+      "ram": "3 GB",
+      "storage": "32 GB eMMC + microSD",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "2x MIPI-DSI touch panels",
+        "microSD",
+        "USB-C"
+      ],
+      "bootloader": "Boots from microSD",
+      "secure_boot": "not reported",
+      "alt_firmware": [
+        "DuoDeck (alpha, Arch ARM + arm64 Steam, build-it-yourself)",
+        "ROCKNIX"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "DuoDeck: Steam Big Picture top screen, Proton 11 ARM64 + FEX; no release image yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-anbernic-rg-ds-plus",
+      "name": "Anbernic RG DS+",
+      "maker": "Anbernic",
+      "model": "RG DS+",
+      "revision": "",
+      "sector": "G",
+      "soc": "Rockchip RK3568",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "2 screens",
+        "microSD"
+      ],
+      "bootloader": "Mainline U-Boot v2026.10 via nibOS",
+      "secure_boot": "not reported",
+      "alt_firmware": [
+        "nibOS (mainline Linux 7.3.6, Arch ARM, A/B updates)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "nibOS claims all board hardware works incl. deep sleep; single-developer project with AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "dev-creality-nebula-pad-x2000e",
+      "name": "Creality Nebula Pad / K1 mainboard (Ingenic X2000E)",
+      "maker": "Creality",
+      "model": "Nebula Pad (also Ender-3 V3 KE, CR-10 SE, Ender-5 Max, K1 family)",
+      "revision": "K1 boards CR4CU220812S10/S11/S12",
+      "sector": "G",
+      "soc": "Ingenic X2000E (XBurst2, MIPS32r5)",
+      "ram": "not verified",
+      "storage": "eMMC 7457 MiB",
+      "connectivity": "Wi-Fi (Broadcom dhd)",
+      "interfaces": [
+        "USB",
+        "I2C touch (NS2009)",
+        "serial console"
+      ],
+      "bootloader": "Stock Linux 4.4.94; nocry loader runs from RAM, refuses eFuse/secure-boot commands",
+      "secure_boot": "not enabled per nocry design notes",
+      "alt_firmware": [
+        "nocry (rescue/backup/firmware install)",
+        "nocry-vm (QEMU machine model)",
+        "NebulaOS / SimpleAF (third-party, not verified today)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "nocry tested on retail Nebula Pad; K1 firmware install tested only on image copies. nocry-vm boots stock KE fw 1.1.0.12 to Klipper 'Printer is ready' with emulated mainboard (2026-11-28)."
+        }
+      ]
+    },
+    {
+      "id": "dev-ivi-3d-printer-beta",
+      "name": "IVI 3D modular printer (Kickstarter beta)",
+      "maker": "IVI (defunct)",
+      "model": "IVI 3D Printer",
+      "revision": "beta, board A33_407MB_200916",
+      "sector": "G",
+      "soc": "Allwinner A33 + STM32F407VET6 (Marlin) + GD32E230",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB-C serial to STM32",
+        "A33 UART",
+        "CAN tool heads"
+      ],
+      "bootloader": "STM32 RDP level 0 (fully dumpable)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "ivibridge 0.1.26-a33 (OctoPrint-compatible API on printer)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Company defunct, pledges undelivered; tiny install base. Interesting as reference for delta + CAN tool heads."
+        }
+      ]
+    },
+    {
+      "id": "dev-pfu-scansnap-ix1500",
+      "name": "PFU / Fujitsu ScanSnap iX1500 (and iX500)",
+      "maker": "PFU (Fujitsu)",
+      "model": "ScanSnap iX1500 / iX500",
+      "revision": "",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, USB",
+      "interfaces": [
+        "USB",
+        "Wi-Fi"
+      ],
+      "bootloader": "not touched (protocol-level project)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Protocol client; no firmware changes. Makes the scanner driverless for macOS Image Capture."
+        }
+      ]
+    },
+    {
+      "id": "dev-kodak-i2600",
+      "name": "Kodak (Alaris) i2600 document scanner",
+      "maker": "Kodak Alaris",
+      "model": "i2600 (i2000 family)",
+      "revision": "USB 040a:601d",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a (driver project)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "sane-kodak-i2000 (native SANE backend, paperless-ngx button daemon)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Vendor Linux driver last released Dec 2016; new driver still loads vendor firmware blob at run time."
+        }
+      ]
+    },
+    {
+      "id": "dev-epson-xp442",
+      "name": "Epson Expression Home XP-442",
+      "maker": "Epson",
+      "model": "XP-442",
+      "revision": "",
+      "sector": "G",
+      "soc": "Epson SoC09S (ARM1136JF-S T-Kernel RTOS + ARM926EJ-S Linux 3.14.79)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "SPI LCD (ILI9325)"
+      ],
+      "bootloader": "not reported",
+      "secure_boot": "not reported",
+      "alt_firmware": [
+        "epson-printer-re (firmware analysis only)"
+      ],
+      "power": "",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Firmware structure documented with Claude's help; no custom firmware yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-godox-c100",
+      "name": "Godox C100 card camera",
+      "maker": "Godox",
+      "model": "C100",
+      "revision": "fw V1.1.6",
+      "sector": "G",
+      "soc": "GP22B (ARM926, FreeRTOS) per community, not verified today",
+      "ram": "",
+      "storage": "NOR flash",
+      "connectivity": "",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "Updater checks only size + first 4 bytes; no signature",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "godox-c100-mods (UVC webcam 1080p ~27 fps, CMD.TXT)",
+        "godox_c100_custom_firmware",
+        "Godox-C100-GHDK"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Unencrypted stock firmware patched and installed through the official updater."
+        }
+      ]
+    },
+    {
+      "id": "dev-olympus-omd-em5-mk1",
+      "name": "Olympus OM-D E-M5 (Mark I, 2012)",
+      "maker": "Olympus",
+      "model": "OM-D E-M5",
+      "revision": "Mark I, fw 2.3",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "SD",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "Patched Olympus fw 2.3 installed from card, then updated over USB",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "Mark One (usb-tools + webcam firmware, macOS camera extension)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "1080p30 H.264 live stream pulled from camera memory, ~200 ms latency; macOS only."
+        }
+      ]
+    },
+    {
+      "id": "dev-crosstour-ct9500",
+      "name": "Crosstour CT9500 action camera",
+      "maker": "Crosstour",
+      "model": "CT9500",
+      "revision": "fw V4.1.0.2-A",
+      "sector": "G",
+      "soc": "HiSilicon Hi3559V200",
+      "ram": "",
+      "storage": "microSD",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "u-boot untouched; patched update packages via SD or OTA",
+      "secure_boot": "not reported",
+      "alt_firmware": [
+        "crosstour-ct9500 CFW mod (UVC up to 4K30, home Wi-Fi client, web UI port 8081)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Single-commit repo (2026-11-15), German docs, needs user-supplied stock firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-creality-cr-scan-ferret-pro",
+      "name": "Creality CR-Scan Ferret Pro 3D scanner",
+      "maker": "Creality",
+      "model": "CR-Scan Ferret Pro",
+      "revision": "",
+      "sector": "G",
+      "soc": "not verified (Orbbec-based per CR-BYOB disclaimer)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "triBUUTSCAN (Linux live scanning over USB)",
+        "CR-BYOB (Android phone as Scan Bridge, for Creality scanners)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Linux-native scanning without Wine; early but produces meshes."
+        }
+      ]
+    },
+    {
+      "id": "dev-rayneo-io",
+      "name": "RayNeo iO smart glasses",
+      "maker": "RayNeo (TCL)",
+      "model": "iO",
+      "revision": "",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Bluetooth",
+      "interfaces": [
+        "Bluetooth"
+      ],
+      "bootloader": "stock firmware, not modified",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "rayneo-io-hud (reverse-engineered BT transport, Android companion + gateway)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "540x220 monochrome green waveguide; HUD for coding agents and chats."
+        }
+      ]
+    },
+    {
+      "id": "dev-creality-spacepix4-db05",
+      "name": "Creality SpacePi X4 filament dryer",
+      "maker": "Creality",
+      "model": "SpacePi X4",
+      "revision": "DB-05",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "microSD"
+      ],
+      "bootloader": "SD-card flashing of .lcd firmware, reversible",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "SpacePiX4_cfw 3.0.1_0 (LLM-led RE)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-11-29"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "CFW raises heater limits; author warns testing is unfinished. Not recommended (fire risk)."
         }
       ]
     }
@@ -3665,7 +4362,7 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-11-29",
       "notes": [
         {
           "date": "2026-11-19",
@@ -3678,6 +4375,10 @@
         {
           "date": "2026-11-25",
           "text": "Re-verified: No new commits since 2026-10-31."
+        },
+        {
+          "date": "2026-11-29",
+          "text": "Re-verified: 5 stars, last push 2026-10-31; no change."
         }
       ]
     },
@@ -4011,7 +4712,7 @@
       "devices": [
         "dev-lululemon-mirror-1-1"
       ],
-      "stars": 6,
+      "stars": 7,
       "last_commit": "2026-11-08",
       "archived": false,
       "momentum": "rising",
@@ -4020,8 +4721,13 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Re-verified: 7 stars, last push 2026-11-08; no change."
+        }
+      ],
       "id": "proj-github-ikiiftekhar2-lemonademirror"
     },
     {
@@ -4039,8 +4745,13 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Re-verified: 1 star, last push 2026-11-17; no change."
+        }
+      ],
       "id": "proj-github-jmurzy-mirror1-1"
     },
     {
@@ -4058,8 +4769,13 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Re-verified: 73 stars, last push 2024-08-03; dormant, no change."
+        }
+      ],
       "id": "proj-github-dafish7-sunmi-v2-firmware"
     },
     {
@@ -4077,8 +4793,13 @@
       "score": 2,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Re-verified: 0 stars, last push 2026-07-24; no change."
+        }
+      ],
       "id": "proj-github-jssystemcz-sumupsoloexplorer"
     },
     {
@@ -7019,6 +7740,534 @@
           "text": "Camera fork branch named codex/macos-camera-preview."
         }
       ]
+    },
+    {
+      "id": "proj-github-destinal-nocry-vm",
+      "name": "nocry-vm",
+      "url": "https://github.com/destinal/nocry-vm",
+      "devices": [
+        "dev-creality-nebula-pad-x2000e"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "QEMU 11.1.3 machine model; stock KE fw boots to UI, touch, Wi-Fi, Klipper self-check with emulated mainboard",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-28. Repo ships PROMPT.txt + HANDOFF.md written for a fresh agent session; touch-GPIO hunt delegated to the agent."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-destinal-nocry",
+      "name": "nocry",
+      "url": "https://github.com/destinal/nocry",
+      "devices": [
+        "dev-creality-nebula-pad-x2000e"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rescue/backup/install tool; tested on retail Nebula Pad",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-26. Replaces Ingenic Cloner; RAM-only loader, verified writes, no eFuse commands."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nzeuslab-nzeus-deck",
+      "name": "NZEUS Deck",
+      "url": "https://github.com/nzeuslab/nzeus-deck",
+      "devices": [
+        "dev-r36s-clone-v27-hichip-e3100"
+      ],
+      "stars": 35,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux 7.2 + Debian 12 on R36S V2.7 clone, SD-only install, 1.0 beta 2",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-18. Write-up states 'Claude helped write much of the code'; author did bench work with UART logger."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-producdevity-duodeck",
+      "name": "DuoDeck",
+      "url": "https://github.com/Producdevity/duodeck",
+      "devices": [
+        "dev-anbernic-rg-ds"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Alpha: Steam Big Picture + Proton ARM64 on RG DS; no release image",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-28. Builds on SteamOSXX (not verified today)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-abradburne-nibos",
+      "name": "nibOS",
+      "url": "https://github.com/abradburne/nibos",
+      "devices": [
+        "dev-anbernic-rg-ds-plus"
+      ],
+      "stars": 5,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline U-Boot + Linux 7.3.6 on RG DS+, 5 s to game shelf",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-25. Repo has AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-elte0-scansnack",
+      "name": "ScanSnack",
+      "url": "https://github.com/elte0/scansnack",
+      "devices": [
+        "dev-pfu-scansnap-ix1500"
+      ],
+      "stars": 17,
+      "last_commit": "2026-11-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Wi-Fi scanning + AirScan bridge; releases for macOS/Windows/Linux",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "high",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-29. Repo has CLAUDE.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jeffrodh-ivi3d-printer",
+      "name": "ivi3d-printer",
+      "url": "https://github.com/JeffroDH/ivi3d-printer",
+      "devices": [
+        "dev-ivi-3d-printer-beta"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ivibridge 0.1.26-a33 OctoPrint-compatible API on the printer",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-01. Full STM32 dump + board docs for a defunct Kickstarter printer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-joey12725-rayneo-io-hud",
+      "name": "rayneo-io-hud",
+      "url": "https://github.com/joey12725/rayneo-io-hud",
+      "devices": [
+        "dev-rayneo-io"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Android HUD over reverse-engineered BT; stock firmware",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-24. Ships Claude Code / Codex skill to drive the glasses via MCP."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hyperlite-media-charmera-film-mods",
+      "name": "charmera-film-mods",
+      "url": "https://github.com/Hyperlite-Media/charmera-film-mods",
+      "devices": [
+        "dev-kodak-charmera-jh5408"
+      ],
+      "stars": 13,
+      "last_commit": "2026-11-21",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SD-loaded HACK.BIN mods; tested on one camera fw 202505201029; first install needs SPI flash read",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-04. "
+        }
+      ]
+    },
+    {
+      "id": "proj-github-daemond-dev-charmera-toolkit",
+      "name": "charmera-toolkit",
+      "url": "https://github.com/daemond-dev/charmera-toolkit",
+      "devices": [
+        "dev-kodak-charmera-jh5408"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CFW builder with sensor detection + Android app; app v0.4 withdrawn 2026-11-06",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-04. Docs mention a claude/ branch used during development."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-khimira-project-sirius",
+      "name": "Project-Sirius",
+      "url": "https://github.com/Khimira/Project-Sirius",
+      "devices": [
+        "dev-kodak-charmera-jh5408"
+      ],
+      "stars": 7,
+      "last_commit": "2026-11-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Charmera CFW development (README is one line; contents not reviewed)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-07-24. "
+        }
+      ]
+    },
+    {
+      "id": "proj-github-benbadio-keychain-camera-plus",
+      "name": "keychain-camera-plus",
+      "url": "https://github.com/benbadio/keychain-camera-plus",
+      "devices": [
+        "dev-kodak-charmera-jh5408"
+      ],
+      "stars": 3,
+      "last_commit": "2026-10-26",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Claims CFW + UVC webcam toolkit; not verified",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-26. "
+        }
+      ]
+    },
+    {
+      "id": "proj-github-yeahdef-charmera-print",
+      "name": "charmera-print",
+      "url": "https://github.com/yeahdef/charmera-print",
+      "devices": [
+        "dev-kodak-charmera-jh5408"
+      ],
+      "stars": 15,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "M5Stack StickS3 bridge: Charmera shutter -> BT thermal printer",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-24. "
+        }
+      ]
+    },
+    {
+      "id": "proj-github-holofermes-godox-c100-mods",
+      "name": "godox-c100-mods",
+      "url": "https://github.com/holofermes/godox-c100-mods",
+      "devices": [
+        "dev-godox-c100"
+      ],
+      "stars": 12,
+      "last_commit": "2026-11-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "UVC webcam 1080p ~27 fps on fw V1.1.6; Pi Zero dock case",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-20. Builds on mullwar/godox_c100_custom_firmware and Godox-C100-GHDK."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-superhighfives-mark-one",
+      "name": "Mark One",
+      "url": "https://github.com/superhighfives/mark-one",
+      "devices": [
+        "dev-olympus-omd-em5-mk1"
+      ],
+      "stars": 8,
+      "last_commit": "2026-11-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Works end to end per README: E-M5 Mk I as macOS webcam over USB",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-13. "
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mathieuletyrant-opal-c1-revive",
+      "name": "opal-c1-revive",
+      "url": "https://github.com/mathieuletyrant/opal-c1-revive",
+      "devices": [
+        "dev-opal-c1"
+      ],
+      "stars": 2,
+      "last_commit": "2026-10-26",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "macOS menu-bar control app + flash backup/update tools",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-26. README says Opal stopped supporting the C1; not independently confirmed (opalcamera.com unreachable from sandbox)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nickld-cr-byob",
+      "name": "CR-BYOB",
+      "url": "https://github.com/NickLD/CR-BYOB",
+      "devices": [
+        "dev-creality-cr-scan-ferret-pro"
+      ],
+      "stars": 24,
+      "last_commit": "2026-11-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android phone emulates Creality Scan Bridge; Creality Scan on PC finds it",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-05. Supported-scanner list in README not reviewed in detail."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gegirti-tribuutscan",
+      "name": "triBUUTSCAN",
+      "url": "https://github.com/gegirti/tribuutscan",
+      "devices": [
+        "dev-creality-cr-scan-ferret-pro"
+      ],
+      "stars": 9,
+      "last_commit": "2026-11-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Live 3D scanning on Linux over USB, Ferret Pro tested",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-29. Repo has CLAUDE.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-g5k-org-crosstour-ct9500",
+      "name": "crosstour-ct9500",
+      "url": "https://github.com/G5K-org/crosstour-ct9500",
+      "devices": [
+        "dev-crosstour-ct9500"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-15",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "CFW mod: UVC 4K30, Wi-Fi client, web UI",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-15. "
+        }
+      ]
+    },
+    {
+      "id": "proj-github-confuzled-dev-spacepix4-cfw",
+      "name": "SpacePiX4_cfw",
+      "url": "https://github.com/confuzled-dev/SpacePiX4_cfw",
+      "devices": [
+        "dev-creality-spacepix4-db05"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "CFW 3.0.1_0 for filament dryer; higher temps untested",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-27. Self-described 'LLM-led' RE framework. Safety: heater-limit changes."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-taub0ga-sane-kodak-i2000",
+      "name": "sane-kodak-i2000",
+      "url": "https://github.com/Taub0ga/sane-kodak-i2000",
+      "devices": [
+        "dev-kodak-i2600"
+      ],
+      "stars": 1,
+      "last_commit": "2026-10-31",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Native SANE backend tested on i2600",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-10-21. USB protocol fully documented (German)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lmartinking-epson-printer-re",
+      "name": "epson-printer-re",
+      "url": "https://github.com/lmartinking/epson-printer-re",
+      "devices": [
+        "dev-epson-xp442"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Firmware structure analysis of both cores; no CFW",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "notes": [
+        {
+          "date": "2026-11-29",
+          "text": "Created 2026-11-09. README: 'created with assistance from various Claude models'."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -7280,6 +8529,20 @@
       "title": "AI firmware reverse engineering: what an agent can triage and the limits",
       "date": "2026-11-13",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "disc-techradar-amazon-engineer-claude-pc-accessories",
+      "url": "https://techradar.com/ai-platforms-assistants/claude/amazon-security-engineer-hacks-pc-accessories-with-claude-opus-to-make-them-work-better-asus-insta360-and-elgato-products-reverse-engineered-in-hours-for-better-control-but-engineer-admits-this-also-scares-me",
+      "title": "Amazon security engineer reverse-engineers Insta360, Elgato, Asus accessories with Claude (search summary only; techradar blocked)",
+      "date": "not verified",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "disc-github-nzeuslab-nzeus-deck-writeup",
+      "url": "https://github.com/nzeuslab/nzeus-deck/blob/main/docs/WRITEUP.md",
+      "title": "Getting Linux 7.2 onto a $40 handheld: what I found",
+      "date": "2026-10",
+      "first_seen": "2026-11-29"
     }
   ]
 }
