@@ -6683,5 +6683,55 @@
     "url": "https://github.com/keyurgit45/expense-tracker-mcp",
     "title": "expense-tracker-mcp \u2014 MCP expense tracker with Flutter client + Gemini chat",
     "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://github.com/liu-x-x-lab/rcodex",
+    "title": "rcodex",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/GovinduSasanka/moneta",
+    "title": "Moneta - budget app + MCP server",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/deivid22srk/opencodex-flutter",
+    "title": "OpenCodex Flutter",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://symphony.stavros.io",
+    "title": "Symphony - sandboxed coding agents managed like tickets",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/Mirantis/prism",
+    "title": "Prism Agent (Mirantis)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/dateo/phei",
+    "title": "phei - MCP server for agent progress and questions",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/YildizDikme/ai-savepoint",
+    "title": "AI Savepoint",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/oxvishall/nazar.app",
+    "title": "Nazar - privacy-first UPI expense tracker",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/satviksinha/dictate",
+    "title": "Dictate - on-device iPhone dictation keyboard",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "url": "https://github.com/hazemdawahi/fewer",
+    "title": "fewer - cut Claude Code tokens by 86%",
+    "date_seen": "2026-12-01"
   }
 ]
