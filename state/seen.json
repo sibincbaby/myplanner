@@ -6643,5 +6643,45 @@
     "url": "https://github.com/Arety30/finance-mcp",
     "title": "finance-mcp \u2014 card-aware spending manager with per-card limits and guardrails",
     "date_seen": "2026-11-29"
+  },
+  {
+    "url": "https://github.com/chopratejas/headroom",
+    "title": "headroom \u2014 context compression middleware for coding agents (60-95% fewer tokens)",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://aiindigo.com/tool/agweb",
+    "title": "agweb \u2014 macOS WebKit browser for AI coding agents (no focus stealing, Nov 11 2026)",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://socket.dev/npm/package/agentdex",
+    "title": "agentdex \u2014 local analytics dashboard for coding agent sessions",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://www.producthunt.com/posts/heyzoku",
+    "title": "HeyZoku \u2014 offline voice orchestration of coding agents (Parakeet ASR)",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://github.com/exmergo/dex",
+    "title": "exmergo/dex \u2014 CLI for coding-agent-driven data analytics and drift detection",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://www.producthunt.com/posts/kokonut-ui-2",
+    "title": "Kokonut UI v2 \u2014 100+ React components installable via MCP agent command",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://github.com/browseros-ai/BrowserOS",
+    "title": "BrowserOS \u2014 AI-first browser/OS for agent control",
+    "date_seen": "2026-11-30"
+  },
+  {
+    "url": "https://github.com/keyurgit45/expense-tracker-mcp",
+    "title": "expense-tracker-mcp \u2014 MCP expense tracker with Flutter client + Gemini chat",
+    "date_seen": "2026-11-30"
   }
 ]
