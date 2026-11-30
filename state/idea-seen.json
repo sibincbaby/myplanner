@@ -3246,5 +3246,53 @@
   {
     "app": "Octopus Deploy (Server self-hosted + Octopus Cloud): variable scoping and release-process sprawl",
     "date_seen": "2026-11-28"
+  },
+  {
+    "app": "ingress-nginx -> Kubernetes Gateway API migration (ingress2gateway 1.0; Envoy Gateway, Cilium, NGINX Gateway Fabric, Traefik)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Font toolchain: fontTools + FontForge + fontmake/FontBakery (type-design and web-font production)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Amazon SQS + SNS dead-letter queue and subscription doctor (Azure Service Bus and GCP Pub/Sub as second connectors)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Wealthbox CRM (Redtail CRM and Practifi as sibling connectors) — Advisor Firm Ops Operator",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Gmail + Outlook personal-account mail merge (Google Sheets / Excel recipient list; Gmail API + Microsoft Graph sendMail)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Soda Core / SodaCL (with Great Expectations as a second engine)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Apache NiFi (data-flow canvas; Cloudera DataFlow and Datavolo/Snowflake Openflow share the same model)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Bugzilla (Mozilla, Red Hat, Apache, KDE and Linux distro trackers)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "HAProxy (Data Plane API + runtime API), with Envoy as a second connector",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Collibra Data Intelligence (governance catalog; Atlan and Alation as sibling connectors)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Microsoft 365 <-> Google Workspace file-fidelity migration (Excel/Word/PowerPoint to and from Sheets/Docs/Slides)",
+    "date_seen": "2026-12-01"
+  },
+  {
+    "app": "Resolume Arena / Avenue (live VJ and projection-mapping media server)",
+    "date_seen": "2026-12-01"
   }
 ]
