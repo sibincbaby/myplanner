@@ -1810,7 +1810,8 @@
       "bootloader": "OMAP boot ROM USB (DFU)",
       "secure_boot": "none known",
       "alt_firmware": [
-        "unfr0zen; Fledge (MQTT tested); NoLongerEvil"
+        "unfr0zen; Fledge (MQTT tested); NoLongerEvil",
+        "nest-v2-firmware (own Yocto Linux, UK/EU Heat Link only)"
       ],
       "power": "24V HVAC",
       "evidence": "experimental",
@@ -1824,11 +1825,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Google cloud features ended 2025-10-25. unfr0zen supports fw 5.9.4-5; Zigbee-only mode revives units with dead Wi-Fi."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "New full replacement OS: wian007/nest-v2-firmware (pre-release, UK/EU Heat Link heating only). Its README calls the SoC TI OMAP3630; DB had TI AM3703 from the Fledge README, not reconciled today; 64 MB RAM."
         }
       ]
     },
@@ -4163,6 +4168,551 @@
           "text": "CFW raises heater limits; author warns testing is unfinished. Not recommended (fire risk)."
         }
       ]
+    },
+    {
+      "id": "dev-jd-dingdong-mini2-ls-top2",
+      "name": "JD DingDong mini2 smart speaker",
+      "maker": "JD / Linglong",
+      "model": "DingDong mini2",
+      "revision": "LS-TOP2",
+      "sector": "B",
+      "soc": "MediaTek MT8516 (4x Cortex-A35)",
+      "ram": "256 MB DDR3L",
+      "storage": "128 MB SLC NAND",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "Micro-USB (BROM)",
+        "USB gadget (ADB/RNDIS)"
+      ],
+      "bootloader": "MT8516 BROM reachable over USB (mtkclient)",
+      "secure_boot": "SBC fused on; U-Boot verifies RSA-2048 FIT; rootfs signed",
+      "alt_firmware": [
+        "mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition)"
+      ],
+      "power": "5 V USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "6-mic ring array via 2x AC108 (8ch TDM incl. speaker loopback). Root persists via USRDATA only; signed partitions must not be touched."
+        }
+      ]
+    },
+    {
+      "id": "dev-panasonic-w18bd3p-czrd514c",
+      "name": "Panasonic residential ducted AC + CZ-RD514C wall controller",
+      "maker": "Panasonic",
+      "model": "W18BD3P",
+      "revision": "CZ-RD514C controller",
+      "sector": "B",
+      "soc": "n/a (bus device)",
+      "ram": "n/a",
+      "storage": "n/a",
+      "connectivity": "2-wire R1/R2 bus (~15 V, 19 kHz carrier)",
+      "interfaces": [
+        "R1/R2 controller bus"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "panasonic-rd-bus (ESPHome second-controller)"
+      ],
+      "power": "AC bus",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Tested on one unit in Spain, 2026-11. No CN-CNT port on these ducted units."
+        }
+      ]
+    },
+    {
+      "id": "dev-sureflap-cat-flap-connect",
+      "name": "SureFlap Microchip Cat Flap Connect",
+      "maker": "Sure Petcare",
+      "model": "Microchip Cat Flap Connect",
+      "revision": "register-based firmware",
+      "sector": "B",
+      "soc": "unknown",
+      "ram": "unknown",
+      "storage": "unknown",
+      "connectivity": "IEEE 802.15.4 / MiWi ch15",
+      "interfaces": [],
+      "bootloader": "not opened",
+      "secure_boot": "n/a (no firmware change)",
+      "alt_firmware": [
+        "unsure-hub (ESP32-C5 replacement hub)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Replacement hub emulates coordinator; recovers per-session XOR keystream. Pet Door Connect untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-nebular-154",
+      "name": "Hanshow Nebular 154 ESL",
+      "maker": "Hanshow",
+      "model": "Nebular 154 (Pro/Plus/154R-N)",
+      "revision": "",
+      "sector": "B",
+      "soc": "Telink TLSR8359",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE/802.15.4 radio, NFC",
+      "interfaces": [
+        "SWS pad"
+      ],
+      "bootloader": "Telink SWire flashing",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "badge154 (BLE)",
+        "ZBee154 (Zigbee 3.0, pairing untested)"
+      ],
+      "power": "coin cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "ZBee154 build verified; live Zigbee pairing not yet tested (README 2026-11-30)."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-nebular-pro-437q-n",
+      "name": "Hanshow Nebular Pro 437Q-N ESL",
+      "maker": "Hanshow",
+      "model": "Nebular Pro 437Q-N",
+      "revision": "",
+      "sector": "B",
+      "soc": "Telink TLSR8258",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE, NFC",
+      "interfaces": [
+        "SWS pads"
+      ],
+      "bootloader": "Telink SWire (RP2040 bridge)",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "badge437 (BLE slideshow, OTA after first flash)",
+        "hanshow_packet_sniffer (passive RF sniffer)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "480x176 BWRY e-paper. First flash needs wired programmer; tested on one tag."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-stellar-l3n",
+      "name": "Hanshow Stellar-L3N ESL",
+      "maker": "Hanshow",
+      "model": "Stellar-L3N",
+      "revision": "2.9in BWR",
+      "sector": "B",
+      "soc": "Telink TLSR8359",
+      "ram": "",
+      "storage": "512 KB flash",
+      "connectivity": "2.4 GHz proprietary",
+      "interfaces": [
+        "programming pads in battery bay"
+      ],
+      "bootloader": "Telink SWire",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "stellar-prog (pogo fixture + web flasher)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Flashing overwrites Hanshow bootloader; backup is the only way back."
+        }
+      ]
+    },
+    {
+      "id": "dev-displaydata-chroma29-ja0",
+      "name": "DisplayData Chroma29 ESL (CC1110, JA0/JC0 serials)",
+      "maker": "DisplayData",
+      "model": "Chroma29",
+      "revision": "JA0xxxxxxxB / JC0xxxxxxxB only",
+      "sector": "B",
+      "soc": "TI CC1110",
+      "ram": "",
+      "storage": "32 KiB",
+      "connectivity": "Sub-GHz",
+      "interfaces": [
+        "CC debug",
+        "UART"
+      ],
+      "bootloader": "CC debug interface",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "chroma29-wired-uart (wired 296x128 display)"
+      ],
+      "power": "battery / 3.3 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Do not flash JA1...C hardware."
+        }
+      ]
+    },
+    {
+      "id": "dev-lsc-smart-connect-indoor-3215672-3",
+      "name": "LSC Smart Connect indoor camera (Action art. 3215672.3)",
+      "maker": "LSC / Action (Tuya)",
+      "model": "3215672.3",
+      "revision": "art. .3 only",
+      "sector": "B",
+      "soc": "Anyka AK3918AV130L",
+      "ram": "",
+      "storage": "SPI NOR (MTD)",
+      "connectivity": "2.4 GHz Wi-Fi",
+      "interfaces": [
+        "SD card",
+        "telnet (factory mode)"
+      ],
+      "bootloader": "SD-card boot hook (community)",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "lsc-smart-connect-detuya (4-byte patch)",
+        "lsc-camera-leotech",
+        "CAMECRACK (other LSC model)"
+      ],
+      "power": "5 V >=2 A",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Article .2 may be a different SoC. Brownout issue on weak PSUs."
+        }
+      ]
+    },
+    {
+      "id": "dev-bayit-easyn-ak3916e",
+      "name": "Bayit Home / EasyN IP camera (AK3916E, TUTK firmware)",
+      "maker": "Bayit Home / EasyN",
+      "model": "AK3916E camera",
+      "revision": "huiwei/TUTK firmware",
+      "sector": "B",
+      "soc": "Anyka AK3916E",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "not reflashed",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "anyka-ak3916-rtsp (LD_PRELOAD RTSP/RTSPS)"
+      ],
+      "power": "5 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Vendor TUTK P2P cloud dead; built-in RTSP in anyka_ipc is dead code."
+        }
+      ]
+    },
+    {
+      "id": "dev-mova-puris-p10",
+      "name": "MOVA Puris P10 air purifier",
+      "maker": "MOVA",
+      "model": "Puris P10",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP8684-MINI-1 (ESP32-C2) Wi-Fi module",
+      "ram": "",
+      "storage": "4 MiB",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "ESP ROM serial",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "mova-puris-p10-esphome"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Tested on one unit; first install via 3.3 V USB-UART."
+        }
+      ]
+    },
+    {
+      "id": "dev-liectroux-xr500",
+      "name": "Liectroux XR500 robot vacuum (Lilin T2/T3)",
+      "maker": "Liectroux / Xiamen Lilin",
+      "model": "XR500",
+      "revision": "T2/T3",
+      "sector": "B",
+      "soc": "unknown",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi (Tuya v3.3)",
+      "interfaces": [
+        "TCP 9999 HoSLAM map stream"
+      ],
+      "bootloader": "not touched",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "xr500-re (Rust/React local controller)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Local map + control without cloud; no firmware change."
+        }
+      ]
+    },
+    {
+      "id": "dev-qubo-hcd04c",
+      "name": "Qubo Smart Wi-Fi Video Doorbell Pro",
+      "maker": "Qubo (Hero Electronix, India)",
+      "model": "HCD04C",
+      "revision": "",
+      "sector": "B",
+      "soc": "unknown",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "not touched",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ha-qubo-doorbell (local P2P stream, needs Qubo account)"
+      ],
+      "power": "mains/battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Indian brand. Integration still logs into Qubo account; video then runs over LAN P2P."
+        }
+      ]
+    },
+    {
+      "id": "dev-shimao-ldy-b5-mt8167",
+      "name": "Hotel/home smart control panel LDY-B5 (MT8167, Android 8.1)",
+      "maker": "various (Shimao custom, emdoor t6770)",
+      "model": "LDY-B5",
+      "revision": "T6770_L37RME_32",
+      "sector": "B",
+      "soc": "MediaTek MT8167",
+      "ram": "1 GB",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "ADB (wireless)"
+      ],
+      "bootloader": "unlocked on the author's unit",
+      "secure_boot": "unknown",
+      "alt_firmware": [
+        "none (launcher swap, debloat)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Root failed: boot/preloader extraction blocked."
+        }
+      ]
+    },
+    {
+      "id": "dev-shark-rv2500awf-eu",
+      "name": "Shark robot vacuum RV2500AWF-EU",
+      "maker": "SharkNinja",
+      "model": "RV2500AWF-EU",
+      "revision": "",
+      "sector": "B",
+      "soc": "unknown",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi; local MQTT broker on TCP 1883 (qfeel)",
+      "interfaces": [],
+      "bootloader": "not touched",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ha-shark-local"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "RV1001AEC and UR2360EEUS have the local interface locked."
+        }
+      ]
     }
   ],
   "projects": [
@@ -4641,11 +5191,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Re-verified: No activity since creation."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Re-verified: repo exists, no push since 2026-10-08."
         }
       ],
       "id": "proj-github-arthurotieno-stratacache-spectra-ng-4-64"
@@ -4809,7 +5363,7 @@
         "dev-picobrew-pico-pro"
       ],
       "stars": 0,
-      "last_commit": "2026-11-20",
+      "last_commit": "2026-11-26",
       "archived": false,
       "momentum": "rising",
       "works": "OEM reconstruction (not byte-identical) + modified v1.1.0 firmware + Go Hub server; recovery image untested on hardware",
@@ -4817,11 +5371,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-20",
           "text": "Repo includes AGENTS.md; whether AI agents wrote it is not stated."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Re-verified: alive, last commit 2026-11-26; new branch feature/z-series-reconstruction. Sibling repo jeffreydwalter/picobrew (8 stars) pushed 2026-11-26. Repo not returned by GitHub search today."
         }
       ],
       "id": "proj-github-jeffreydwalter-picobrew-pico-pro-firmware"
@@ -4832,8 +5390,8 @@
       "devices": [
         "dev-znp-z01-badge"
       ],
-      "stars": 7,
-      "last_commit": "2026-11-19",
+      "stars": 10,
+      "last_commit": "2026-11-22",
       "archived": false,
       "momentum": "rising",
       "works": "Full BLE protocol doc + iOS/Android/Python; author's Milo app replaces vendor app and uses Claude",
@@ -4841,8 +5399,13 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Re-verified: no change since 2026-11-22."
+        }
+      ],
       "id": "proj-github-devniz-znp-re"
     },
     {
@@ -4851,7 +5414,7 @@
       "devices": [
         "dev-eevblog-121gw"
       ],
-      "stars": 58,
+      "stars": 61,
       "last_commit": "2026-11-03",
       "archived": false,
       "momentum": "steady",
@@ -4860,11 +5423,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-20",
           "text": "README does not state AI involvement; link to the press 'Claude rebuilt firmware' story is plausible but unconfirmed."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Re-verified: 61 stars, 11 forks, no push since 2026-11-03."
         }
       ],
       "id": "proj-github-eevblog-121gw-multimeter-firmware-re"
@@ -4873,8 +5440,8 @@
       "name": "NiimBlue",
       "url": "https://github.com/MultiMote/niimblue",
       "devices": [],
-      "stars": 838,
-      "last_commit": "2026-11-06",
+      "stars": 867,
+      "last_commit": "2026-11-29",
       "archived": false,
       "momentum": "steady",
       "works": "Web/Android/Windows client for NIIMBOT label printers via reverse-engineered protocol; v2026.10.1 tagged 2026-11-06",
@@ -4882,8 +5449,13 @@
       "score": 5,
       "confidence": "high",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Re-verified: 867 stars, pushed 2026-11-29."
+        }
+      ],
       "id": "proj-github-multimote-niimblue"
     },
     {
@@ -6211,8 +6783,8 @@
         "dev-google-nest-learning-thermostat-3gen",
         "dev-google-nest-learning-thermostat-2gen"
       ],
-      "stars": 137,
-      "last_commit": "2026-11-23",
+      "stars": 170,
+      "last_commit": "2026-11-30",
       "archived": false,
       "momentum": "rising",
       "works": "Roots Nest gen1-3 over USB; local MQTT/Matter/Zigbee; tested across 4 gen3 firmwares",
@@ -6220,11 +6792,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-26, tag v0.5.4. Claude Code used for GUI, docs, tests."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Now v0.6.1 (was v0.5.4 on 2026-11-24). README table lists 2nd gen with Matter over Wi-Fi and Thread, Zigbee and MQTT. Repo now has CLAUDE.md and AGENTS.md."
         }
       ]
     },
@@ -6245,11 +6821,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Tag v0.13.0-rc.10; star count not retrievable (search API did not index). Claude Code used throughout."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Latest tag v0.13.0-rc.13 (was rc.10)."
         }
       ]
     },
@@ -6358,8 +6938,8 @@
       "devices": [
         "dev-avatto-zdms16-2"
       ],
-      "stars": 9,
-      "last_commit": "2026-11-24",
+      "stars": 15,
+      "last_commit": "2026-11-26",
       "archived": false,
       "momentum": "rising",
       "works": "Working; v2.2.8; OTA over Zigbee after 2-wire mod",
@@ -6367,11 +6947,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-01",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-17."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Re-verified: 15 stars, pushed 2026-11-26."
         }
       ]
     },
@@ -8268,6 +8852,549 @@
           "text": "Created 2026-11-09. README: 'created with assistance from various Claude models'."
         }
       ]
+    },
+    {
+      "id": "proj-github-duanyudan86-mt8516-speaker-firmware",
+      "name": "mt8516-speaker-firmware",
+      "url": "https://github.com/duanyudan86/mt8516-speaker-firmware",
+      "devices": [
+        "dev-jd-dingdong-mini2-ls-top2"
+      ],
+      "stars": 5,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Read-only NAND backup over BROM, persistent root/ADB/SSH/RNDIS without touching signed partitions",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-26, MIT. Ships own 5.6 KB NAND reader."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hugojm-panasonic-rd-bus",
+      "name": "panasonic-rd-bus",
+      "url": "https://github.com/hugojm/panasonic-rd-bus",
+      "devices": [
+        "dev-panasonic-w18bd3p-czrd514c"
+      ],
+      "stars": 26,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Power/mode/fan/setpoint/filter from HA on one unit; PCB v2/v3 untested",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-22. ESP32 answers the free poll-81 slot as a second wall controller."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-simondo-unsure-hub",
+      "name": "Unsure Hub",
+      "url": "https://github.com/simondo/unsure-hub",
+      "devices": [
+        "dev-sureflap-cat-flap-connect"
+      ],
+      "stars": 11,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Two-way local control of Cat Flap Connect via ESP32-C5 + Docker bridge",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-22. Pet Door Connect, Feeder, Felaqua untested."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wian007-nest-v2-firmware",
+      "name": "nest-v2-firmware (J49)",
+      "url": "https://github.com/wian007/nest-v2-firmware",
+      "devices": [
+        "dev-google-nest-learning-thermostat-2gen"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Own Yocto Linux + thermostat app on Nest 2nd gen; UK/EU Heat Link heating only; pre-release",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-27. Battery drain fixed 28 Nov on one unit only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-zbee154",
+      "name": "ZBee154",
+      "url": "https://github.com/steanlab/ZBee154",
+      "devices": [
+        "dev-hanshow-nebular-154"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Zigbee 3.0 end-device firmware; build verified, live pairing untested",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-26."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-badge437",
+      "name": "badge437",
+      "url": "https://github.com/steanlab/badge437",
+      "devices": [
+        "dev-hanshow-nebular-pro-437q-n"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "BLE picture-frame firmware, Web Bluetooth control, OTA after wired first flash",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Release 0.9k 2026-11-14; tested on one tag."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-0xd34d-hanshow-packet-sniffer",
+      "name": "hanshow_packet_sniffer",
+      "url": "https://github.com/0xD34D/hanshow_packet_sniffer",
+      "devices": [
+        "dev-hanshow-nebular-pro-437q-n"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Passive RF sniffer of Hanshow tag/beacon frames on a TLSR8258 tag (TX disabled)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-18, GPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-u6bkep-stellar-prog",
+      "name": "stellar-prog",
+      "url": "https://github.com/u6bkep/stellar-prog",
+      "devices": [
+        "dev-hanshow-stellar-l3n"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Pogo fixture + RP2350 SWire master + Web Serial flasher with backup",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-17. Tests run against a simulated programmer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-amoer03-chroma29-wired-uart",
+      "name": "chroma29-wired-uart",
+      "url": "https://github.com/amoer03/chroma29-wired-uart",
+      "devices": [
+        "dev-displaydata-chroma29-ja0"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wired UART display firmware + autonomous ESP32-S3 programmer",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-30."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bigpopslevv-art-lsc-smart-connect-detuya",
+      "name": "lsc-smart-connect-detuya",
+      "url": "https://github.com/bigpopslevv-art/lsc-smart-connect-detuya",
+      "devices": [
+        "dev-lsc-smart-connect-indoor-3215672-3"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "4-byte anyka_ipc patch skips Tuya; RTSP to go2rtc; LAN lockdown",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-22. Assumes community SD root."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dadoo-a-camecrack",
+      "name": "CAMECRACK",
+      "url": "https://github.com/Dadoo-A/CAMECRACK",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-11-14",
+      "archived": false,
+      "momentum": "steady",
+      "works": "SD 'liberator' makes LSC/Tuya Anyka camera local (RTSP, PTZ) without reflashing; one model tested",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-07."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-knoodrake-lsc-rstp",
+      "name": "lsc-rstp",
+      "url": "https://github.com/knoodrake/lsc-rstp",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-11-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local RTSP + ONVIF PTZ for LSC/Tuya Anyka cameras",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-06; README not reviewed in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-leontech-lsc-camera-leotech",
+      "name": "lsc-camera-leotech",
+      "url": "https://github.com/Leontech/lsc-camera-leotech",
+      "devices": [
+        "dev-lsc-smart-connect-indoor-3215672-3"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local cloud-free firmware for LSC 3215672.3",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-24; not reviewed in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jbaris-anyka-ak3916-rtsp",
+      "name": "anyka-ak3916-rtsp",
+      "url": "https://github.com/jbaris/anyka-ak3916-rtsp",
+      "devices": [
+        "dev-bayit-easyn-ak3916e"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "LD_PRELOAD lib taps encoder + mic, serves RTSP/RTSPS; no reflash",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-25. Documents what failed (built-in RTSP is dead code)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gadorach-anykaopencam",
+      "name": "AnykaOpenCam",
+      "url": "https://github.com/Gadorach/AnykaOpenCam",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-11-14",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Experimental native firmware bring-up for QC07F/KM01/FH8626V200; no working image",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "AGENTS.md shows agent-run project. Published original dumps include a shared factory RSA private key (per README)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-home-controls-stick-bridge",
+      "name": "Stick Bridge",
+      "url": "https://github.com/home-controls/stick-bridge",
+      "devices": [],
+      "stars": 10,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32-P4 PoE bridge exposing up to 4 USB radio sticks as TCP ports",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-26 (renamed from zigbee-bridge)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-home-controls-zigbee-sniffer",
+      "name": "zigbee-sniffer",
+      "url": "https://github.com/home-controls/zigbee-sniffer",
+      "devices": [],
+      "stars": 11,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32 Zigbee sniffers + HA add-on for troubleshooting",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-26; README not reviewed in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gen1nya-mova-puris-p10-esphome",
+      "name": "mova-puris-p10-esphome",
+      "url": "https://github.com/gen1nya/mova-puris-p10-esphome",
+      "devices": [
+        "dev-mova-puris-p10"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ESPHome on the purifier's own ESP32-C2 module; UART protocol documented",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-28; one unit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shinjuku712-xr500-re",
+      "name": "xr500-re",
+      "url": "https://github.com/shinjuku712/xr500-re",
+      "devices": [
+        "dev-liectroux-xr500"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local Rust/React controller reading onboard HoSLAM map stream + Tuya LAN",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-22."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-akarshpatil-ha-qubo-doorbell",
+      "name": "ha-qubo-doorbell",
+      "url": "https://github.com/Akarshpatil/ha-qubo-doorbell",
+      "devices": [
+        "dev-qubo-hcd04c"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "HA integration: local P2P video (AES-GCM RTP), lock control; needs Qubo account",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-20. Indian brand."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dkworld123-android-tv-control-panel-notes",
+      "name": "android-tv-control-panel-notes",
+      "url": "https://github.com/dkworld123/android-tv-control-panel-notes",
+      "devices": [
+        "dev-shimao-ldy-b5-mt8167"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Write-up: ADB, launcher swap, debloat; root failed",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-24."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-talleyrand-34-roborock-local-cloud",
+      "name": "roborock-local-cloud",
+      "url": "https://github.com/Talleyrand-34/roborock-local-cloud",
+      "devices": [
+        "dev-roborock-s5max"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Pinned deploy of Roborock Local Server + map server; vacuum re-onboarded to self-hosted cloud",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-28, AGPL-3.0. Builds on Python-roborock/local_roborock_server."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-infinitumnox-ha-shark-local",
+      "name": "Shark Local",
+      "url": "https://github.com/InfinitumNox/ha-shark-local",
+      "devices": [
+        "dev-shark-rv2500awf-eu",
+        "dev-shark-matrix-vacuum"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "HA control via robot's own MQTT broker (qfeel); one model tested by author",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "notes": [
+        {
+          "date": "2026-12-01",
+          "text": "Created 2026-11-29."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -8543,6 +9670,20 @@
       "title": "Getting Linux 7.2 onto a $40 handheld: what I found",
       "date": "2026-10",
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "disc-gcn-futurehome-subscription-2026-11",
+      "url": "https://gcn.com/?p=23302",
+      "title": "Futurehome hub becomes subscription after bankruptcy; devices can move to Homey (search summary only)",
+      "date": "2026-11-16",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "disc-aiweekly-claude-codex-block-re",
+      "url": "https://aiweekly.co/alerts/claude-and-codex-block-users-reverse-engineering-their-gear",
+      "title": "Claude and Codex block users reverse-engineering their gear (search summary only)",
+      "date": "undated",
+      "first_seen": "2026-12-01"
     }
   ]
 }

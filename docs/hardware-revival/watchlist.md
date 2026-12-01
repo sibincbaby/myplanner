@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-11-29_
+_Updated 2026-12-01_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-11-29) OLX, Cashify, Amazon.in and Flipkart were refused by the research sandbox's network proxy, so no prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-01) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 7 | 2026-11-21 |
 | Creality Nebula Pad / K1 mainboard (Ingenic X2000E) | Ingenic X2000E (XBurst2, MIPS32r5) | nocry (rescue/backup/firmware install); nocry-vm (QEMU machine model); NebulaOS / SimpleAF (third-party, not verified today) | not checked | medium | 7 | 2026-11-29 |
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 7 | 2026-11-26 |
+| JD DingDong mini2 smart speaker | MediaTek MT8516 (4x Cortex-A35) | mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition) | not checked | medium | 7 | 2026-12-01 |
 | Lenovo ThinkSmart View (Teams/Zoom display) | Qualcomm APQ8053 / MSM8953 | thinksmart-ubuntu-image (Ubuntu 24.04, pmOS kernel 6.19, local voice assistant); jethac/lenovo-thinksmart-view (mainline 7.x, Arch ARM); postmarketOS lenovo-cd18781y; LineageOS 15.1 (unofficial) | not checked | medium | 7 | 2026-11-25 |
 | Opal C1 4K webcam | Intel Movidius Myriad X (Luxonis DepthAI) | opal-c1-revive (macOS control app, flash backup/update) | not checked | medium | 7 | 2026-11-29 |
 | PF1007L / AiMOR 10.1" photo frames (many brands) | Allwinner A33 | Rooted Android + kiosk dashboard; Omarchy Linux (community build) | not checked | medium | 7 | 2026-11-23 |
@@ -26,8 +27,10 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | AVATTO ZDMS16-2 two-channel Zigbee dimmer | Tuya Zigbee module + PY32 dimmer MCU | Open Dimmer (PY32); tuya-zigbee-switch fork (Zigbee side) | not checked | medium | 6 | 2026-11-24 |
 | Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | not verified | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp); KOReader | not checked | medium | 6 | 2026-11-23 |
 | Eureka J15 Max | not verified | Valetudo | not checked | medium | 6 | 2026-11-25 |
+| Hanshow Nebular 154 ESL | Telink TLSR8359 | badge154 (BLE); ZBee154 (Zigbee 3.0, pairing untested) | not checked | medium | 6 | 2026-12-01 |
+| Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash); hanshow_packet_sniffer (passive RF sniffer) | not checked | medium | 6 | 2026-12-01 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
-| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | — | not checked | medium | 6 | 2026-11-22 |
+| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | - | not checked | medium | 6 | 2026-11-22 |
 | Mova V50 | not verified | Valetudo | not checked | medium | 6 | 2026-11-22 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 6 | 2026-11-29 |
 | Roborock S5 Max | not verified | Valetudo; VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 6 | 2026-11-22 |
@@ -37,5 +40,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Wyze Cam v3 (and v4 / T41) | Ingenic T31 (v3); Ingenic T41 with NNA (v4) | Thingino; thingino-ai detectors | not checked | medium | 6 | 2026-11-24 |
 | Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC) | not checked | medium | 6 | 2026-11-23 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 5 | 2026-11-26 |
+| Hanshow Stellar-L3N ESL | Telink TLSR8359 | stellar-prog (pogo fixture + web flasher) | not checked | medium | 5 | 2026-12-01 |
 | QUBO Q400 smart air purifier | not verified | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 5 | 2026-11-24 |
+| Qubo Smart Wi-Fi Video Doorbell Pro | unknown | ha-qubo-doorbell (local P2P stream, needs Qubo account) | not checked | medium | 5 | 2026-12-01 |
 | Sunmi V2 handheld Android POS | MediaTek (exact part not verified) | Magisk-rooted stock (Android 7.1); TWRP (requires root) | not checked | medium | 5 | 2026-11-29 |
