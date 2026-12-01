@@ -3294,5 +3294,53 @@
   {
     "app": "Resolume Arena / Avenue (live VJ and projection-mapping media server)",
     "date_seen": "2026-12-01"
+  },
+  {
+    "app": "cert-manager (CNCF, Kubernetes certificate controller)",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "ServiceNow operator: automation forensics ('why did or didn't this flow, business rule, notification or SLA fire?') plus Update Set / post-upgrade skipped-change triage",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "organize (tfeldmann/organize, Python CLI with YAML rules; MIT) as the open-source engine for Hazel / File Juggler / DropIt style automated folder filing",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Azure Front Door (classic) to Standard/Premium migration, plus Rules Engine / WAF / routing config",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Spain AEAT tax-record stack: VERI*FACTU + SII + TicketBAI, as used inside Holded, Odoo, Sage, Contasol and custom billing software",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Year-end accountant workpaper layer: trial balance to financial statements, lead sheets and adjusting entries on Excel / Google Sheets (CaseWare Working Papers, Draftworx, CCH Engagement as later connectors)",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "ShipBob (3PL fulfillment platform: Dashboard + dated REST API)",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "kohya_ss / sd-scripts and ai-toolkit (LoRA and diffusion fine-tuning)",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Live2D Cubism + VTube Studio (VTuber model rigging and stage setup)",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Microsoft Word: layout engine for floating objects, text wrapping, anchors, columns and pagination controls (keep-with-next, widow/orphan, page-break-before); Google Docs and LibreOffice Writer as secondary targets",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Vale (open-source prose linter, MIT) with LanguageTool (LGPL, self-hostable) as a second engine: house-style enforcement for Word, Google Docs and Markdown",
+    "date_seen": "2026-12-02"
+  },
+  {
+    "app": "AWS Service Quotas (with Quota Request Templates and Organizations quota management)",
+    "date_seen": "2026-12-02"
   }
 ]
