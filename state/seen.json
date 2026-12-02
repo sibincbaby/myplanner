@@ -6783,5 +6783,55 @@
     "url": "https://github.com/bbaryn/my-home-mint",
     "title": "My Home Mint - self-hosted household budgeting app",
     "date_seen": "2026-12-02"
+  },
+  {
+    "url": "https://github.com/plexe-ai/pocketeng",
+    "title": "pocketeng – run any coding agent in your own cloud from your phone",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/CeriumHQ/cerium",
+    "title": "Cerium – run Claude Code, Codex and Cursor in one thread",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/novadeck-org/novadeck",
+    "title": "Novadeck – desktop app to run and supervise multiple coding agents",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/phone-harness/phone-harness",
+    "title": "phone-harness – let coding agents tap, type and read a real phone",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://modeltab.app/",
+    "title": "ModelTab – local-first tracker for AI subscriptions and API bills",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://kovejournal.com/",
+    "title": "Kove – a health journal your AI assistant writes to over MCP",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/NanmiCoder/VibeBar",
+    "title": "VibeBar – tray monitor for Claude Code, Codex and Antigravity quotas and token usage",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/aattaran/subagents-mcp",
+    "title": "Subagents-MCP – use Gemini and Codex subscriptions inside claude.ai",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/theagentplane/tokenops",
+    "title": "tokenops – local read-only doctor showing which prompts ate your Claude Code limit",
+    "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/smallwat3r/claude-airlock",
+    "title": "Claude Airlock – spy on a sandboxed Claude Code",
+    "date_seen": "2026-12-03"
   }
 ]
