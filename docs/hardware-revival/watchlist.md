@@ -1,13 +1,14 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-01_
+_Updated 2026-12-02_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-01) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-02) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
 | Amazon Echo Show 5 (2nd gen, 2021) | MediaTek MT8163 | LineageOS 18.1; TECHO5 (Alpine Linux + Go daemon, HA voice satellite) | not checked | high | 8 | 2026-11-23 |
 | Amazon Echo Show 8 (2nd gen, 2021) | MediaTek MT8183 (4xA73+4xA53) | TECHO5 ATHENA on 64-bit mainline Linux 6.18; linux-amazon-echo 7.2.13 kernels | not checked | high | 8 | 2026-11-23 |
+| JioRouter AX6000 (JIDU6J11 series) | Qualcomm IPQ9554 (4x Cortex-A73, 1488 MHz fused on one unit) | OpenWrt (PR #26498, unmerged); jidu6j11-openwrt daily snapshots; jidu6411-nas-firmware; MAXNET (unverified) | not checked | high | 8 | 2026-12-02 |
 | M-VAVE FM-1 pocket FM synth | JieLi AC791N | fm1_open (official GPL SDK); Felucca; SLOOP; X0X; Skiff; Melodee; 270+ listed in community hub | not checked | high | 8 | 2026-11-22 |
 | MagCubic HY310 / HY300PRO-G-EU / L018 projectors (Allwinner H713) | Allwinner H713 (sun50iw12p1), Mali GPU | H713 Linux v0.97-beta (mainline Linux 6.18, Debian 13, Kodi) | not checked | high | 8 | 2026-11-22 |
 | Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 7 | 2026-11-24 |
@@ -21,14 +22,18 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Lenovo ThinkSmart View (Teams/Zoom display) | Qualcomm APQ8053 / MSM8953 | thinksmart-ubuntu-image (Ubuntu 24.04, pmOS kernel 6.19, local voice assistant); jethac/lenovo-thinksmart-view (mainline 7.x, Arch ARM); postmarketOS lenovo-cd18781y; LineageOS 15.1 (unofficial) | not checked | medium | 7 | 2026-11-25 |
 | Opal C1 4K webcam | Intel Movidius Myriad X (Luxonis DepthAI) | opal-c1-revive (macOS control app, flash backup/update) | not checked | medium | 7 | 2026-11-29 |
 | PF1007L / AiMOR 10.1" photo frames (many brands) | Allwinner A33 | Rooted Android + kiosk dashboard; Omarchy Linux (community build) | not checked | medium | 7 | 2026-11-23 |
+| QNAP TS-328 | Realtek RTD1296 (4x Cortex-A53) | ts328-unchained (Linux 6.18 + Debian 12) | not checked | medium | 7 | 2026-12-02 |
 | R36S V2.7 clone handheld (HiChip E3100) | HiChip E3100 (MIPS 74Kc, MIPS32r2 + FPU) | NZEUS Deck (Linux 7.2 + Debian 12, SD-only install) | not checked | medium | 7 | 2026-11-29 |
 | Skylight Calendar 15" (150-CAL / D156) | Rockchip RK3566 (rk356x) | Rooted Android 12 + kiosk (photo-frame-dashboard); TECHO5 on mainline Linux 6.18 (one unit) | not checked | medium | 7 | 2026-11-23 |
+| Sophos XGS 2300 firewall | x86 host + Marvell OCTEON TX NPU on PCIe (177d:a300) | pfSense CE + xgs_octep; Linux xgs-octeon-linux | not checked | medium | 7 | 2026-12-02 |
 | Stratacache Spectra NG-4-64 signage player | NVIDIA Tegra K1 (T124), 4x Cortex-A15 + Kepler GK20A GPU | NVIDIA L4T R21.8 (Ubuntu 14.04) repaired; Debian armhf with mainline kernel (unverified) | not checked | medium | 7 | 2026-11-20 |
 | AVATTO ZDMS16-2 two-channel Zigbee dimmer | Tuya Zigbee module + PY32 dimmer MCU | Open Dimmer (PY32); tuya-zigbee-switch fork (Zigbee side) | not checked | medium | 6 | 2026-11-24 |
+| Airtel Xstream Fiber ONT AOT5221ZY (Zyxel) | not verified | unlock-airtel-router (SSH + UI unlock); aot5221zy-unlock-cli | not checked | medium | 6 | 2026-12-02 |
 | Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | not verified | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp); KOReader | not checked | medium | 6 | 2026-11-23 |
 | Eureka J15 Max | not verified | Valetudo | not checked | medium | 6 | 2026-11-25 |
 | Hanshow Nebular 154 ESL | Telink TLSR8359 | badge154 (BLE); ZBee154 (Zigbee 3.0, pairing untested) | not checked | medium | 6 | 2026-12-01 |
 | Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash); hanshow_packet_sniffer (passive RF sniffer) | not checked | medium | 6 | 2026-12-01 |
+| Jio Set-Top Box JMSC200A v2 | Amlogic (model not verified) | Housekeeping-PoC (ADB + bootloader unlock) | not checked | medium | 6 | 2026-12-02 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
 | Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | - | not checked | medium | 6 | 2026-11-22 |
 | Mova V50 | not verified | Valetudo | not checked | medium | 6 | 2026-11-22 |
@@ -41,6 +46,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC) | not checked | medium | 6 | 2026-11-23 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 5 | 2026-11-26 |
 | Hanshow Stellar-L3N ESL | Telink TLSR8359 | stellar-prog (pogo fixture + web flasher) | not checked | medium | 5 | 2026-12-01 |
+| Jio Set-Top Box JMSD200A | Amlogic (model not verified) | JioSTB-JMSD200A-Unlock (ADB, debloat) | not checked | medium | 5 | 2026-12-02 |
 | QUBO Q400 smart air purifier | not verified | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 5 | 2026-11-24 |
 | Qubo Smart Wi-Fi Video Doorbell Pro | unknown | ha-qubo-doorbell (local P2P stream, needs Qubo account) | not checked | medium | 5 | 2026-12-01 |
 | Sunmi V2 handheld Android POS | MediaTek (exact part not verified) | Magisk-rooted stock (Android 7.1); TWRP (requires root) | not checked | medium | 5 | 2026-11-29 |

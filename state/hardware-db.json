@@ -4713,6 +4713,586 @@
           "text": "RV1001AEC and UR2360EEUS have the local interface locked."
         }
       ]
+    },
+    {
+      "id": "dev-jio-jidu6j11-ax6000",
+      "name": "JioRouter AX6000 (JIDU6J11 series)",
+      "maker": "Reliance Jio",
+      "model": "JIDU6111/6411/6611/6711/6811/6911",
+      "revision": "all six SKUs",
+      "sector": "C",
+      "soc": "Qualcomm IPQ9554 (4x Cortex-A73, 1488 MHz fused on one unit)",
+      "ram": "512 MB DDR4",
+      "storage": "256 MB SPI-NAND",
+      "connectivity": "Wi-Fi 6 (4 or 8 antennas by SKU), Ethernet",
+      "interfaces": [
+        "UART (3.3 V on 6111/6411/6611, 1.8 V on 6711/6811/6911)",
+        "USB"
+      ],
+      "bootloader": "U-Boot interruptible over UART; TFTP initramfs boot",
+      "secure_boot": "not a blocker per PR",
+      "alt_firmware": [
+        "OpenWrt (PR #26498, unmerged)",
+        "jidu6j11-openwrt daily snapshots",
+        "jidu6411-nas-firmware",
+        "MAXNET (unverified)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "OpenWrt PR #26498 open with approvals on 2026-11-26; per-SKU images required; 2.4 GHz needs q6_region fix."
+        }
+      ]
+    },
+    {
+      "id": "dev-zyxel-airtel-aot5221zy",
+      "name": "Airtel Xstream Fiber ONT AOT5221ZY (Zyxel)",
+      "maker": "Zyxel (for Airtel)",
+      "model": "AOT5221ZY / AOT5222ZY / PMG5617-R20B",
+      "revision": "firmware R_2.17, R_2.26, R_2.29",
+      "sector": "C",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "GPON, Wi-Fi, Ethernet",
+      "interfaces": [],
+      "bootloader": "stock",
+      "secure_boot": "n/a (config-level unlock)",
+      "alt_firmware": [
+        "unlock-airtel-router (SSH + UI unlock)",
+        "aot5221zy-unlock-cli"
+      ],
+      "power": "mains adapter",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Config backup/restore unlock enables SSH and hidden UI; no alternative firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-nokia-airtel-aot4221nk-g1426gc",
+      "name": "Airtel ONT AOT4221NK (Nokia G-1426G-C)",
+      "maker": "Nokia (for Airtel)",
+      "model": "G-1426G-C / AOT4221NK",
+      "revision": "",
+      "sector": "C",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "GPON, Wi-Fi, Ethernet",
+      "interfaces": [],
+      "bootloader": "stock",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "airtel-AOT4221NK-bridge-mode"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Bridge-mode enable guide only (created 2026-11-26)."
+        }
+      ]
+    },
+    {
+      "id": "dev-jio-jidu6401-airfiber",
+      "name": "Jio AirFiber indoor unit JIDU6401",
+      "maker": "Reliance Jio",
+      "model": "JIDU6401",
+      "revision": "",
+      "sector": "C",
+      "soc": "MediaTek MT7986 (Filogic 830)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 6, Ethernet to Sercomm 5G ODU",
+      "interfaces": [],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "OpenWrt (per unlock-jio-router guide)",
+        "MAXNET (unverified)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Guide documents VLAN 1015, WAN MAC clone, 464XLAT needed on Jio 5G SA."
+        }
+      ]
+    },
+    {
+      "id": "dev-glinet-gl-mt6000",
+      "name": "GL.iNet Flint 2 GL-MT6000",
+      "maker": "GL.iNet",
+      "model": "GL-MT6000",
+      "revision": "",
+      "sector": "C",
+      "soc": "MediaTek MT7986",
+      "ram": "1 GB",
+      "storage": "8 GB eMMC",
+      "connectivity": "Wi-Fi 6, 2x 2.5GbE",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "open (vendor OpenWrt-based)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "vanilla OpenWrt",
+        "GL.iNet 4.11.3 (fixed)"
+      ],
+      "power": "mains adapter",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "GoodCloud incident 2026-11-20: community saw root shells and an older backdoor on MT6000 units. Reinstall without Keep Settings before using a used unit. SoC/RAM from general knowledge, not re-verified today."
+        }
+      ]
+    },
+    {
+      "id": "dev-sophos-xgs2300",
+      "name": "Sophos XGS 2300 firewall",
+      "maker": "Sophos",
+      "model": "XGS 2300",
+      "revision": "",
+      "sector": "C",
+      "soc": "x86 host + Marvell OCTEON TX NPU on PCIe (177d:a300)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "12 NPU front ports, SFP (untested)",
+      "interfaces": [
+        "serial console"
+      ],
+      "bootloader": "standard x86 boot",
+      "secure_boot": "not a blocker per project",
+      "alt_firmware": [
+        "pfSense CE + xgs_octep",
+        "Linux xgs-octeon-linux"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "pfSense CE 2.9.2 tested; NPU flow offload stalls after ~550 frames (off by default)."
+        }
+      ]
+    },
+    {
+      "id": "dev-qnap-ts328",
+      "name": "QNAP TS-328",
+      "maker": "QNAP",
+      "model": "TS-328",
+      "revision": "",
+      "sector": "C",
+      "soc": "Realtek RTD1296 (4x Cortex-A53)",
+      "ram": "2 GB",
+      "storage": "eMMC + 3 SATA bays",
+      "connectivity": "2x GbE, USB 3",
+      "interfaces": [
+        "UART",
+        "PCIe"
+      ],
+      "bootloader": "vendor U-Boot checks CRC32 only",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "ts328-unchained (Linux 6.18 + Debian 12)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "USB Copy button boots from USB stick for non-destructive testing."
+        }
+      ]
+    },
+    {
+      "id": "dev-nokia-g240g-e",
+      "name": "Nokia G-240G-E GPON ONT",
+      "maker": "Nokia",
+      "model": "G-240G-E",
+      "revision": "board 3FE46918AAAA",
+      "sector": "C",
+      "soc": "EcoNet EN751221 (MIPS 34Kc BE, 2 VPE, 900 MHz)",
+      "ram": "256 MB DDR3",
+      "storage": "128 MB SPI-NAND",
+      "connectivity": "GPON, 4x GbE (MT7530)",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "RAM chainload of custom bootloader",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "nokia-g240ge-bringup (mainline 7.4-rc1)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Mainline bring-up; GPON under mainline not shown working."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-ex530v-v1",
+      "name": "TP-Link EX530v v1",
+      "maker": "TP-Link",
+      "model": "EX530v",
+      "revision": "v1",
+      "sector": "C",
+      "soc": "Airoha/EcoNet EN7523 (dual-core ARM, 32-bit mode)",
+      "ram": "512 MB",
+      "storage": "512 MB SPI-NAND",
+      "connectivity": "Wi-Fi 6 MT7916, 4x GbE",
+      "interfaces": [
+        "UART 3.3 V",
+        "USB"
+      ],
+      "bootloader": "EcoNet U-Boot 2014, dual A/B; slot B empty",
+      "secure_boot": "not observed",
+      "alt_firmware": [
+        "OpenWrt 6.18.55 (laserbirdx)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "PPE + WED offload working per README."
+        }
+      ]
+    },
+    {
+      "id": "dev-gemtek-xg2010g",
+      "name": "Gemtek XG2010G 10G-PON ONT",
+      "maker": "Gemtek",
+      "model": "XG2010G",
+      "revision": "",
+      "sector": "C",
+      "soc": "Airoha AN7581 / EN7581 (4x A53)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "XG-PON/GPON, 2x 10GbE, 2.5GbE, 1GbE",
+      "interfaces": [],
+      "bootloader": "Wiro U-Boot (GPL)",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "Wiro OpenWrt/iStoreOS (paid flasher)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Flashing tool closed-source and paid per device; 9 Gbps claim unverified."
+        }
+      ]
+    },
+    {
+      "id": "dev-jio-jmsc200a-v2",
+      "name": "Jio Set-Top Box JMSC200A v2",
+      "maker": "Reliance Jio",
+      "model": "JMSC200A",
+      "revision": "v2",
+      "sector": "A",
+      "soc": "Amlogic (model not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet, USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "lock bit in U-Boot env; unlock via CVE-2024-31317 if patch <= 2024-05",
+      "secure_boot": "AML burn mode disabled",
+      "alt_firmware": [
+        "Housekeeping-PoC (ADB + bootloader unlock)"
+      ],
+      "power": "mains adapter",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Stage 1 ADB via fake TR-069 (GenieACS); Stage 2 can brick."
+        }
+      ]
+    },
+    {
+      "id": "dev-jio-jmsd200a",
+      "name": "Jio Set-Top Box JMSD200A",
+      "maker": "Reliance Jio",
+      "model": "JMSD200A",
+      "revision": "",
+      "sector": "A",
+      "soc": "Amlogic (model not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet",
+      "interfaces": [],
+      "bootloader": "see Housekeeping-PoC",
+      "secure_boot": "AML burn mode disabled",
+      "alt_firmware": [
+        "JioSTB-JMSD200A-Unlock (ADB, debloat)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Tested on Android 11 patch 2024-06-05 for Stage 1 only."
+        }
+      ]
+    },
+    {
+      "id": "dev-fiberhome-hg680p",
+      "name": "HG680P set-top box (Indonesia)",
+      "maker": "FiberHome",
+      "model": "HG680P",
+      "revision": "",
+      "sector": "C",
+      "soc": "Amlogic S905X",
+      "ram": "1-2 GB",
+      "storage": "eMMC",
+      "connectivity": "Ethernet, USB",
+      "interfaces": [],
+      "bootloader": "Armbian-bootable (community)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "Armbian",
+        "cctv-nvr"
+      ],
+      "power": "5 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Used as a local NVR with YOLOX-nano person detection."
+        }
+      ]
+    },
+    {
+      "id": "dev-asus-chromebook-cm1406-tarkin",
+      "name": "ASUS Chromebook CM1406",
+      "maker": "ASUS",
+      "model": "CM1406",
+      "revision": "google,tarkin",
+      "sector": "C",
+      "soc": "MediaTek MT8189 (Kompanio 540), Mali-G57 MC2",
+      "ram": "",
+      "storage": "eMMC",
+      "connectivity": "Wi-Fi MT7925",
+      "interfaces": [],
+      "bootloader": "ChromeOS verified boot; Developer Mode",
+      "secure_boot": "yes",
+      "alt_firmware": [
+        "Kali ARM64 USB scripts (untested on hardware)"
+      ],
+      "power": "battery",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "No mainline DT for tarkin; project tested only in an x86 sandbox."
+        }
+      ]
+    },
+    {
+      "id": "dev-netgear-readynas-rn104",
+      "name": "NETGEAR ReadyNAS RN104",
+      "maker": "NETGEAR",
+      "model": "RN104",
+      "revision": "",
+      "sector": "C",
+      "soc": "armhf (Marvell; not re-verified today)",
+      "ram": "",
+      "storage": "4 bays",
+      "connectivity": "GbE",
+      "interfaces": [],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "JecoNAS OS (AI-built; RN104 status unclear)"
+      ],
+      "power": "mains",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "README table lists amd64 build only."
+        }
+      ]
     }
   ],
   "projects": [
@@ -4789,7 +5369,7 @@
         "dev-proscenic-m6pro-crl200s",
         "dev-roborock-s5max"
       ],
-      "stars": 42,
+      "stars": 46,
       "last_commit": "2026-09-20",
       "archived": false,
       "momentum": "stalled",
@@ -4798,7 +5378,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-02",
       "notes": [
         {
           "date": "2026-11-19",
@@ -4807,6 +5387,10 @@
         {
           "date": "2026-11-21",
           "text": "Re-verified: 42 stars, last push still 2026-09-20 (2 months quiet)."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Re-verified: 46 stars, last push 2026-09-20; no material change."
         }
       ]
     },
@@ -5462,7 +6046,7 @@
       "name": "hp-laser-1008a-macos",
       "url": "https://github.com/Kuberwastaken/hp-laser-1008a-macos",
       "devices": [],
-      "stars": 176,
+      "stars": 178,
       "last_commit": "2026-10-04",
       "archived": false,
       "momentum": "steady",
@@ -5471,8 +6055,13 @@
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Re-verified: 178 stars, last push 2026-10-04; no material change."
+        }
+      ],
       "id": "proj-github-kuberwastaken-hp-laser-1008a-macos"
     },
     {
@@ -5488,8 +6077,13 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
-      "notes": [],
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Re-verified: 2 stars, last push 2026-05-30; no material change."
+        }
+      ],
       "id": "proj-github-davidclawson-ripcord"
     },
     {
@@ -9395,6 +9989,483 @@
           "text": "Created 2026-11-29."
         }
       ]
+    },
+    {
+      "id": "proj-github-remotetohome-io-gl-security-incident-2026",
+      "name": "GL.iNet incident 2026 findings",
+      "url": "https://github.com/RemoteToHome-io/gl-security-incident-2026",
+      "devices": [
+        "dev-glinet-gl-mt6000"
+      ],
+      "stars": 29,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Field survey + malware analysis + detection guidance",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "175 of 216 managed routers showed signs; reinstall with Keep Settings off is the only clean method they found."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-admonstrator-glinet-csa-2026-01",
+      "name": "gl-helper triage (CSA-2026-01)",
+      "url": "https://github.com/admonstrator/glinet-csa-2026-01",
+      "devices": [
+        "dev-glinet-gl-mt6000"
+      ],
+      "stars": 38,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Read-only detection, evidence archive, optional fix",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Does not replace a reinstall."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gl-inet-cve-issues",
+      "name": "GL.iNet CVE-issues",
+      "url": "https://github.com/gl-inet/CVE-issues",
+      "devices": [
+        "dev-glinet-gl-mt6000"
+      ],
+      "stars": 14,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Vendor vulnerability reports",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "high",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Updated 2026-11-24 with incident-era reports."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sahilb69-jidu6j11-openwrt",
+      "name": "JioRouter AX6000 OpenWrt snapshots",
+      "url": "https://github.com/SahilB69/jidu6j11-openwrt",
+      "devices": [
+        "dev-jio-jidu6j11-ax6000"
+      ],
+      "stars": 25,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Daily per-SKU sysupgrade + initramfs images",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Companion to openwrt/openwrt#26498 (open)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-theabvolt-jidu6411-nas-firmware",
+      "name": "JIDU6411 NAS firmware",
+      "url": "https://github.com/TheABvolt/jidu6411-nas-firmware",
+      "devices": [
+        "dev-jio-jidu6j11-ax6000"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt NAS build (Samba, OpenCloud, Syncthing) + QEMU twin",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Created 2026-11-29."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ohhmax-maxnet",
+      "name": "MAXNET Router OS",
+      "url": "https://github.com/ohhmax/maxnet",
+      "devices": [
+        "dev-jio-jidu6j11-ax6000",
+        "dev-jio-jidu6401-airfiber"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Claimed OpenWrt distro with custom UI; unverified",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "README contains Gemini/Antigravity agent paths."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-marufagul-unlock-jio-router",
+      "name": "Unlock Jio Router guide",
+      "url": "https://github.com/marufagul/unlock-jio-router",
+      "devices": [
+        "dev-jio-jidu6401-airfiber"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Jio VLAN/464XLAT/MAC docs + diagnostics",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-sanidhyy-unlock-airtel-router",
+      "name": "Unlock Airtel Router",
+      "url": "https://github.com/sanidhyy/unlock-airtel-router",
+      "devices": [
+        "dev-zyxel-airtel-aot5221zy"
+      ],
+      "stars": 76,
+      "last_commit": "2026-11-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SSH + UI unlock on AOT5221ZY/AOT5222ZY/PMG5617-R20B",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-siddharthdotnet-aot5221zy-unlock-cli",
+      "name": "AOT5221ZY unlock CLI",
+      "url": "https://github.com/SiddharthDotNet/aot5221zy-unlock-cli",
+      "devices": [
+        "dev-zyxel-airtel-aot5221zy"
+      ],
+      "stars": 10,
+      "last_commit": "2026-11-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "UI unlock, config decrypt, SSH; firmware allowlist",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-abhimortal6-airtel-aot4221nk-bridge-mode",
+      "name": "AOT4221NK bridge mode",
+      "url": "https://github.com/abhimortal6/airtel-AOT4221NK-bridge-mode",
+      "devices": [
+        "dev-nokia-airtel-aot4221nk-g1426gc"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Bridge mode guide",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-turtle2a-xgs-octeon-pfsense",
+      "name": "xgs_octep pfSense driver",
+      "url": "https://github.com/turtle2a/xgs-octeon-pfsense",
+      "devices": [
+        "dev-sophos-xgs2300"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "pfSense CE on XGS 2300; ports + NAT work; offload partial",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-turtle2a-xgs-octeon-linux",
+      "name": "xgs-octeon-linux",
+      "url": "https://github.com/turtle2a/xgs-octeon-linux",
+      "devices": [
+        "dev-sophos-xgs2300"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux OCTEP driver for XGS appliances",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Not read in depth today."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-huskerminion-ts328-unchained",
+      "name": "ts328-unchained",
+      "url": "https://github.com/HuskerMinion/ts328-unchained",
+      "devices": [
+        "dev-qnap-ts328"
+      ],
+      "stars": 4,
+      "last_commit": "2026-11-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux 6.18 + Debian 12, nearly all hardware working",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Same author as TECHO5."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thedjvg-nokia-g240ge-bringup",
+      "name": "Nokia G-240G-E bring-up",
+      "url": "https://github.com/TheDJVG/nokia-g240ge-bringup",
+      "devices": [
+        "dev-nokia-g240g-e"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Custom bootloader, QEMU model, mainline 7.4-rc1 patches",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-laserbirdx-tplink-ex530v-openwrt",
+      "name": "OpenWrt for TP-Link EX530v",
+      "url": "https://github.com/laserbirdx/tplink-ex530v-openwrt",
+      "devices": [
+        "dev-tplink-ex530v-v1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt in slot B, PPE/WED offload",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-orangeyoo-xg2010g-an7581-openwrt-istoreos-10g-pon",
+      "name": "Wiro XG2010G firmware",
+      "url": "https://github.com/orangeyoo/XG2010G-AN7581-OpenWrt-iStoreOS-10G-PON",
+      "devices": [
+        "dev-gemtek-xg2010g"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "GPL firmware; paid closed flasher",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Maintainer cites heavy AI compute for driver porting."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-stevejboyle-sjb-os",
+      "name": "SJB-OS",
+      "url": "https://github.com/stevejboyle/sjb-os",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Firewall appliance OS built by Claude Code; lab-only",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "58 releases in 22 days, about 43.4 human hours."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jecocha-jeconas",
+      "name": "JecoNAS OS",
+      "url": "https://github.com/Jecocha/JecoNAS",
+      "devices": [
+        "dev-netgear-readynas-rn104"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debian 13 NAS OS; amd64 build listed",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Built with Antigravity."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nxfrz-kali-linux-arm64-asus-chromebook-cm1406",
+      "name": "Kali on CM1406",
+      "url": "https://github.com/nxfrz/kali-linux-arm64-asus-chromebook-cm1406",
+      "devices": [
+        "dev-asus-chromebook-cm1406-tarkin"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Scripts only; hardware steps unverified",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-jfc-group-housekeeping-poc",
+      "name": "Housekeeping",
+      "url": "https://github.com/JFC-Group/Housekeeping-PoC",
+      "devices": [
+        "dev-jio-jmsc200a-v2"
+      ],
+      "stars": 292,
+      "last_commit": "2026-11-04",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ADB via fake TR-069; bootloader unlock via CVE-2024-31317",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Created 2026-10-24."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-4sudosu-jiostb-jmsd200a-unlock",
+      "name": "JioSTB JMSD200A Unlock",
+      "url": "https://github.com/4sudosu/JioSTB-JMSD200A-Unlock",
+      "devices": [
+        "dev-jio-jmsd200a"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Wrapper with AI.md agent manual",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
+    },
+    {
+      "id": "proj-github-ahwanulm-cctv-nvr",
+      "name": "CCTV NVR on Amlogic STB",
+      "url": "https://github.com/ahwanulm/cctv-nvr",
+      "devices": [
+        "dev-fiberhome-hg680p"
+      ],
+      "stars": 39,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Local NVR, PTZ, motion + YOLOX-nano person detection",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-02",
+      "last_verified": "2026-12-02",
+      "notes": []
     }
   ],
   "discussions": [
@@ -9684,6 +10755,20 @@
       "title": "Claude and Codex block users reverse-engineering their gear (search summary only)",
       "date": "undated",
       "first_seen": "2026-12-01"
+    },
+    {
+      "id": "disc-github-openwrt-pr26498-jidu6j11",
+      "url": "https://github.com/openwrt/openwrt/pull/26498",
+      "title": "Add support for the JioRouter AX6000 (JIDU6J11 series)",
+      "date": "2026-11-05",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "id": "disc-glinet-forum-security-notice-2026-11-20",
+      "url": "https://forum.gl-inet.com/t/2026-11-20-gl-inet-security-notice-goodcloud-kvm-routers/73056",
+      "title": "GL.iNet security notice: GoodCloud, KVM, routers (blocked here; quoted via community repos)",
+      "date": "2026-11-20",
+      "first_seen": "2026-12-02"
     }
   ]
 }
