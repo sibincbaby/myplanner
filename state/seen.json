@@ -6833,5 +6833,55 @@
     "url": "https://github.com/smallwat3r/claude-airlock",
     "title": "Claude Airlock – spy on a sandboxed Claude Code",
     "date_seen": "2026-12-03"
+  },
+  {
+    "url": "https://github.com/itertius/jot-agent",
+    "title": "jot-agent: Claude-vision expense tracker with MCP server",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/JustVugg/cubicle",
+    "title": "Cubicle: pixel-art office where AI agents work on your repo",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/danhhuynh/agent-hub",
+    "title": "Agent Hub: local web UI for many Claude Code sessions",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/ncuria/nogt",
+    "title": "Nogt: self-hosted remote control for Claude Code",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/thepisarev/starling",
+    "title": "Starling: self-hosted Telegram bridge for Claude Code sessions",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://heyatom.ai/",
+    "title": "Atom (HeyAtom): macOS voice assistant that coordinates coding agents",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "title": "Ratchet: lint and enforce CLAUDE.md, AGENTS.md and SKILL.md as deterministic rules",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://pogon.build",
+    "title": "Pogon: decision queue and software factory for Claude Code and Codex agents",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/abhay-chauhan25/omnis-ai",
+    "title": "OMNIS: Claude-powered personal assistant for macOS with notch panel and approvals",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/ruibin666/ds_dot",
+    "title": "ds_dot: personal AI assistant with Flutter mobile client and DSH kernel",
+    "date_seen": "2026-12-04"
   }
 ]
