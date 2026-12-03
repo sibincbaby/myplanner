@@ -3342,5 +3342,53 @@
   {
     "app": "AWS Service Quotas (with Quota Request Templates and Organizations quota management)",
     "date_seen": "2026-12-02"
+  },
+  {
+    "app": "Gmail filters, labels, send-as and forwarding (Gmail API settings endpoints); Sieve/ManageSieve as optional self-hosted backend",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Microsoft Excel workbooks (formulas, dynamic arrays, LET/LAMBDA, named ranges, conditional formatting, data validation)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Shopify Online Store 2.0 themes (Liquid, sections, blocks, JSON templates, Theme Editor + Shopify CLI)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Google Drive / OneDrive (bulk file organization, search operators, sharing and permissions cleanup)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "FluentCRM (self-hosted WordPress/WooCommerce marketing automation); MailPoet as sibling connector",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Meta Commerce Manager (Facebook/Instagram Shops, Product Catalogs, product sets, feeds, Collaborative Ads)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Twenty CRM (open-source, self-hostable) as migration target from HubSpot/Pipedrive/Salesforce",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Google Forms (Forms API: sections, branching logic, quizzes, response validation)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Salesforce Data Cloud (Data 360)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Cookie consent + Google Consent Mode v2 + Shopify Customer Privacy API stack (Cookiebot/Usercentrics/OneTrust; open-source Klaro)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Google Cloud VPC Service Controls (Access Context Manager)",
+    "date_seen": "2026-12-04"
+  },
+  {
+    "app": "Apache Hop (Hop GUI, Hop Run, Hop Server, Hop Web)",
+    "date_seen": "2026-12-04"
   }
 ]
