@@ -5293,6 +5293,478 @@
           "text": "README table lists amd64 build only."
         }
       ]
+    },
+    {
+      "id": "dev-dji-goggles3-e3t",
+      "name": "DJI Goggles 3",
+      "maker": "DJI",
+      "model": "Goggles 3 (e3t_zv902)",
+      "revision": "firmware 01.00.1300-01.00.1600",
+      "sector": "D",
+      "soc": "4x Cortex-A55 (DJI E3T platform)",
+      "ram": "~450 MB + 150 MB zram",
+      "storage": "eMMC ~7.3 GB + microSD",
+      "connectivity": "DJI O4 radio (internal Sparrow2 modem), USB-C",
+      "interfaces": [
+        "USB-C (RNDIS, ADB, DUML bulk)"
+      ],
+      "bootloader": "DJI IM*H boot container, not an Android boot image",
+      "secure_boot": "dm-verity (restart_on_corruption), SELinux enforcing; no known unbrick path",
+      "alt_firmware": [
+        "tinkerglass mod platform (fw 01.00.1600)",
+        "Shramko Goggles Link (PC display + head tracking)",
+        "natartos / toolya"
+      ],
+      "power": "battery headset",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Owner tools enable a root ADB service session over USB; mods live in /vendor or RAM only. Writing /system bricks the unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-dji-goggles-n3",
+      "name": "DJI Goggles N3",
+      "maker": "DJI",
+      "model": "Goggles N3",
+      "revision": "firmware 0900 only",
+      "sector": "D",
+      "soc": "not verified (Verisilicon vc8000e/vc8000d codec blocks)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "DJI O4 radio, USB-C",
+      "interfaces": [
+        "USB-C (RNDIS, ADB)"
+      ],
+      "bootloader": "not verified",
+      "secure_boot": "dm-verity (restart_on_corruption)",
+      "alt_firmware": [
+        "N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods)"
+      ],
+      "power": "battery headset",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Root is session-only and gone after reboot; tested on firmware 0900 only."
+        }
+      ]
+    },
+    {
+      "id": "dev-narwal-freo-x-ultra",
+      "name": "Narwal Freo X Ultra",
+      "maker": "Narwal",
+      "model": "Freo X Ultra (board IP1221-S)",
+      "revision": "fw v01.09.01.00",
+      "sector": "D",
+      "soc": "Allwinner sun50iw10p1 (MR813 class), Tina Linux 3.5.1",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "not verified",
+      "secure_boot": "robot TLS clients validate certificates",
+      "alt_firmware": [
+        "narwal-offline (local cloud emulator, config-only, reversible)"
+      ],
+      "power": "mains dock",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Local cloud works end to end on one owner's robot (2026-11-18). Other Freo models untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-roborock-p20-a184",
+      "name": "Roborock P20 (China market)",
+      "maker": "Roborock",
+      "model": "roborock.vacuum.a184",
+      "revision": "CN market",
+      "sector": "D",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi, BLE provisioning",
+      "interfaces": [],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "local_roborock_server + roborock-p20-offline CLI"
+      ],
+      "power": "mains dock",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Fully local control incl. camera live view on one unit; CN units are a known limitation upstream."
+        }
+      ]
+    },
+    {
+      "id": "dev-dji-agras-t100-mid360-agras",
+      "name": "DJI Agras T100 LiDAR (MID360-agras)",
+      "maker": "DJI / Livox",
+      "model": "Agricultural Mid-360 variant with Type-C connector",
+      "revision": "as fitted to Agras T100",
+      "sector": "D",
+      "soc": "not verified",
+      "ram": "n/a",
+      "storage": "n/a",
+      "connectivity": "100BASE-TX Ethernet over the Type-C connector (not USB)",
+      "interfaces": [
+        "Ethernet",
+        "PPS input",
+        "GPS message input (unverified)"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO)",
+        "T100-LiDAR (sdcnm, gandizm)",
+        "mid360-agras-tools"
+      ],
+      "power": "11 V, ~3.8 W",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Stock firmware streams on power-up; a config command opens the masked ~65 degree sector until next power cycle. Supply range not established."
+        }
+      ]
+    },
+    {
+      "id": "dev-mondo-beni-lz110",
+      "name": "Mondo Robotics Beni",
+      "maker": "Mondo Robotics",
+      "model": "LZ110 / LZ100",
+      "revision": "fw V26.10 / V26.11",
+      "sector": "D",
+      "soc": "D-Robotics Sunrise X5 (8x A55, 10 TOPS BPU) + A3 camera SoC",
+      "ram": "not verified",
+      "storage": "eMMC ~32 GB class, A/B",
+      "connectivity": "Wi-Fi, BLE, UWB tracker",
+      "interfaces": [
+        "USB-C gadget (MSD, RNDIS, gated ADB)"
+      ],
+      "bootloader": "U-Boot A/B",
+      "secure_boot": "V26.11 adds dm-verity on mondo.img; hbre partition unsigned",
+      "alt_firmware": [
+        "BeniBust (owner root, V26.11)",
+        "open_ineb protocol docs/tools",
+        "Open-Beni official models and RL policies"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Vendor publishes MIT robot models and policies; community root on V26.11. Future OTAs may close it."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-hoverboard-gen2x-mm32",
+      "name": "Split (Gen2.x) hoverboard mainboard with MindMotion MM32",
+      "maker": "various",
+      "model": "Gen2.x split boards",
+      "revision": "MM32SPIN05/F031 tested; SPIN06/SPIN25 build only",
+      "sector": "D",
+      "soc": "MindMotion MM32SPIN05PF / MM32F031",
+      "ram": "n/a",
+      "storage": "32 KB flash image",
+      "connectivity": "UART",
+      "interfaces": [
+        "SWD",
+        "UART"
+      ],
+      "bootloader": "SWD flash",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "Hoverboard-Firmware-Hack-Gen2.X-MM32 (FOC, ODrive CANSimple over UART)"
+      ],
+      "power": "36 V pack",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Turns e-waste hoverboard halves into ROS 2-usable BLDC controllers. Battery pack handling is the main hazard."
+        }
+      ]
+    },
+    {
+      "id": "dev-mks-servo42c-v11",
+      "name": "MKS SERVO42C closed-loop stepper driver",
+      "maker": "Makerbase",
+      "model": "SERVO42C",
+      "revision": "fw V1.1.3",
+      "sector": "D",
+      "soc": "HDSC HC32L130",
+      "ram": "n/a",
+      "storage": "64 KiB flash",
+      "connectivity": "UART",
+      "interfaces": [
+        "UART bootloader"
+      ],
+      "bootloader": "UART bootloader",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "OpenSERVO42C reconstruction + custom R02"
+      ],
+      "power": "12-24 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Custom R02 flashed on one unit; factory C build not byte-identical."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-simatic-s7-226-cn-clone",
+      "name": "Chinese S7-226 CN-compatible PLC",
+      "maker": "unbranded",
+      "model": "S7-226 CN compatible",
+      "revision": "APM32E10x-based",
+      "sector": "D",
+      "soc": "Geehy APM32E10x",
+      "ram": "64 KiB SRAM",
+      "storage": "512 KiB flash",
+      "connectivity": "RS-485 / PPI (not verified)",
+      "interfaces": [
+        "SWD (not verified)"
+      ],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "SIMATIC_S7_226_CN_Reverse (Ghidra-derived source reconstruction)"
+      ],
+      "power": "24 V",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Source reconstruction builds; no hardware run reported."
+        }
+      ]
+    },
+    {
+      "id": "dev-codie-robot-stm32",
+      "name": "Codie educational robot",
+      "maker": "Codie",
+      "model": "Codie",
+      "revision": "STM32F0/G0-class, 128 KB",
+      "sector": "D",
+      "soc": "STM32F072/G071-class (inferred)",
+      "ram": "16 KB",
+      "storage": "128 KB flash",
+      "connectivity": "BLE",
+      "interfaces": [
+        "USB DFU"
+      ],
+      "bootloader": "USB DFU",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "codie-firmware Rust port (119/119 features, not flashed yet)"
+      ],
+      "power": "battery",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Rust port passes host tests; on-hardware flash test still pending."
+        }
+      ]
+    },
+    {
+      "id": "dev-segway-gt3-zt3-f3-x3",
+      "name": "Segway GT3 / ZT3 / F3 controllers (x3 platform)",
+      "maker": "Segway-Ninebot",
+      "model": "x3 VCU + MCU",
+      "revision": "AT32F415",
+      "sector": "F",
+      "soc": "Artery AT32F415 (Cortex-M4)",
+      "ram": "n/a",
+      "storage": "64 KB slot",
+      "connectivity": "CAN",
+      "interfaces": [
+        "SWD",
+        "CAN"
+      ],
+      "bootloader": "4 KB x3 bootloader",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "x3-vcu-fw / x3-mcu-fw / x3-vcu-boot (open rewrites)"
+      ],
+      "power": "scooter pack",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Open rewrites build; no ride test reported. Road-legal limits apply."
+        }
+      ]
+    },
+    {
+      "id": "dev-cecotec-conga-4090-crl300",
+      "name": "Cecotec Conga 4090",
+      "maker": "Cecotec / 3irobotix",
+      "model": "CECOTECCRL300",
+      "revision": "S3.3.8",
+      "sector": "D",
+      "soc": "not verified (3irobotix)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "conga-4090-map-loss-fix (log-server patch)"
+      ],
+      "power": "mains dock",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Fixes map loss by patching the log cleaner; one firmware build only."
+        }
+      ]
     }
   ],
   "projects": [
@@ -5307,7 +5779,7 @@
         "dev-eureka-j15max",
         "dev-dreame-l40ultra-r2492"
       ],
-      "stars": 10055,
+      "stars": 10101,
       "last_commit": "2026-11-21",
       "archived": false,
       "momentum": "steady",
@@ -5316,7 +5788,7 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-03",
       "notes": [
         {
           "date": "2026-11-19",
@@ -5333,6 +5805,10 @@
         {
           "date": "2026-11-25",
           "text": "Re-verified: Latest tag still 2026.10.0."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Re-verified: pushed 2026-11-21."
         }
       ]
     },
@@ -5581,8 +6057,8 @@
       "name": "dji-firmware-tools",
       "url": "https://github.com/o-gs/dji-firmware-tools",
       "devices": [],
-      "stars": 2309,
-      "last_commit": "2026-11-11",
+      "stars": 2324,
+      "last_commit": "2026-11-29",
       "archived": false,
       "momentum": "steady",
       "works": "Analysis/RE toolkit, not an unlock; newer signatures reportedly unsupported",
@@ -5590,7 +6066,7 @@
       "score": 5,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-03",
       "notes": [
         {
           "date": "2026-11-19",
@@ -5599,6 +6075,10 @@
         {
           "date": "2026-11-21",
           "text": "Re-verified: 2309 stars, last push 2026-11-11. No material change."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Re-verified: active, pushed 2026-11-29."
         }
       ]
     },
@@ -6309,7 +6789,7 @@
       "devices": [
         "dev-chrysler-sbec-56030117"
       ],
-      "stars": 318,
+      "stars": 463,
       "last_commit": "2026-11-10",
       "archived": false,
       "momentum": "rising",
@@ -6318,11 +6798,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-03",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "GPL-3.0, created 2026-11-10. AGENTS.md + .claude/skills playbooks. Smog-test outcome reported inconsistently in press."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Re-verified: 463 stars (was 318)."
         }
       ]
     },
@@ -6377,8 +6861,8 @@
       "devices": [
         "dev-gm-aaos-ev-headunit"
       ],
-      "stars": 204,
-      "last_commit": "2026-11-17",
+      "stars": 213,
+      "last_commit": "2026-12-02",
       "archived": false,
       "momentum": "rising",
       "works": "Wireless AA + USB CarPlay on GM AAOS; maintainer-validated 2024 Blazer EV",
@@ -6386,11 +6870,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-03",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-04-01; tag v0.1.94. Install via own Play Console internal test; CarPlay needs own MFi auth pair."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Re-verified: pushed 2026-12-02."
         }
       ]
     },
@@ -8841,21 +9329,27 @@
       "id": "proj-github-sdcnm-t100-lidar",
       "name": "T100-LiDAR",
       "url": "https://github.com/sdcnm/T100-LiDAR",
-      "devices": [],
-      "stars": 8,
+      "devices": [
+        "dev-dji-agras-t100-mid360-agras"
+      ],
+      "stars": 10,
       "last_commit": "2026-11-23",
       "archived": false,
       "momentum": "rising",
-      "works": "Unofficial Python UDP driver/protocol for a DJI 'T100' LiDAR; simulator only demonstrates synthetic points",
+      "works": "Unofficial Python UDP driver/protocol for the DJI Agras T100 LiDAR (agricultural Mid-360 variant)",
       "ai_assisted": false,
-      "score": 4,
-      "confidence": "low",
+      "score": 5,
+      "confidence": "medium",
       "first_seen": "2026-11-26",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-03",
       "notes": [
         {
           "date": "2026-11-26",
           "text": "Which DJI product carries this LiDAR not verified."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Product now identified as the DJI Agras T100 agricultural drone LiDAR; at least five sibling repos with real-hardware drivers appeared 2026-11-18 to 2026-12-02."
         }
       ]
     },
@@ -10466,6 +10960,558 @@
       "first_seen": "2026-12-02",
       "last_verified": "2026-12-02",
       "notes": []
+    },
+    {
+      "id": "proj-github-tinkerglass-org-tinkerglass",
+      "name": "tinkerglass",
+      "url": "https://github.com/tinkerglass-org/tinkerglass",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 25,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Browser (WebUSB) mod manager for Goggles 3 fw 01.00.1600; PC display, backgrounds, sounds; never writes /system",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "AGPL-3.0; AGENTS.md for coding agents; based on toolya and natartos."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andriishramko-shramko-goggles-link",
+      "name": "Shramko Goggles Link",
+      "url": "https://github.com/AndriiShramko/shramko-goggles-link",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 72,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PC screen into Goggles 3 over USB at ~100 fps 1080p with 100 Hz head tracking (v1.3.2); Integra/Goggles 2 not built",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Maintainer invites contributors to use Claude Code/Codex; CLAUDE.md and AGENTS.md present."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-yeetlabfpv-goggles3-macos-sender",
+      "name": "goggles3-macos-sender",
+      "url": "https://github.com/YeetlabFPV/goggles3-macos-sender",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 11,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "macOS port of Shramko Goggles Link",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Not inspected in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-suhocki-dji-goggles3-pc-display",
+      "name": "dji-goggles3-pc-display",
+      "url": "https://github.com/suhocki/dji-goggles3-pc-display",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 6,
+      "last_commit": "2026-11-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "macOS PC display via toolya + natartos Eyepiece",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Not inspected in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-grom-labs-natartos",
+      "name": "natartos",
+      "url": "https://github.com/grom-labs/natartos",
+      "devices": [
+        "dev-dji-goggles3-e3t",
+        "dev-dji-goggles-n3"
+      ],
+      "stars": 12,
+      "last_commit": "2026-11-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Upstream loader/runtime the Goggles mod tools build on",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "README not inspected; referenced by tinkerglass and N3 ROOT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-e420z-dji-goggle-n3-adb-root-shell-app",
+      "name": "N3 ROOT",
+      "url": "https://github.com/E420Z/DJI-GOGGLE-N3-ADB-ROOT-SHELL-APP",
+      "devices": [
+        "dev-dji-goggles-n3"
+      ],
+      "stars": 11,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Windows control deck: session root, ADB, /vendor mods, 1080p60 goggles-to-PC stream, ~12 fps PC-to-goggles JPEG path; fw 0900 only",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "README says built with Claude Code and DeepSeek V4.1 Flash."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wdunn001-dji-goggles3-device-reference",
+      "name": "dji-goggles3-device-reference",
+      "url": "https://github.com/wdunn001/dji-goggles3-device-reference",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 6,
+      "last_commit": "2026-11-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Hardware/OS/partition reference and DUML host tools",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Source for CPU/RAM/eMMC figures."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-emmertex-narwal-offline",
+      "name": "narwal-offline",
+      "url": "https://github.com/emmertex/narwal-offline",
+      "devices": [
+        "dev-narwal-freo-x-ultra"
+      ],
+      "stars": 7,
+      "last_commit": "2026-11-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Local cloud for Freo X Ultra, config-only and reversible; working end to end 2026-11-18",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Includes a firmware-download guide written for AI agents."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mark-schultz-wu-roborock-p20-offline",
+      "name": "roborock-p20-offline",
+      "url": "https://github.com/mark-schultz-wu/roborock-p20-offline",
+      "devices": [
+        "dev-roborock-p20-a184"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local CLI control, maps and camera for a CN Roborock P20 on top of local_roborock_server",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Commit co-authored by Claude. TLS approach relies on a weakness in the robot's old trust store; not reproduced here."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-python-roborock-local-roborock-server",
+      "name": "local_roborock_server",
+      "url": "https://github.com/Python-roborock/local_roborock_server",
+      "devices": [
+        "dev-roborock-p20-a184",
+        "dev-roborock-s5max"
+      ],
+      "stars": 1477,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Local HTTPS + MQTT cloud emulator for Roborock without rooting",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "First recorded today; CN units listed as a limitation."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-akiyamayukina-mid360-agras-t100-lidar-driver",
+      "name": "mid360_agras_t100_lidar_driver",
+      "url": "https://github.com/AkiyamaYukina/mid360_agras_t100_lidar_driver",
+      "devices": [
+        "dev-dji-agras-t100-mid360-agras"
+      ],
+      "stars": 45,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Pinout, C++ driver, ROS 2 node, FAST-LIO config, Windows viewer; no Livox SDK needed; used on Jetson Orin Nano",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Commit co-authored by Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gandizm-t100-lidar",
+      "name": "T100-LiDAR (gandizm)",
+      "url": "https://github.com/gandizm/T100-LiDAR",
+      "devices": [
+        "dev-dji-agras-t100-mid360-agras"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Single-LiDAR ROS 2 driver with Livox-compatible messages",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Not inspected in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wnaanhj-mid360-agras-tools",
+      "name": "mid360-agras-tools",
+      "url": "https://github.com/wnaanhj/mid360-agras-tools",
+      "devices": [
+        "dev-dji-agras-t100-mid360-agras"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Standalone point-cloud tools (Python, Java)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Not inspected in depth."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-k5njm-open-ineb",
+      "name": "open_ineb",
+      "url": "https://github.com/k5njm/open_ineb",
+      "devices": [
+        "dev-mondo-beni-lz110"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Protocol docs (BLE, HTTP, Zenoh-over-UCP), hardware reference, companion tooling, Steam Deck controller",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "customize_fw.py not tested on live hardware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-a-bissell-benibust",
+      "name": "BeniBust",
+      "url": "https://github.com/a-bissell/BeniBust",
+      "devices": [
+        "dev-mondo-beni-lz110"
+      ],
+      "stars": 7,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Owner root SSH on V26.11 via the unsigned hbre partition; reversible",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Status badge says working; hardware-verified per awesome-beni list."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mondo-robotics-open-beni",
+      "name": "Open-Beni",
+      "url": "https://github.com/Mondo-Robotics/Open-Beni",
+      "devices": [
+        "dev-mondo-beni-lz110"
+      ],
+      "stars": 106,
+      "last_commit": "2026-11-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Official MIT URDF/MJCF models, RL locomotion pipeline and ONNX policies",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "high",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Vendor-published."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zyounginc-hoverboard-firmware-hack-gen2x-mm32",
+      "name": "Hoverboard-Firmware-Hack-Gen2.X-MM32",
+      "url": "https://github.com/ZyoungInc/Hoverboard-Firmware-Hack-Gen2.X-MM32",
+      "devices": [
+        "dev-generic-hoverboard-gen2x-mm32"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "FOC/sine/block control, ODrive CANSimple over UART, PinFinder auto-config; SPIN05/F031 hardware-tested",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Primary development on GitLab (ailife8881); GitHub is a mirror."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jackjjh03-cell-openservo42c-firmware-decompilation",
+      "name": "OpenSERVO42C",
+      "url": "https://github.com/jackjjh03-cell/OpenSERVO42C-Firmware-Decompilation",
+      "devices": [
+        "dev-mks-servo42c-v11"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Rebuildable C reconstruction of SERVO42C V1.1.3; custom R02 runs on hardware",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-houseonice-simatic-s7-226-cn-reverse",
+      "name": "SIMATIC_S7_226_CN_Reverse",
+      "url": "https://github.com/HouseOnIce/SIMATIC_S7_226_CN_Reverse",
+      "devices": [
+        "dev-generic-simatic-s7-226-cn-clone"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-06",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Ghidra-derived source reconstruction on the APM32E10x SDK; not bit-identical",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Derived from AL-255/SIMATIC-S7-226-RE."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mikes28-codie-firmware",
+      "name": "codie-firmware",
+      "url": "https://github.com/mikes28/codie-firmware",
+      "devices": [
+        "dev-codie-robot-stm32"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Rust port of decompiled firmware, 21 host tests green; not flashed",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hp197-x3-mcu-fw",
+      "name": "x3-mcu-fw",
+      "url": "https://github.com/hp197/x3-mcu-fw",
+      "devices": [
+        "dev-segway-gt3-zt3-f3-x3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Open motor-controller firmware (AT32F415); builds, flashing disabled by default",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Sibling: hp197/x3-vcu-fw."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-anderizquierdo-conga-4090-map-loss-fix",
+      "name": "conga-4090-map-loss-fix",
+      "url": "https://github.com/anderizquierdo/conga-4090-map-loss-fix",
+      "devices": [
+        "dev-cecotec-conga-4090-crl300"
+      ],
+      "stars": 1,
+      "last_commit": "2026-10-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Binary patch of log-server so maps are not deleted",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-isneoz1-revelix",
+      "name": "Revelix",
+      "url": "https://github.com/isneoz1/revelix",
+      "devices": [],
+      "stars": 10,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "MIT reverse-engineering platform exposed as an MCP server (135 tools), CLI and web UI",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "notes": [
+        {
+          "date": "2026-12-03",
+          "text": "Commit co-authored by Claude; firmware claims not tested here."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -10769,6 +11815,27 @@
       "title": "GL.iNet security notice: GoodCloud, KVM, routers (blocked here; quoted via community repos)",
       "date": "2026-11-20",
       "first_seen": "2026-12-02"
+    },
+    {
+      "id": "disc-github-roborock-p20-offline-writeup",
+      "url": "https://github.com/mark-schultz-wu/roborock-p20-offline/blob/main/docs/WRITEUP.md",
+      "title": "Roborock P20 (a184) local-control research write-up",
+      "date": "2026-11-16",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "disc-github-narwal-offline-how-it-works",
+      "url": "https://github.com/emmertex/narwal-offline/blob/main/docs/HOW_IT_WORKS.md",
+      "title": "narwal-offline: how the Freo X Ultra local cloud works",
+      "date": "2026-11-23",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "disc-github-tinkerglass-safety",
+      "url": "https://github.com/tinkerglass-org/tinkerglass/blob/main/docs/safety.md",
+      "title": "tinkerglass safety invariants for DJI Goggles 3",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-03"
     }
   ]
 }

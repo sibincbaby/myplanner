@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-02_
+_Updated 2026-12-03_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-02) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-03) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,8 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 8 | 2026-11-26 |
 | 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 7 | 2026-11-21 |
 | Creality Nebula Pad / K1 mainboard (Ingenic X2000E) | Ingenic X2000E (XBurst2, MIPS32r5) | nocry (rescue/backup/firmware install); nocry-vm (QEMU machine model); NebulaOS / SimpleAF (third-party, not verified today) | not checked | medium | 7 | 2026-11-29 |
+| DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO); T100-LiDAR (sdcnm, gandizm); mid360-agras-tools | not checked | medium | 7 | 2026-12-03 |
+| DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600); Shramko Goggles Link (PC display + head tracking); natartos / toolya | not checked | medium | 7 | 2026-12-03 |
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 7 | 2026-11-26 |
 | JD DingDong mini2 smart speaker | MediaTek MT8516 (4x Cortex-A35) | mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition) | not checked | medium | 7 | 2026-12-01 |
 | Lenovo ThinkSmart View (Teams/Zoom display) | Qualcomm APQ8053 / MSM8953 | thinksmart-ubuntu-image (Ubuntu 24.04, pmOS kernel 6.19, local voice assistant); jethac/lenovo-thinksmart-view (mainline 7.x, Arch ARM); postmarketOS lenovo-cd18781y; LineageOS 15.1 (unofficial) | not checked | medium | 7 | 2026-11-25 |
@@ -35,13 +37,14 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash); hanshow_packet_sniffer (passive RF sniffer) | not checked | medium | 6 | 2026-12-01 |
 | Jio Set-Top Box JMSC200A v2 | Amlogic (model not verified) | Housekeeping-PoC (ADB + bootloader unlock) | not checked | medium | 6 | 2026-12-02 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
-| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | - | not checked | medium | 6 | 2026-11-22 |
+| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | — | not checked | medium | 6 | 2026-11-22 |
 | Mova V50 | not verified | Valetudo | not checked | medium | 6 | 2026-11-22 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 6 | 2026-11-29 |
 | Roborock S5 Max | not verified | Valetudo; VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 6 | 2026-11-22 |
 | SES-imagotag HRD3-0210-A e-paper shelf label | Silicon Labs EFR32FG22C121F512GM40 | hacking-imagotags firmware | not checked | medium | 6 | 2026-11-24 |
 | Solum 2.9in / 1.54in e-paper shelf labels (ZBS243) | ZBS243 (8051) | OpenEPaperLink; openESL | not checked | medium | 6 | 2026-11-24 |
 | Solum EL016 / EL022 e-paper shelf labels (BG22) | EFR32BG22C224F512IM40 | pin16 (Web Bluetooth slideshow, OTA) | not checked | medium | 6 | 2026-11-24 |
+| Split (Gen2.x) hoverboard mainboard with MindMotion MM32 | MindMotion MM32SPIN05PF / MM32F031 | Hoverboard-Firmware-Hack-Gen2.X-MM32 (FOC, ODrive CANSimple over UART) | not checked | medium | 6 | 2026-12-03 |
 | Wyze Cam v3 (and v4 / T41) | Ingenic T31 (v3); Ingenic T41 with NNA (v4) | Thingino; thingino-ai detectors | not checked | medium | 6 | 2026-11-24 |
 | Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC) | not checked | medium | 6 | 2026-11-23 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 5 | 2026-11-26 |
