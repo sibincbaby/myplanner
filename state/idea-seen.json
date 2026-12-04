@@ -3390,5 +3390,53 @@
   {
     "app": "Apache Hop (Hop GUI, Hop Run, Hop Server, Hop Web)",
     "date_seen": "2026-12-04"
+  },
+  {
+    "app": "PayPal Resolution Center + Stripe Disputes + Shopify Payments chargebacks (cross-processor dispute handling)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Salesforce Agentforce (Agentforce Builder + Agent Script + Agentforce DX)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Pennylane (France/EU accounting platform for SMEs and accounting firms; Company API v2 and Firm API)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Salesforce Sales Engagement (High Velocity Sales: cadences, Work Queue, call scripts)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Coupang Wing + Naver SmartStore (Korean marketplaces, seller back-ends)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Cloudinary (Media Cloud: Upload, Admin and Provisioning APIs, transformation URLs, named transformations, upload presets)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Figma prototyping & interactions (reactions, Smart Animate, interactive components, prototype variables and conditionals)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "OpenCost / Kubecost (Kubernetes cost allocation: allocation, assets, shared and idle cost, cloud-cost reconciliation)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Interactive Brokers (TWS / IB Gateway + Client Portal Web API + Flex statements)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Microsoft InfoPath forms + SharePoint Designer classic workflows (exit operator to Power Apps / Power Automate / SharePoint list forms)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Wiz (cloud security posture / CNAPP: Issues, Security Graph, Cloud Configuration Rules, Automation Rules, Projects)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Autotask PSA (Datto/Kaseya Autotask)",
+    "date_seen": "2026-12-05"
   }
 ]
