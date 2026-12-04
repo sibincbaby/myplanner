@@ -426,7 +426,7 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-11-20",
@@ -589,7 +589,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-11-20",
@@ -631,7 +631,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-11-20",
@@ -5765,6 +5765,261 @@
           "text": "Fixes map loss by patching the log cleaner; one firmware build only."
         }
       ]
+    },
+    {
+      "id": "dev-mersive-solsticepod-gen3-sp8096",
+      "name": "Mersive Solstice Pod Gen3 (SP8096)",
+      "maker": "Mersive Technologies",
+      "model": "Solstice Pod Gen3",
+      "revision": "SP8096 (codename stonehenge)",
+      "sector": "E",
+      "soc": "Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530",
+      "ram": "4 GB",
+      "storage": "16 GB eMMC",
+      "connectivity": "Gigabit Ethernet with PoE+ (802.3at), Wi-Fi 802.11ac 2x2 (QCA6174A), Bluetooth 4.2",
+      "interfaces": [
+        "2x HDMI out (HDMI1 4K30 native, HDMI2 via ADV7533)",
+        "front HDMI in (Toshiba TC358840 HDMI-to-CSI2)",
+        "2x USB 3.0-A",
+        "USB-C",
+        "3.5 mm audio",
+        "internal UART P9"
+      ],
+      "bootloader": "Little Kernel aboot; fastboot boot RAM-boots AOSP-signed images; 32 MB kernel+DTB ceiling",
+      "secure_boot": "Images must be signed (AOSP test keys accepted per Solstice-Pod-Android); dm-verity on /system can brick if broken",
+      "alt_firmware": [
+        "Stock Android 7.1.1 debloated to Android TV box (erikb-lab)",
+        "LineageOS 22.2 / Android 15 on Linux 4.4.302",
+        "Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture",
+        "OpenPod local collaboration/signage suite"
+      ],
+      "power": "12 V 2 A barrel (centre positive) or PoE+; ~6-10 W average per README",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Five repos in three weeks (2026-11-13 to 2026-12-03). Mainline 1080p60 HDMI capture verified on author's hardware. Used price seen only as a single eBay.de asking price (~US$30, ended); India not checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-panologic-g2-revc",
+      "name": "Pano Logic Zero Client G2",
+      "maker": "Pano Logic",
+      "model": "G2",
+      "revision": "Rev B (XC6SLX150-2) / Rev C (XC6SLX100-3)",
+      "sector": "C",
+      "soc": "Xilinx Spartan-6 FPGA (no CPU)",
+      "ram": "2x DDR2 (MT47H32M16)",
+      "storage": "16 MiB SPI flash",
+      "connectivity": "Gigabit Ethernet",
+      "interfaces": [
+        "DVI-I",
+        "micro-HDMI (CH7301C)",
+        "USB via embedded hub + ULPI PHY",
+        "audio codec WM8750BL",
+        "JTAG header"
+      ],
+      "bootloader": "FPGA loads bitstream from SPI flash; network loader panog2_ldr",
+      "secure_boot": "None (FPGA bitstream)",
+      "alt_firmware": [
+        "Amiga AGA core (pano-g2-amiga 1.0)",
+        "Mandelbrot wall panel (pano-mandelbrot)",
+        "LiteX rescue SoC (panolab-direct, in progress)"
+      ],
+      "power": "5 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Long-known FPGA hack target; Nov-Dec 2026 burst: Amiga core release 1.0, Claude-assisted USB hub detection, Claude-coauthored Mandelbrot gateware, agentic SPI dump over Ethernet. Needs Xilinx ISE 14.7 licence for LX100/LX150."
+        }
+      ]
+    },
+    {
+      "id": "dev-ingenico-lane3000",
+      "name": "Ingenico Lane/3000 payment terminal",
+      "maker": "Ingenico",
+      "model": "Lane/3000",
+      "revision": "RBA (Retail Base Application) firmware; no 26.x script support on author's unit",
+      "sector": "E",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "USB (serial host protocol)",
+        "colour touchscreen",
+        "keypad",
+        "card reader",
+        "beeper/LEDs"
+      ],
+      "bootloader": "not explored (signed PCI terminal)",
+      "secure_boot": "Signed firmware; project does not modify it",
+      "alt_firmware": [
+        "None; driven from host via stock RBA protocol"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "lane3000-playground runs Snake, Life and a raycaster on stock firmware by sending RBA host commands and installing a custom form file. Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "dev-sats-mentra-rflex",
+      "name": "SATS Mentra Rflex training mirror",
+      "maker": "Mentra (for SATS)",
+      "model": "Rflex",
+      "revision": "one unit documented",
+      "sector": "A",
+      "soc": "Rockchip RK3399 (Mali GPU)",
+      "ram": "not verified",
+      "storage": "eMMC (size not verified)",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "portrait touch panel",
+        "USB webcam with mic",
+        "USB"
+      ],
+      "bootloader": "Unlocked on documented unit; verified boot off",
+      "secure_boot": "Off on documented unit",
+      "alt_firmware": [
+        "Android 13 GSI (TQ3A.230805.001.A3) permanently installed in super"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Kiosk lock lives on odm partition and re-provisions after userdata wipe. HA wall panel with Assist. Nordic gym hardware, unlikely in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-sunmi-v3h",
+      "name": "Sunmi V3H handheld POS",
+      "maker": "Sunmi",
+      "model": "V3H",
+      "revision": "Android 13",
+      "sector": "E",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "built-in thermal printer",
+        "barcode scanner"
+      ],
+      "bootloader": "locked (method needs no unlock)",
+      "secure_boot": "locked bootloader; not bypassed",
+      "alt_firmware": [
+        "pos-debloat: adb removal of Sunmi MDM/remote control, TMS, OTA, telemetry; RustDesk + Loyverse"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Unrooted debloat keeps printer and scanner working per README; also supports iMin Swift 2 Pro. Single author, 0 stars."
+        }
+      ]
+    },
+    {
+      "id": "dev-munbyn-itp04",
+      "name": "MUNBYN ITP04 portable A4 thermal printer",
+      "maker": "MUNBYN",
+      "model": "ITP04",
+      "revision": "USB 5958:0800",
+      "sector": "G",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "munbyn-itp04-linux CUPS filter (from macOS driver v1.1.7 analysis)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Linux driver where vendor ships none. Claude-coauthored. FoldPaper/LabelPaper modes feed endlessly on roll paper."
+        }
+      ]
     }
   ],
   "projects": [
@@ -6255,7 +6510,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-11-25",
@@ -6264,6 +6519,10 @@
         {
           "date": "2026-12-01",
           "text": "Re-verified: repo exists, no push since 2026-10-08."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Re-verified: still a single commit from 2026-10-08, 0 stars."
         }
       ],
       "id": "proj-github-arthurotieno-stratacache-spectra-ng-4-64"
@@ -6272,8 +6531,8 @@
       "name": "VMflow / mdb-esp32-cashless",
       "url": "https://github.com/nodestark/mdb-esp32-cashless",
       "devices": [],
-      "stars": 198,
-      "last_commit": "2026-11-25",
+      "stars": 199,
+      "last_commit": "2026-12-02",
       "archived": false,
       "momentum": "rising",
       "works": "ESP32-S3 MDB cashless peripheral + DEX/DDCMP telemetry; firmware-v1.3.9 2026-11-08, android-v1.2.7 2026-11-15; web installer; KiCad boards",
@@ -6281,11 +6540,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-11-20",
           "text": "README positions it as 'designed for AI agents' (vmflow-cli for Claude Code/Codex; AGENTS.md). PCBWay Popular Prize 2026 badge. Dashboard uses OpenAI diagnostics (cloud)."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Updated: companion repo nodestark/vmflow-m5-vmc (created 2026-11-22, pushed 2026-12-03) turns an M5Stack Core into an MDB VMC emulator for bench tests; docs fixes 2026-12-02; 199 stars, 61 forks."
         }
       ],
       "id": "proj-github-nodestark-mdb-esp32-cashless"
@@ -6435,7 +6698,7 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-11-20",
@@ -6444,6 +6707,10 @@
         {
           "date": "2026-12-01",
           "text": "Re-verified: alive, last commit 2026-11-26; new branch feature/z-series-reconstruction. Sibling repo jeffreydwalter/picobrew (8 stars) pushed 2026-11-26. Repo not returned by GitHub search today."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Re-verified: latest commit 2026-11-26 (merge PR #75, z-group invitations); repo not returned by GitHub search today but clones fine."
         }
       ],
       "id": "proj-github-jeffreydwalter-picobrew-pico-pro-firmware"
@@ -6463,11 +6730,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-04",
       "notes": [
         {
           "date": "2026-12-01",
           "text": "Re-verified: no change since 2026-11-22."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Re-verified: no change since 2026-11-22, 10 stars."
         }
       ],
       "id": "proj-github-devniz-znp-re"
@@ -11512,6 +11783,341 @@
           "text": "Commit co-authored by Claude; firmware claims not tested here."
         }
       ]
+    },
+    {
+      "id": "proj-github-erikb-lab-solstice-pod-gen3-androidtv",
+      "name": "Solstice Pod Gen3 to Android TV box",
+      "url": "https://github.com/erikb-lab/solstice-pod-gen3-androidtv",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": 13,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Stock Android 7.1.1 over adb + RAM-booted signed TWRP; 4K VP9 30fps 0 dropped frames shown; HDMI-in app",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "25 of 26 commits co-authored by Claude; ships AGENTS.md runbook."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-notadeviamameatpopsicle-solstice-pod-android",
+      "name": "Solstice-Pod-Android (LineageOS 22.2)",
+      "url": "https://github.com/NotADevIAmaMeatPopsicle/Solstice-Pod-Android",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android 15 on Linux 4.4.302 using LG G5 / Mi 5 donors; built via FT232H UART + fastboot boot",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-notadeviamameatpopsicle-solstice-pod-linux",
+      "name": "Solstice-Pod-Linux (mainline 6.12)",
+      "url": "https://github.com/NotADevIAmaMeatPopsicle/Solstice-Pod-Linux",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debian 12 on mainline 6.12.22; Adreno 530 freedreno, dual HDMI, 1080p60 HDMI-in capture + 48 kHz audio via TC358840",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-notadeviamameatpopsicle-pod-patcher",
+      "name": "Pod-Patcher",
+      "url": "https://github.com/NotADevIAmaMeatPopsicle/Pod-Patcher",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust flasher/backup tool; Android 15 TV, Debian desktop, Debian+Docker targets",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-notadeviamameatpopsicle-openpod",
+      "name": "OpenPod",
+      "url": "https://github.com/NotADevIAmaMeatPopsicle/OpenPod",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Go app: browser WebRTC sharing, HDMI-in MJPEG, uxplay AirPlay, usbip BYOM, MQTT HA discovery, fleet controller; created 2026-12-03",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-sirchuckalot-panolab-direct",
+      "name": "PanoLab Direct",
+      "url": "https://github.com/sirchuckalot/panolab-direct",
+      "devices": [
+        "dev-panologic-g2-revc"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rootless Docker FPGA lab with MCP toolchain; full 16 MiB stock SPI read over Ethernet without JTAG (one Rev B); LiteX rescue SoC simulated, hardware unproven",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Documents human/ChatGPT/Codex roles and failed assumptions."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-avpanasyuk-pano-mandelbrot",
+      "name": "pano-mandelbrot",
+      "url": "https://github.com/avpanasyuk/pano-mandelbrot",
+      "devices": [
+        "dev-panologic-g2-revc"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Standalone 1080p60 Mandelbrot dive, 16 DSP cores at 150 MHz, Rev C",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-skiphansen-panog2-usb",
+      "name": "panog2_usb",
+      "url": "https://github.com/skiphansen/panog2_usb",
+      "devices": [
+        "dev-panologic-g2-revc"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "USB host core on G2 Rev C; clock-domain fix; 2026-12-03 commit says embedded hub now detected (README still says simulation only)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "Revived after years: commit credits Claude Code for hub detection."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mikewolak-pano-g2-amiga",
+      "name": "pano-g2-amiga",
+      "url": "https://github.com/mikewolak/pano-g2-amiga",
+      "devices": [
+        "dev-panologic-g2-revc"
+      ],
+      "stars": null,
+      "last_commit": "2026-11-03",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Release 1.0 A1200-class Amiga core on Rev C: AGA, 68020, USB HID, DualShock, IDE images, TCP/IP",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-upaymeifixit-lane3000-playground",
+      "name": "lane3000-playground",
+      "url": "https://github.com/uPaymeiFixit/lane3000-playground",
+      "devices": [
+        "dev-ingenico-lane3000"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Python/TS driver for RBA protocol; games and images on stock firmware; --uninstall/--restore",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-zanzei26-sats-mentra-magic-mirror-jailbreak",
+      "name": "SATS Mentra Rflex jailbreak",
+      "url": "https://github.com/zanzei26/Sats-mentra-magic-mirror-jailbreak",
+      "devices": [
+        "dev-sats-mentra-rflex"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Kiosk removed; Android 13 GSI in super; HA dashboard, Assist via webcam mic; VP9 HW decode broken",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": [
+        {
+          "date": "2026-12-04",
+          "text": "22 commits co-authored by Claude. Unit-specific offsets."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-faraonsantos-pos-debloat",
+      "name": "pos-debloat",
+      "url": "https://github.com/faraonsantos/pos-debloat",
+      "devices": [
+        "dev-sunmi-v3h"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wizard + adb script removing vendor remote control/MDM on Sunmi V3H (and iMin Swift 2 Pro) without root",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-videobarista-brightsign-ha",
+      "name": "BrightSign for Home Assistant",
+      "url": "https://github.com/Videobarista/brightsign-ha",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Local-only HACS integration: discovery, status, screenshots, presentation variables, UDP, sync groups; no unlock",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-0xfanko-munbyn-itp04-linux",
+      "name": "munbyn-itp04-linux",
+      "url": "https://github.com/0xFanko/munbyn-itp04-linux",
+      "devices": [
+        "dev-munbyn-itp04"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CUPS filter from macOS driver analysis",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-nodestark-vmflow-m5-vmc",
+      "name": "VMflow VMC emulator (M5Stack Core)",
+      "url": "https://github.com/nodestark/vmflow-m5-vmc",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "M5Stack Core as MDB VMC bus master to bench-test VMflow cashless boards without a vending machine",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-devicemodder-android-barcode-scanner",
+      "name": "Unidentified Android barcode scanner research",
+      "url": "https://github.com/devicemodder/android-barcode-scanner",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-11-14",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Magisk root, Termux/XFCE, NetHunter on an unidentified Qualcomm Bengal Android 13 scanner",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
+    },
+    {
+      "id": "proj-github-ilkercetinkaya-nighthawk-esl",
+      "name": "NIGHTHAWK ESL research instrument",
+      "url": "https://github.com/ilkerCetinkaya/nighthawk-esl",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-11-16",
+      "archived": false,
+      "momentum": "rising",
+      "works": "KiCad design only (REV A complete, REV B routing); nothing fabricated; AI-assisted routing per title",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-04",
+      "last_verified": "2026-12-04",
+      "notes": []
     }
   ],
   "discussions": [
@@ -11836,6 +12442,34 @@
       "title": "tinkerglass safety invariants for DJI Goggles 3",
       "date": "2026-12-02",
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "disc-villanova-mersive-solstice-eol",
+      "url": "https://villanova.teamdynamix.com/TDClient/2759/UNIT/KB/Article/153004/Mersive-Solstice-End-of-Life",
+      "title": "Villanova: Mersive Solstice End of Life",
+      "date": "",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "disc-mersive-gen2-eol",
+      "url": "https://www.mersive.com/gen2-eol/",
+      "title": "Mersive Gen2i and Gen2 End of Life Program",
+      "date": "",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "disc-github-panolab-agentic-workflow",
+      "url": "https://github.com/sirchuckalot/panolab-direct/blob/main/research/pano-stock/AGENTIC_WORKFLOW.md",
+      "title": "PanoLab: evidence-driven agentic reverse engineering (ChatGPT + Codex)",
+      "date": "2026-11-24",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "disc-github-solstice-pod-linux-hdmi-capture",
+      "url": "https://github.com/NotADevIAmaMeatPopsicle/Solstice-Pod-Linux",
+      "title": "SP8096 mainline HDMI-in capture bring-up",
+      "date": "2026-12-02",
+      "first_seen": "2026-12-04"
     }
   ]
 }

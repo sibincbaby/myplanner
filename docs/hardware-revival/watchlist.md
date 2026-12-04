@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-03_
+_Updated 2026-12-04_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-03) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-04) OLX, Cashify, Amazon.in and eBay could not be reached from the research sandbox (connection refused by the network policy), so no India prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -15,6 +15,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family); VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 7 | 2026-11-22 |
 | Drobo 5N 5-bay NAS | Marvell Armada XP MV78460 | drobo-5n kit: Debian 13 armhf from stock U-Boot (georgestephanis/drobo-5n) | not checked | medium | 8 | 2026-11-25 |
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 8 | 2026-11-26 |
+| Mersive Solstice Pod Gen3 (SP8096) | Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530 | Stock Android 7.1.1 debloated to Android TV box (erikb-lab); LineageOS 22.2 / Android 15 on Linux 4.4.302; Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture; OpenPod local collaboration/signage suite | not checked | medium | 8 | 2026-12-04 |
 | 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 7 | 2026-11-21 |
 | Creality Nebula Pad / K1 mainboard (Ingenic X2000E) | Ingenic X2000E (XBurst2, MIPS32r5) | nocry (rescue/backup/firmware install); nocry-vm (QEMU machine model); NebulaOS / SimpleAF (third-party, not verified today) | not checked | medium | 7 | 2026-11-29 |
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO); T100-LiDAR (sdcnm, gandizm); mid360-agras-tools | not checked | medium | 7 | 2026-12-03 |
@@ -28,7 +29,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | R36S V2.7 clone handheld (HiChip E3100) | HiChip E3100 (MIPS 74Kc, MIPS32r2 + FPU) | NZEUS Deck (Linux 7.2 + Debian 12, SD-only install) | not checked | medium | 7 | 2026-11-29 |
 | Skylight Calendar 15" (150-CAL / D156) | Rockchip RK3566 (rk356x) | Rooted Android 12 + kiosk (photo-frame-dashboard); TECHO5 on mainline Linux 6.18 (one unit) | not checked | medium | 7 | 2026-11-23 |
 | Sophos XGS 2300 firewall | x86 host + Marvell OCTEON TX NPU on PCIe (177d:a300) | pfSense CE + xgs_octep; Linux xgs-octeon-linux | not checked | medium | 7 | 2026-12-02 |
-| Stratacache Spectra NG-4-64 signage player | NVIDIA Tegra K1 (T124), 4x Cortex-A15 + Kepler GK20A GPU | NVIDIA L4T R21.8 (Ubuntu 14.04) repaired; Debian armhf with mainline kernel (unverified) | not checked | medium | 7 | 2026-11-20 |
+| Stratacache Spectra NG-4-64 signage player | NVIDIA Tegra K1 (T124), 4x Cortex-A15 + Kepler GK20A GPU | NVIDIA L4T R21.8 (Ubuntu 14.04) repaired; Debian armhf with mainline kernel (unverified) | not checked | medium | 7 | 2026-12-04 |
 | AVATTO ZDMS16-2 two-channel Zigbee dimmer | Tuya Zigbee module + PY32 dimmer MCU | Open Dimmer (PY32); tuya-zigbee-switch fork (Zigbee side) | not checked | medium | 6 | 2026-11-24 |
 | Airtel Xstream Fiber ONT AOT5221ZY (Zyxel) | not verified | unlock-airtel-router (SSH + UI unlock); aot5221zy-unlock-cli | not checked | medium | 6 | 2026-12-02 |
 | Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | not verified | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp); KOReader | not checked | medium | 6 | 2026-11-23 |
@@ -37,7 +38,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash); hanshow_packet_sniffer (passive RF sniffer) | not checked | medium | 6 | 2026-12-01 |
 | Jio Set-Top Box JMSC200A v2 | Amlogic (model not verified) | Housekeeping-PoC (ADB + bootloader unlock) | not checked | medium | 6 | 2026-12-02 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
-| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | — | not checked | medium | 6 | 2026-11-22 |
+| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | n/a | not checked | medium | 6 | 2026-11-22 |
 | Mova V50 | not verified | Valetudo | not checked | medium | 6 | 2026-11-22 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 6 | 2026-11-29 |
 | Roborock S5 Max | not verified | Valetudo; VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 6 | 2026-11-22 |
@@ -53,3 +54,4 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | QUBO Q400 smart air purifier | not verified | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 5 | 2026-11-24 |
 | Qubo Smart Wi-Fi Video Doorbell Pro | unknown | ha-qubo-doorbell (local P2P stream, needs Qubo account) | not checked | medium | 5 | 2026-12-01 |
 | Sunmi V2 handheld Android POS | MediaTek (exact part not verified) | Magisk-rooted stock (Android 7.1); TWRP (requires root) | not checked | medium | 5 | 2026-11-29 |
+| Sunmi V3H handheld POS | not verified | pos-debloat: adb removal of Sunmi MDM/remote control, TMS, OTA, telemetry; RustDesk + Loyverse | not checked | medium | 5 | 2026-12-04 |
