@@ -6883,5 +6883,55 @@
     "url": "https://github.com/ruibin666/ds_dot",
     "title": "ds_dot: personal AI assistant with Flutter mobile client and DSH kernel",
     "date_seen": "2026-12-04"
+  },
+  {
+    "url": "https://github.com/andrewyng/openworker",
+    "title": "OpenWorker (andrewyng)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/gethandroll/handroll",
+    "title": "Handroll - self-hosted personal app platform your agent builds on (MCP)",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/badedokun/readback",
+    "title": "Readback - hear Claude Code and approve prompts by voice",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/ybouane/melon",
+    "title": "Melon - open-source browser with per-project Spaces, agents and remote dev",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/kounetsuman/zashiki",
+    "title": "Zashiki - one-screen cockpit for all Claude Code sessions",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/Kernel-Hunter/kandle",
+    "title": "Kandle - open-source charting and backtesting app that Claude Code drives via MCP",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://www.padar.ai/",
+    "title": "Padar - multiplayer workspace for agentic product development",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://pappkin.com",
+    "title": "Pappkin - app store for AI-made apps that run inside your own Claude",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/ramathornn/bridge",
+    "title": "Bridge - light native macOS terminal for Claude Code/Codex with activity panel and dictation",
+    "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/QuantumTechCoder/LocalWriteAgent-MCP",
+    "title": "LocalWriteAgent-MCP - zero-knowledge relay letting claude.ai edit your local codebase",
+    "date_seen": "2026-12-05"
   }
 ]
