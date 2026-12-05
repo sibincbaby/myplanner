@@ -6933,5 +6933,55 @@
     "url": "https://github.com/QuantumTechCoder/LocalWriteAgent-MCP",
     "title": "LocalWriteAgent-MCP - zero-knowledge relay letting claude.ai edit your local codebase",
     "date_seen": "2026-12-05"
+  },
+  {
+    "url": "https://github.com/TsukiNi22/xcluster",
+    "title": "xcluster - run many Claude Code sessions with a global voice/text-driven MCP session",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/Fanzy27/AnywhereAI",
+    "title": "AnywhereAI - self-hosted personal AI workspace coordinating Claude Code, Codex and 28+ agents",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/isacssw/serra",
+    "title": "Serra - run your coding agents from Slack, Telegram, Discord or ClickUp",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/BastienSegura/agent-orbs",
+    "title": "Agent Orbs - ambient voice companion for Claude Code, Codex and OpenCode",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/Aayush-683/yap-fc",
+    "title": "yap-fc - Claude Code phones you for a real two-way voice call",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/oliver-zehentleitner/maity",
+    "title": "Maity - open-source hub where people and their own AI coding agents work as one team",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/Sujay-Dynamisch/omnichat_ui",
+    "title": "OmniChat (omnichat_ui) - complete AI chat app in one Flutter widget",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/fadillahumarr/finance-tracker-automation",
+    "title": "finance-tracker-automation - WhatsApp AI personal finance tracker via Hermes Agent and Google Sheets",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/ashwnn/pulse",
+    "title": "Pulse - terminal quota, burn rate and runway for Claude, Codex and OpenCode subscriptions",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/openai/mcpfs",
+    "title": "openai/mcpfs - expose MCP servers as a read-only FUSE filesystem",
+    "date_seen": "2026-12-06"
   }
 ]
