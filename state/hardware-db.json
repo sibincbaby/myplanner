@@ -673,11 +673,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "NEMESIS root (729 stars, created 2026-09-27) needs S5W_M firmware 250818+. Large package ecosystem (wireless CarPlay/AA, auto-lock, EQ, launchers). Firmware updates wipe HMG-API system files."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Ecosystem growth: 8+ new third-party NEMESIS packages created 2026-11-17 to 2026-11-25 (JMK Gen5W 53 stars, ccnc-gen5w 27)."
         }
       ]
     },
@@ -713,11 +717,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Unofficial firmware built on official 2.2.31ww adds offline map, speed-camera alerts, web admin, ADAS master switch, telnet. Official recovery image provided. Single developer."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Re-verified; linked project still active."
         }
       ]
     },
@@ -909,11 +917,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "GM dropped phone projection; OpenAutoLink restores AA/CarPlay via a personal Play internal-test AAB. Maintainer-validated on 2024 Blazer EV."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Re-verified; linked project still active."
         }
       ]
     },
@@ -6020,6 +6032,524 @@
           "text": "Linux driver where vendor ships none. Claude-coauthored. FoldPaper/LabelPaper modes feed endlessly on roll paper."
         }
       ]
+    },
+    {
+      "id": "dev-olaelectric-s1pro-gen1",
+      "name": "Ola Electric S1 Pro Gen 1 (Android dashboard)",
+      "maker": "Ola Electric",
+      "model": "S1 Pro",
+      "revision": "Gen 1",
+      "sector": "F",
+      "soc": "Qualcomm SDM450 per ola-s1-pro-gen1 (S1Mods README says APQ8009; conflicting)",
+      "ram": "~2.85 GB",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth, dual-SIM 4G",
+      "interfaces": [
+        "Wi-Fi",
+        "CAN (UART bridge)",
+        "USB"
+      ],
+      "bootloader": "locked; owner adb access via a stock factory diagnostics service",
+      "secure_boot": "dm-verity enforcing on /system",
+      "alt_firmware": [
+        "OpenDash",
+        "ola-dash-sdk 0.1",
+        "OlaMate",
+        "S1Mods"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Community repo documents that a stock factory diagnostics service accepts privileged commands from the local network without authentication (vendor-side issue). Owners use it for adb. OpenDash checked on Gen 1 MoveOS 4, beta on MoveOS 5."
+        }
+      ]
+    },
+    {
+      "id": "dev-olaelectric-s1pro-gen2",
+      "name": "Ola Electric S1 Pro Gen 2 (Android dashboard)",
+      "maker": "Ola Electric",
+      "model": "S1 Pro",
+      "revision": "Gen 2",
+      "sector": "F",
+      "soc": "Qualcomm Snapdragon 625 (msm8953) per S1Mods",
+      "ram": "3 GB",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth, 4G",
+      "interfaces": [
+        "Wi-Fi",
+        "CAN"
+      ],
+      "bootloader": "locked; A/B partitions",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "S1Mods",
+        "OpenDash (beta)"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "S1Mods verified on Gen 2 MoveOS 4.0.5+ (Android 10). S1 X has no Android dashboard. Specs from one README."
+        }
+      ]
+    },
+    {
+      "id": "dev-hero-vida-vx2",
+      "name": "Hero Vida VX2 (BLE telematics unit)",
+      "maker": "Hero MotoCorp (Vida)",
+      "model": "VX2",
+      "revision": "",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Bluetooth LE",
+      "interfaces": [
+        "BLE"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "Ruta companion app"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Ruta puts turn arrows, music and calls on the scooter display over BLE, no cloud. TVS iQube experimental. All commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "dev-bmw-nbt-evo-id5-id6",
+      "name": "BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90)",
+      "maker": "Harman for BMW",
+      "model": "NBT Evo",
+      "revision": "ID5/ID6",
+      "sector": "F",
+      "soc": "TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5",
+      "ram": "",
+      "storage": "",
+      "connectivity": "ENET, USB, Wi-Fi, MOST",
+      "interfaces": [
+        "ENET",
+        "USB",
+        "MOST"
+      ],
+      "bootloader": "root SSH over ENET once enabled (method not covered by repos)",
+      "secure_boot": "signed firmware; mods run in user space",
+      "alt_firmware": [
+        "NBT Manager",
+        "NBTApps",
+        "nbt-evo-homebrew",
+        "nbtevo-carplay-advanced",
+        "nbt-evo-wired-carplay",
+        "supra-native-hud"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Six independent projects created 2026-11-13 to 2026-11-27. Common in 2016-2020 BMW/MINI cars sold in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-bmw-nbt-hu-nbt",
+      "name": "BMW HU_NBT (original NBT)",
+      "maker": "Harman for BMW",
+      "model": "HU_NBT",
+      "revision": "",
+      "sector": "F",
+      "soc": "Intel CPU + nVidia graphics; QNX",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, MOST",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "BMW-NBT-Native-Android-Auto (closed installer)"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Wired Android Auto beta, car-tested on a few cars in November 2026."
+        }
+      ]
+    },
+    {
+      "id": "dev-mazda-connect-cmu-gen1",
+      "name": "Mazda Connect CMU gen 1 (fw 74.00.324/333)",
+      "maker": "Visteon for Mazda",
+      "model": "CMU",
+      "revision": "74.00.324 NA/EU, 74.00.333 ADR",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "USB-installable bundle",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "Mazda Open Connect"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Bench-verified on NA firmware only; real-car qualification pending."
+        }
+      ]
+    },
+    {
+      "id": "dev-lg-moi3-seat-cupra",
+      "name": "LG MOI3 infotainment (SEAT/CUPRA)",
+      "maker": "LG for SEAT/CUPRA",
+      "model": "MOI3",
+      "revision": "HMI H42.325.153, fw 1989",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "HMI+ v1.0 beta"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Not for VW/Skoda/Audi per README. Not sold in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-toyota-desay-23mm-sa8155p",
+      "name": "Toyota China Desay SV 23MM head unit",
+      "maker": "Desay SV for Toyota China",
+      "model": "23MM",
+      "revision": "fw SWX157",
+      "sector": "F",
+      "soc": "Qualcomm SA8155P, Android 11",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [],
+      "bootloader": "locked; no root",
+      "secure_boot": "platform-signed",
+      "alt_firmware": [
+        "desay-23mm-headunit (third-party APK install without root)"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "40 attempts documented with outcomes; owner plus AI collaboration. China-market only."
+        }
+      ]
+    },
+    {
+      "id": "dev-sjoybring-joy-w022-f133",
+      "name": "SJoyBring JOY-W022 7-inch CarPlay stereo (Allwinner F133)",
+      "maker": "SJoyBring (white-label)",
+      "model": "JOY-W022",
+      "revision": "LTTF133.img",
+      "sector": "F",
+      "soc": "Allwinner F133 (RISC-V), Melis RTOS",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "USB-stick updater",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "headunit-toolkit (splash, wallpaper, menu text)"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Image patching validated on a bench unit; USB flasher write path still unsolved (help wanted). 174/189 commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "dev-carpuride-w904-v536",
+      "name": "Carpuride W904 portable CarPlay screen + dashcam",
+      "maker": "Carpuride",
+      "model": "W904 / 904-L",
+      "revision": "T86PRO1_1026",
+      "sector": "F",
+      "soc": "Allwinner V536 (Cortex-A7), Tina Linux 4.9",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB (FEL)"
+      ],
+      "bootloader": "FEL full-flash backup over USB",
+      "secure_boot": "no AVB/dm-verity found",
+      "alt_firmware": [
+        "carpuride-w904-teardown"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Root shell guide for owners, partition map, phone-home audit. Single author; half the commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-b9212b-ac8227l",
+      "name": "B9212B 2-DIN Android stereo (MediaTek AC8227L)",
+      "maker": "generic",
+      "model": "B9212B",
+      "revision": "",
+      "sector": "F",
+      "soc": "MediaTek AC8227L (4x Cortex-A7), Linux 3.18",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB",
+        "adb"
+      ],
+      "bootloader": "test-keys build, adb debuggable",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "ac8227l-headunit (backup; GSI plan)"
+      ],
+      "power": "vehicle supply",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Claims Android 10 but runs Android 8.1. GSI not yet attempted."
+        }
+      ]
+    },
+    {
+      "id": "dev-audi-mhi2-mu1462",
+      "name": "Audi MHI2 MU1462 (TT 8S Virtual Cockpit)",
+      "maker": "Audi/Harman",
+      "model": "MHI2",
+      "revision": "MU1462 / MU1339",
+      "sector": "F",
+      "soc": "Nvidia Tegra, QNX 6.5",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "MIB2 Toolbox",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "audi-tt-8s-altscreen"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Tested on two cars (US and EU TT). 104/119 commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "dev-carlinkit-mini-ultra3-ly6238",
+      "name": "Carlinkit Mini Ultra 3 wireless CarPlay dongle (Liaoyuan ly6238)",
+      "maker": "Carlinkit",
+      "model": "Mini Ultra 3",
+      "revision": "ly6238, fw 26011618",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT, USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "wireless-carplay-altscreen-dongles"
+      ],
+      "power": "vehicle supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Cluster map (altScreen) on this model per the repo table; other models need modified images; one dongle needed SPI recovery during development."
+        }
+      ]
     }
   ],
   "projects": [
@@ -6844,20 +7374,24 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 729,
-      "last_commit": "2026-11-19",
+      "stars": 839,
+      "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
-      "works": "Root entrypoint + package store for Gen5W S5W_M; tags to v1.16.9",
+      "works": "Root entrypoint + package store for Gen5W S5W_M; tags to v1.17.2",
       "ai_assisted": false,
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-09-27, 86 forks, AGPL-3.0. Two install routes (Engineering Mode OTA, USB)."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Material update: 729 to 839 stars, 89 forks, tag v1.17.2; third-party package ecosystem grew (JMK Gen5W, ccNC launcher, EQ engine, comfort and tile managers, button mapper)."
         }
       ]
     },
@@ -6868,8 +7402,8 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 145,
-      "last_commit": "2026-11-20",
+      "stars": 210,
+      "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
       "works": "Mod manager hooking HU software at runtime; reversible mods",
@@ -6877,11 +7411,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-10-31. Installs via USB, NEMESIS or adb."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "145 to 210 stars, 43 forks; pushed 2026-12-05."
         }
       ]
     },
@@ -6988,8 +7526,8 @@
       "devices": [
         "dev-70mai-a800s-dr2800"
       ],
-      "stars": 1,
-      "last_commit": "2026-11-16",
+      "stars": 3,
+      "last_commit": "2026-12-01",
       "archived": false,
       "momentum": "rising",
       "works": "Working mod firmware v3.5.1 with recovery image",
@@ -6997,11 +7535,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-11-05. Persian/English/Russian; Windows map builder."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Re-verified: 3 stars, pushed 2026-12-01."
         }
       ]
     },
@@ -7141,7 +7683,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-05",
       "notes": [
         {
           "date": "2026-11-21",
@@ -7150,6 +7692,10 @@
         {
           "date": "2026-12-03",
           "text": "Re-verified: pushed 2026-12-02."
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Re-verified: 213 stars, pushed 2026-12-02; no material change."
         }
       ]
     },
@@ -12118,6 +12664,827 @@
       "first_seen": "2026-12-04",
       "last_verified": "2026-12-04",
       "notes": []
+    },
+    {
+      "id": "proj-github-abhijithvijayan-ola-s1-pro-gen1",
+      "name": "ola-s1-pro-gen1",
+      "url": "https://github.com/abhijithvijayan/ola-s1-pro-gen1",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1"
+      ],
+      "stars": 10,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Owner access and service map for Gen 1 dashboard; security notice on vendor diagnostics service",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-04, MIT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-abhijithvijayan-opendash",
+      "name": "opendash",
+      "url": "https://github.com/abhijithvijayan/opendash",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1",
+        "dev-olaelectric-s1pro-gen2"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Flutter replacement dashboard; checked on Gen 1 MoveOS 4, beta Gen 2/3",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-25, 570 commits, GPL-3.0, release-key verified installs."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-abhijithvijayan-opendash-companion",
+      "name": "opendash-companion",
+      "url": "https://github.com/abhijithvijayan/opendash-companion",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1",
+        "dev-olaelectric-s1pro-gen2"
+      ],
+      "stars": 12,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Phone app that installs/removes OpenDash over the scooter network",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-25."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-abhijithvijayan-olamate",
+      "name": "olamate",
+      "url": "https://github.com/abhijithvijayan/olamate",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Telemetry logger + battery dashboard (TeslaMate-style)",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-03, Gen 1 only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-abhi245y-ola-dash-sdk",
+      "name": "ola-dash-sdk",
+      "url": "https://github.com/abhi245y/ola-dash-sdk",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1"
+      ],
+      "stars": 18,
+      "last_commit": "2026-11-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Slint dash host (~70 MB vs 640 MB stock), runtime themes, plugins; 0.1",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-10-29."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-asjohn720-ola-s1-mods",
+      "name": "ola-s1-mods",
+      "url": "https://github.com/Asjohn720/ola-s1-mods",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1",
+        "dev-olaelectric-s1pro-gen2"
+      ],
+      "stars": 119,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "S1Mods: wireless adb, floating navigation, music player; no partition writes",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-05, 49 forks, GPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sarthaksaraswat-ola-diganostic",
+      "name": "Ola-Diganostic",
+      "url": "https://github.com/sarthaksaraswat/Ola-Diganostic",
+      "devices": [
+        "dev-olaelectric-s1pro-gen1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-16",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Telemetry/diagnostic app (APK, cell voltages, DTCs)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-15."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-codesurgen-ruta",
+      "name": "ruta",
+      "url": "https://github.com/CODESURGEN/ruta",
+      "devices": [
+        "dev-hero-vida-vx2"
+      ],
+      "stars": 9,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Hero Vida companion: live battery, nav/music/calls on scooter display",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-16, all commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-st1ng-nbtevo-carplay-advanced",
+      "name": "nbtevo-carplay-advanced",
+      "url": "https://github.com/st1ng/nbtevo-carplay-advanced",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 175,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Full-screen CarPlay on ID5, knob/touchpad control, CarPlay arrows in cluster/HUD",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-13, 30/43 commits Claude-coauthored, AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tom-pryor-nbtapps",
+      "name": "nbtapps",
+      "url": "https://github.com/tom-pryor/nbtapps",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 131,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Signed app store for NBT Evo, installs from Android phone; needs root shell first",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-13, beta."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nbtfoundry-manager",
+      "name": "manager",
+      "url": "https://github.com/NBTFoundry/manager",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Signed app runtime with rollback, iDrive bridge, gamepads",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-19, 201 commits, MPL-2.0, AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-walnut-engineering-nbt-evo-homebrew",
+      "name": "nbt-evo-homebrew",
+      "url": "https://github.com/walnut-engineering/nbt-evo-homebrew",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 12,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Launcher over live HMI; DOOM, Quake 3, NES/SNES/Genesis; bench only",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-24, all 12 commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bw0711-nbt-evo-wired-carplay",
+      "name": "nbt-evo-wired-carplay",
+      "url": "https://github.com/bw0711/nbt-evo-wired-carplay",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wired CarPlay through NBT Evo's own receiver; works on one car",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-27, AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-manakievska-source-bmw-nbt-native-android-auto",
+      "name": "BMW-NBT-Native-Android-Auto",
+      "url": "https://github.com/manakievska-source/BMW-NBT-Native-Android-Auto",
+      "devices": [
+        "dev-bmw-nbt-hu-nbt"
+      ],
+      "stars": 50,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wired Android Auto on original NBT; installer only",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-18; source not public."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bryanmishkin-supra-native-hud",
+      "name": "supra-native-hud",
+      "url": "https://github.com/bryanmishkin/supra-native-hud",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Native QNX tachometer in GR Supra HUD, reads RPM, yields to factory nav",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-16, AGENTS.md; one car."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aeharding-open-connect",
+      "name": "open-connect",
+      "url": "https://github.com/aeharding/open-connect",
+      "devices": [
+        "dev-mazda-connect-cmu-gen1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "USB-installed Mazda Connect enhancements; bench-verified",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-13, AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-apocalyp0sys-mazda-hu-patcher",
+      "name": "mazda-hu-patcher",
+      "url": "https://github.com/apocalyp0sys/mazda-hu-patcher",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Patcher for China CX-5 KF CMU KBST-669C0",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jilleb-lg-moi3-hmi-plus",
+      "name": "lg-moi3-hmi-plus",
+      "url": "https://github.com/jilleb/lg-moi3-hmi-plus",
+      "devices": [
+        "dev-lg-moi3-seat-cupra"
+      ],
+      "stars": 42,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "HMI+ tiles and AA maps in cockpit for SEAT/CUPRA",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-19."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-metty777-desay-23mm-headunit",
+      "name": "desay-23mm-headunit",
+      "url": "https://github.com/metty777/desay-23mm-headunit",
+      "devices": [
+        "dev-toyota-desay-23mm-sa8155p"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Install third-party APKs without root; 40 documented attempts",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-12-02; author credits AI collaboration."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-davidclawson-headunit-toolkit",
+      "name": "headunit-toolkit",
+      "url": "https://github.com/DavidClawson/headunit-toolkit",
+      "devices": [
+        "dev-sjoybring-joy-w022-f133"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Browser-side image patcher for F133 Melis stereos",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-22; same author as ripcord."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rustedimac-carpuride-w904-teardown",
+      "name": "carpuride-w904-teardown",
+      "url": "https://github.com/rustedimac/carpuride-w904-teardown",
+      "devices": [
+        "dev-carpuride-w904-v536"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "FEL backup, rootfs unpack, phone-home audit",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-12-03."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sandrrei-ac8227l-headunit",
+      "name": "ac8227l-headunit",
+      "url": "https://github.com/sandrrei/ac8227l-headunit",
+      "devices": [
+        "dev-generic-b9212b-ac8227l"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Backup notes and GSI plan",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-12-04."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tristar10-audi-tt-8s-altscreen",
+      "name": "audi-tt-8s-altscreen",
+      "url": "https://github.com/Tristar10/audi-tt-8s-altscreen",
+      "devices": [
+        "dev-audi-mhi2-mu1462"
+      ],
+      "stars": 23,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "steady",
+      "works": "CarPlay maps in TT Virtual Cockpit",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "60+ in-car versions, 30 h testing."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zakklmv-wireless-carplay-altscreen-dongles",
+      "name": "wireless-carplay-altscreen-dongles",
+      "url": "https://github.com/zakklmv/wireless-carplay-altscreen-dongles",
+      "devices": [
+        "dev-carlinkit-mini-ultra3-ly6238"
+      ],
+      "stars": 14,
+      "last_commit": "2026-11-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Modified dongle firmware for cluster maps",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-06."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aymene69-carfluxoid",
+      "name": "CarFluxoid",
+      "url": "https://github.com/aymene69/CarFluxoid",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Pi Zero 2 W: wireless CarPlay presented as wired Android Auto; tested on Fiat Uconnect VP2",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-14."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zyfzsi-ninebotdash",
+      "name": "NinebotDash",
+      "url": "https://github.com/zyfzsi/NinebotDash",
+      "devices": [],
+      "stars": 378,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Phone projection to Ninebot 5-inch colour e-bike dashboards (China)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-24, 41 forks; some commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-assettrackhq-n9m",
+      "name": "n9m",
+      "url": "https://github.com/assettrackhq/n9m",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Go library for the undocumented Streamax MDVR protocol",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-12-01."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-salakis-melco-nav-emu",
+      "name": "melco-nav-emu",
+      "url": "https://github.com/salakis/melco-nav-emu",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-11-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "QEMU emulator for Volvo RTI MELCO nav units running their own firmware",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-21."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bronzorg-rogue-t33-obd-decode",
+      "name": "Rogue-t33-obd-decode",
+      "url": "https://github.com/Bronzorg/Rogue-t33-obd-decode",
+      "devices": [],
+      "stars": 8,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Read-only decode of 24 modules, 149 signals, validated DBC (2026 Nissan Rogue)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "AI-agent-assisted per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-natwilson-open-ariya",
+      "name": "open-ariya",
+      "url": "https://github.com/natwilson/open-ariya",
+      "devices": [],
+      "stars": 6,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Read-only OBD map of Nissan Ariya: 96 cell voltages, charge history",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "All commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-utah-e-moto-guide-trailtune",
+      "name": "trailtune",
+      "url": "https://github.com/Utah-E-Moto-Guide/trailtune",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-11-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Back up/compare/tune Fardriver controllers over BLE via Claude",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "44/52 commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-macchinina-layby",
+      "name": "layby",
+      "url": "https://github.com/macchinina/layby",
+      "devices": [],
+      "stars": 39,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Web players on Android Auto screen when parked",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Built with Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-teklabsdigital-hw-obd2-dongle",
+      "name": "hw-obd2-dongle",
+      "url": "https://github.com/teklabsdigital/hw-obd2-dongle",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ESP32-C5 CAN FD BLE dongle designed by Claude Code; never built",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Design only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jmk-labs-jmk-gen5w",
+      "name": "jmk-gen5w",
+      "url": "https://github.com/JMK-labs/jmk-gen5w",
+      "devices": [
+        "dev-hyundai-kia-gen5w-s5w-m"
+      ],
+      "stars": 53,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "NEMESIS packages: launcher, USB Wi-Fi as stock module, wireless CarPlay/AA, HUD arrows",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Created 2026-11-19, 38/120 commits Claude-coauthored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-yoldas-io-yoldas",
+      "name": "yoldas",
+      "url": "https://github.com/yoldas-io/yoldas",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "BYD DiLink app: launcher, cluster maps, sentry, dashcam; closed source",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "notes": [
+        {
+          "date": "2026-12-05",
+          "text": "Docs/releases only."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -12470,6 +13837,27 @@
       "title": "SP8096 mainline HDMI-in capture bring-up",
       "date": "2026-12-02",
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "disc-github-ola-s1-pro-gen1-security-notice",
+      "url": "https://github.com/abhijithvijayan/ola-s1-pro-gen1#security-notice",
+      "title": "Ola S1 Pro Gen 1: unauthenticated factory diagnostics service (community notice)",
+      "date": "2026-11-22",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "disc-github-headunit-toolkit-issue-20",
+      "url": "https://github.com/DavidClawson/headunit-toolkit/issues/20",
+      "title": "F133 stereo USB flasher write never lands; needs a pristine unit",
+      "date": "2026-11",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "disc-github-fengbihe-tesla-can-explained",
+      "url": "https://github.com/fengbihe/tesla-can-explained",
+      "title": "Why CAN feature boards make Tesla screens reboot, with the author's own mistakes",
+      "date": "2026-12-01",
+      "first_seen": "2026-12-05"
     }
   ]
 }

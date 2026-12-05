@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-04_
+_Updated 2026-12-05_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-04) OLX, Cashify, Amazon.in and eBay could not be reached from the research sandbox (connection refused by the network policy), so no India prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-05) OLX, Cashify, Amazon.in, Flipkart, bikes4sale.in, Cars24, Spinny, Droom and Quikr could not be reached from the research sandbox (DNS refused by the network policy), so no India prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -11,18 +11,21 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | JioRouter AX6000 (JIDU6J11 series) | Qualcomm IPQ9554 (4x Cortex-A73, 1488 MHz fused on one unit) | OpenWrt (PR #26498, unmerged); jidu6j11-openwrt daily snapshots; jidu6411-nas-firmware; MAXNET (unverified) | not checked | high | 8 | 2026-12-02 |
 | M-VAVE FM-1 pocket FM synth | JieLi AC791N | fm1_open (official GPL SDK); Felucca; SLOOP; X0X; Skiff; Melodee; 270+ listed in community hub | not checked | high | 8 | 2026-11-22 |
 | MagCubic HY310 / HY300PRO-G-EU / L018 projectors (Allwinner H713) | Allwinner H713 (sun50iw12p1), Mali GPU | H713 Linux v0.97-beta (mainline Linux 6.18, Debian 13, Kodi) | not checked | high | 8 | 2026-11-22 |
+| Ola Electric S1 Pro Gen 1 (Android dashboard) | Qualcomm SDM450 per ola-s1-pro-gen1 (S1Mods README says APQ8009; conflicting) | OpenDash; ola-dash-sdk 0.1; OlaMate; S1Mods | not checked | high | 8 | 2026-12-05 |
 | Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 7 | 2026-11-24 |
 | Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family); VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 7 | 2026-11-22 |
+| BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90) | TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5 | NBT Manager; NBTApps; nbt-evo-homebrew; nbtevo-carplay-advanced; nbt-evo-wired-carplay; supra-native-hud | not checked | medium | 8 | 2026-12-05 |
 | Drobo 5N 5-bay NAS | Marvell Armada XP MV78460 | drobo-5n kit: Debian 13 armhf from stock U-Boot (georgestephanis/drobo-5n) | not checked | medium | 8 | 2026-11-25 |
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 8 | 2026-11-26 |
 | Mersive Solstice Pod Gen3 (SP8096) | Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530 | Stock Android 7.1.1 debloated to Android TV box (erikb-lab); LineageOS 22.2 / Android 15 on Linux 4.4.302; Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture; OpenPod local collaboration/signage suite | not checked | medium | 8 | 2026-12-04 |
-| 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 7 | 2026-11-21 |
+| 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 7 | 2026-12-05 |
 | Creality Nebula Pad / K1 mainboard (Ingenic X2000E) | Ingenic X2000E (XBurst2, MIPS32r5) | nocry (rescue/backup/firmware install); nocry-vm (QEMU machine model); NebulaOS / SimpleAF (third-party, not verified today) | not checked | medium | 7 | 2026-11-29 |
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO); T100-LiDAR (sdcnm, gandizm); mid360-agras-tools | not checked | medium | 7 | 2026-12-03 |
 | DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600); Shramko Goggles Link (PC display + head tracking); natartos / toolya | not checked | medium | 7 | 2026-12-03 |
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 7 | 2026-11-26 |
 | JD DingDong mini2 smart speaker | MediaTek MT8516 (4x Cortex-A35) | mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition) | not checked | medium | 7 | 2026-12-01 |
 | Lenovo ThinkSmart View (Teams/Zoom display) | Qualcomm APQ8053 / MSM8953 | thinksmart-ubuntu-image (Ubuntu 24.04, pmOS kernel 6.19, local voice assistant); jethac/lenovo-thinksmart-view (mainline 7.x, Arch ARM); postmarketOS lenovo-cd18781y; LineageOS 15.1 (unofficial) | not checked | medium | 7 | 2026-11-25 |
+| Ola Electric S1 Pro Gen 2 (Android dashboard) | Qualcomm Snapdragon 625 (msm8953) per S1Mods | S1Mods; OpenDash (beta) | not checked | medium | 7 | 2026-12-05 |
 | Opal C1 4K webcam | Intel Movidius Myriad X (Luxonis DepthAI) | opal-c1-revive (macOS control app, flash backup/update) | not checked | medium | 7 | 2026-11-29 |
 | PF1007L / AiMOR 10.1" photo frames (many brands) | Allwinner A33 | Rooted Android + kiosk dashboard; Omarchy Linux (community build) | not checked | medium | 7 | 2026-11-23 |
 | QNAP TS-328 | Realtek RTD1296 (4x Cortex-A53) | ts328-unchained (Linux 6.18 + Debian 12) | not checked | medium | 7 | 2026-12-02 |
@@ -38,7 +41,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash); hanshow_packet_sniffer (passive RF sniffer) | not checked | medium | 6 | 2026-12-01 |
 | Jio Set-Top Box JMSC200A v2 | Amlogic (model not verified) | Housekeeping-PoC (ADB + bootloader unlock) | not checked | medium | 6 | 2026-12-02 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
-| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | n/a | not checked | medium | 6 | 2026-11-22 |
+| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | - | not checked | medium | 6 | 2026-11-22 |
 | Mova V50 | not verified | Valetudo | not checked | medium | 6 | 2026-11-22 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 6 | 2026-11-29 |
 | Roborock S5 Max | not verified | Valetudo; VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 6 | 2026-11-22 |
