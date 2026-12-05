@@ -3438,5 +3438,53 @@
   {
     "app": "Autotask PSA (Datto/Kaseya Autotask)",
     "date_seen": "2026-12-05"
+  },
+  {
+    "app": "Azure Storage Accounts (Blob/ADLS Gen2/Files): firewall, private endpoints, RBAC vs keys vs SAS, lifecycle, immutability, Defender for Storage",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Retail EDI (ANSI X12) for big-box suppliers: Stedi / SPS Commerce / TrueCommerce, with Bots EDI and pyx12 as the open-source path",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "ServiceNow Automated Test Framework (ATF)",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Microsoft 365 Unified Audit Log (Purview Audit) + Google Workspace Reports/Drive audit: 'who did what to my files and mail' forensics operator",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "QuantConnect LEAN (open-source algorithmic trading and backtesting engine, LEAN CLI)",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Ceph (cephadm / Ceph Dashboard / ceph CLI; also Rook-Ceph and Proxmox-integrated Ceph)",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Cross-stack privacy request (DSAR / erasure) operator for e-commerce: Shopify, Klaviyo, Mailchimp, Gorgias, Zendesk, Yotpo, Stripe",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Rundeck / PagerDuty Process Automation: jobs, node sources, key storage, ACL policies, webhooks",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Supermetrics (Data API + Sheets / Looker Studio / Excel connectors), with Funnel.io as a possible second connector",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Fastly (Deliver / VCL services, Compute, WAF, Image Optimizer, config versions + KV/Config stores)",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Microsoft Purview eDiscovery (Standard/Premium) + Google Vault: records-request, DSAR and legal-hold operator",
+    "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Rhino 3D + Grasshopper (McNeel)",
+    "date_seen": "2026-12-06"
   }
 ]
