@@ -374,7 +374,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-19",
@@ -387,6 +387,10 @@
         {
           "date": "2026-11-22",
           "text": "alula/Ozone (created 2026-11-03, 54 stars) ports parts of Atmosphere to Switch 2 ('Ounce' target). The README warns it is not a full CFW and very likely never will be."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "kaiHEN homebrew ecosystem growing (496 stars); requires firmware 23.0.1 or earlier."
         }
       ]
     },
@@ -762,11 +766,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "E-waste fleet dashcam. One of two units bricked writing aboot. Hidden 300 mAh LiPo keeps EDL flag in IMEM. Factory 'enable root' activity left in firmware. LTE fault unresolved."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Re-verified via its repo (1 star, last push 2026-10-04). No change."
         }
       ]
     },
@@ -966,7 +974,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-22",
@@ -975,6 +983,10 @@
         {
           "date": "2026-11-23",
           "text": "weasel79/fm1-echo-show (2026-11-21) ports fm1-emu to a Linux Echo Show 8 2021."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ecosystem still growing: tono (20 stars), FM13DS (3DS host), better-smc-mixer for the sibling SMC-Mixer."
         }
       ]
     },
@@ -1011,11 +1023,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "v0.97-beta (2026-10-22) is verified on HY310 and HY300PRO-G-EU, and v0.97.1-beta (2026-10-26) on L018. The code is AI-generated and not yet human-reviewed. The other H713 boards have profiles only."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "More H713 activity: Android root/FEL recovery notes on a Nonete unit; free-my-magcubic launcher."
         }
       ]
     },
@@ -1165,11 +1181,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Card-loaded feature modules: timed bulb, zebras, battery %, faster burst (test). Tested on the author's camera plus a few user reports."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Project now 49 stars; Z 7 port exists."
         }
       ]
     },
@@ -6550,6 +6570,716 @@
           "text": "Cluster map (altScreen) on this model per the repo table; other models need modified images; one dongle needed SPI recovery during development."
         }
       ]
+    },
+    {
+      "id": "dev-zoyi-zt703s",
+      "name": "ZOYI ZT703S handheld oscilloscope multimeter",
+      "maker": "ZOYI",
+      "model": "ZT703S",
+      "revision": "",
+      "sector": "G",
+      "soc": "STMicro STM32H7 (per OpenOSC vendor tree)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB; optional ESP32-C3 companion for Wi-Fi/BLE SCPI",
+      "interfaces": [
+        "USB",
+        "SWD (via ESP32-C3 companion CMSIS-DAP)"
+      ],
+      "bootloader": "factory bootloader kept; OpenOSC adds its own USB-drive Recovery",
+      "secure_boot": "none blocking (official updater accepts OpenOSC)",
+      "alt_firmware": [
+        "OpenOSC v0.9.x (scope, DMM, generator, SCPI, protocol decoders incl. CAN FD/I2C/SPI/UART/DMX512, Bode)"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "OpenOSC (bve/OpenOSC) created 2026-11-13; 1014 stars and 19,506 release downloads (7,375 ZT703S) by 2026-12-06. Main dev/test device. Stock firmware restorable by official update."
+        }
+      ]
+    },
+    {
+      "id": "dev-zoyi-zt706s",
+      "name": "ZOYI ZT706S handheld oscilloscope multimeter",
+      "maker": "ZOYI",
+      "model": "ZT706S",
+      "revision": "",
+      "sector": "G",
+      "soc": "STM32H7 family (shared OpenOSC build; exact part not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "factory bootloader kept",
+      "secure_boot": "none blocking",
+      "alt_firmware": [
+        "OpenOSC (users run it; many features untested by author)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "OpenOSC author has no ZT706S; 1,491 downloads of the ZT706S build."
+        }
+      ]
+    },
+    {
+      "id": "dev-ik-tonex-one",
+      "name": "IK Multimedia ToneX One guitar pedal",
+      "maker": "IK Multimedia",
+      "model": "ToneX One",
+      "revision": "boot header must match the ToneX firmware the CFW was developed on",
+      "sector": "G",
+      "soc": "Arm Cortex-M7 class MCU, 600 MHz (per tonex-one-cfw docs; exact part not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "installer checks boot header; stock firmware kept on pedal (hold footswitch 5 s)",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "tonex-one-cfw (Neural Amp Modeler A2-Lite captures, 2 amps, cab IRs, EQ, reverb)"
+      ],
+      "power": "9 V pedal supply",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "tonex-one-cfw created 2026-12-02; 86 commits, all Claude co-authored. No prebuilt downloads yet; tested full-flash restore not done yet (per README)."
+        }
+      ]
+    },
+    {
+      "id": "dev-line6-hx-stomp-xl",
+      "name": "Line 6 HX Stomp XL",
+      "maker": "Line 6",
+      "model": "HX Stomp XL",
+      "revision": "firmware 3.80.0",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "official .hxf update path",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "Stomp DXL 2.0 beta (8 FS as effect switches, Play View)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Stomp DXL built in-browser from the owner's own official firmware; runs on the author's unit only."
+        }
+      ]
+    },
+    {
+      "id": "dev-panasonic-lumix-gx80",
+      "name": "Panasonic Lumix DMC-GX80 / GX85 / GX7 Mark II",
+      "maker": "Panasonic",
+      "model": "DMC-GX80",
+      "revision": "firmware 1.2 and 1.3",
+      "sector": "G",
+      "soc": "Panasonic Venus Engine",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, Wi-Fi",
+      "interfaces": [
+        "USB",
+        "SD"
+      ],
+      "bootloader": "stock; NOVA loads from SD card and never writes camera memory",
+      "secure_boot": "n/a (SD-loaded)",
+      "alt_firmware": [
+        "NOVA v1.0.0 (82 film sims, real-time LUTs, V-Log L, 4K24p/open gate, 1080p30 USB webcam)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "NOVA created 2026-11-21, 67 stars; tested fully on the author's GX80 (region EG). 5 of 6 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-panasonic-lumix-dc-s5",
+      "name": "Panasonic Lumix DC-S5 (Mark I)",
+      "maker": "Panasonic",
+      "model": "DC-S5",
+      "revision": "MC801, firmware V2.9 only",
+      "sector": "G",
+      "soc": "Panasonic Venus Engine",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, Wi-Fi",
+      "interfaces": [
+        "USB service mode 04DA:2370",
+        "SD"
+      ],
+      "bootloader": "USB service mode + S5UpdateBypass (ECDSA bypass)",
+      "secure_boot": "ECDSA on update; bypassed in service session",
+      "alt_firmware": [
+        "lumix-s5-all-in-one (6K/5.9K, unlimited record, live LUTs, TTL tweaks)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Base image flashed on a real S5; S5_MOD.BIN live load still pending per README. Brick risk: stock updater may rewrite loaders. The S5UpdateBypass repo was archived by 2026-12-06."
+        }
+      ]
+    },
+    {
+      "id": "dev-qianniao-qn-l23pa0904",
+      "name": "QianNiao QN-L23PA0904 Wi-Fi PTZ camera (~US$6)",
+      "maker": "QianNiao",
+      "model": "QN-L23PA0904",
+      "revision": "QN-IPC-FH8616",
+      "sector": "G",
+      "soc": "Fullhan FH8616 (ARMv6)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 6 2.4 GHz (ESWIN ECR6600U USB)",
+      "interfaces": [
+        "Wi-Fi"
+      ],
+      "bootloader": "not documented",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "local RTSP/ONVIF, owner-installed Dropbear SSH, DOOM demo"
+      ],
+      "power": "5 V USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Two units studied Nov-Dec 2026. GC2375 2 MP sensor, on-camera DS-CNN keyword spotting and human detection; card-free boot leaves local services off."
+        }
+      ]
+    },
+    {
+      "id": "dev-baofeng-uv32",
+      "name": "Baofeng UV-32 handheld transceiver",
+      "maker": "Baofeng",
+      "model": "UV-32",
+      "revision": "",
+      "sector": "G",
+      "soc": "FT32F072 (Cortex-M0)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "VHF/UHF, Bluetooth, GPS, FM broadcast",
+      "interfaces": [
+        "programming cable"
+      ],
+      "bootloader": "factory 4 KB update loader untouched",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "WaveX 8.4 (repeater list by GPS, auto tone, APRS, satellites, spectrum scope)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "WaveX is one-way: no stock firmware file exists to restore. Transmitting needs a licence (in India, a WPC amateur licence)."
+        }
+      ]
+    },
+    {
+      "id": "dev-mobapad-pro2-hd",
+      "name": "Mobapad Pro2-HD (Chitu 2 HD) game controller",
+      "maker": "Mobapad",
+      "model": "Pro2-HD",
+      "revision": "factory fw 0.22",
+      "sector": "G",
+      "soc": "JieLi AC6951C (BR23)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Bluetooth, USB",
+      "interfaces": [
+        "USB",
+        "BLE"
+      ],
+      "bootloader": "dual-bank: CFW in bank A, stock kept in bank B",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "chitu-pro2-cfw (1000 Hz XInput, Switch Pro, Amiibo NFC, 7.5 ms Xbox BLE)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Clean-room GPL firmware, 98 commits; flashable over Bluetooth from an unrooted Android phone; X+Y+Home physical recovery."
+        }
+      ]
+    },
+    {
+      "id": "dev-hiby-r1",
+      "name": "HiBy R1 digital audio player",
+      "maker": "HiBy",
+      "model": "R1",
+      "revision": "",
+      "sector": "G",
+      "soc": "Ingenic X1600 (per discfw mainline notes)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB-C",
+        "SD"
+      ],
+      "bootloader": "stock; GabagoolOS boots from SD via boot-menu .upt",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "GabagoolOS 1.5 (Rockbox-based)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "GabagoolOS created 2026-11-23, 41 commits, 15 stars; stock HiBy software one button away."
+        }
+      ]
+    },
+    {
+      "id": "dev-fiio-snowsky-disc",
+      "name": "FiiO Snowsky Disc music player",
+      "maker": "FiiO / Snowsky",
+      "model": "Disc",
+      "revision": "",
+      "sector": "G",
+      "soc": "Ingenic X2000 (per discfw docs)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "FiiO bootloader kept (mtd1 never written); back to stock over USB",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "discfw (Buildroot, MPD, AirPlay 2, LDAC); Linux 7.4 port almost working"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "discfw created 2026-11-27, 86 commits; claims ~20% lower power than stock. Same X2000 family as the Creality Nebula Pad."
+        }
+      ]
+    },
+    {
+      "id": "dev-hidizs-ap30",
+      "name": "Hidizs AP30 'Music Boy' DAP",
+      "maker": "Hidizs",
+      "model": "AP30",
+      "revision": "",
+      "sector": "G",
+      "soc": "Rockchip RKNanoD-G (2x Cortex-M3, no Linux)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB",
+        "UART (documented)"
+      ],
+      "bootloader": "mask-ROM recovery documented",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "hidizs-ap30-docs (format, recovery); alternateAP30firrmware (early)"
+      ],
+      "power": "battery",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Open documentation only (first edition, 2026-11); shares code base with Snowsky Echo Mini."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-ps4-camera",
+      "name": "Sony PlayStation 4 Camera",
+      "maker": "Sony",
+      "model": "PlayStation Camera (PS4)",
+      "revision": "needs Sony PS5 adapter or AUX-to-USB mod",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB 3.0 (proprietary AUX plug)",
+      "interfaces": [
+        "USB 3.0"
+      ],
+      "bootloader": "firmware loaded by host at plug-in",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ps4cam-linux (1280x800 webcam + 4-mic array on PipeWire)"
+      ],
+      "power": "USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "ps4cam-linux created 2026-12-04, single commit (Claude co-authored), 0 stars; x86-64 tested only."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-nex-f3",
+      "name": "Sony NEX-F3",
+      "maker": "Sony",
+      "model": "NEX-F3",
+      "revision": "firmware 1.01",
+      "sector": "G",
+      "soc": "Sony BIONZ",
+      "ram": "",
+      "storage": "",
+      "connectivity": "HDMI, USB",
+      "interfaces": [
+        "HDMI",
+        "USB"
+      ],
+      "bootloader": "system partition writable via package tools",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "sony-nexf3-clean-hdmi (WebCam mode with clean HDMI)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Tested on one camera (2026-12-03); writes the system partition; full flash backup required first."
+        }
+      ]
+    },
+    {
+      "id": "dev-nonete-smart-projector-h713",
+      "name": "Nonete Smart Projector (Allwinner H713, ADT-3 clone)",
+      "maker": "Nonete",
+      "model": "Smart Projector",
+      "revision": "build 20250113, Android 11",
+      "sector": "G",
+      "soc": "Allwinner H713 (sun50iw12, quad A53)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB (FEL)"
+      ],
+      "bootloader": "FEL recovery documented; no fuses burned",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "h713-projector-root (root, de-bloat, tuning)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "One unit; repo created 2026-12-05."
+        }
+      ]
+    },
+    {
+      "id": "dev-nikon-z7",
+      "name": "Nikon Z 7 (original)",
+      "maker": "Nikon",
+      "model": "Z 7",
+      "revision": "firmware C 3.80",
+      "sector": "G",
+      "soc": "Nikon EXPEED 6",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, Wi-Fi",
+      "interfaces": [
+        "USB",
+        "card"
+      ],
+      "bootloader": "stock update path with owner-supplied firmware",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "Wonder Lantern Z7 v2.1"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Fork of the Z5 project; also tylermcm/nikon-z7-extensions referenced."
+        }
+      ]
+    },
+    {
+      "id": "dev-walksnail-avatar-hd-goggles-v1",
+      "name": "Walksnail Avatar HD Goggles V1 (Fat Shark Dominator HD)",
+      "maker": "Caddx/Walksnail",
+      "model": "Avatar HD Goggles V1",
+      "revision": "ground fw 39.44.18",
+      "sector": "D",
+      "soc": "Artosyn AR9201",
+      "ram": "",
+      "storage": "",
+      "connectivity": "5.8 GHz digital FPV",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "no RSA check in baseband userspace loader (per repo)",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "Walksnail-Open (analysis, plugin layer; not flashed yet)"
+      ],
+      "power": "battery",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Repo created 2026-12-04; image built but no flash evidence yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-boox-go7",
+      "name": "Onyx Boox Go 7",
+      "maker": "Onyx",
+      "model": "Boox Go 7",
+      "revision": "7-inch mono",
+      "sector": "A",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "not documented in summary",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "BookedOS (Android 17 on LineageOS, own e-ink display engine)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "bookedos-go7 created 2026-12-01, 23 stars; Boox Palma next."
+        }
+      ]
     }
   ],
   "projects": [
@@ -6812,8 +7542,8 @@
       "devices": [
         "dev-nintendo-switch2"
       ],
-      "stars": 390,
-      "last_commit": "2026-11-17",
+      "stars": 496,
+      "last_commit": "2026-12-01",
       "archived": false,
       "momentum": "rising",
       "works": "WIP homebrew enabler; needs separate acquisition tool",
@@ -6821,7 +7551,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-19",
@@ -6834,6 +7564,10 @@
         {
           "date": "2026-11-23",
           "text": "390 stars; last push still 2026-11-17. No material change."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "390 -> 496 stars, 66 forks, pushed 2026-12-01. Ecosystem: KaiDump title dumper, SW2Transfer, SW2NES, local-update-tool, PKForge. Still limited to firmware 23.0.1 and earlier; 23.5.0 patched the ns2jb exploit (press reports 2026-11-10)."
         }
       ]
     },
@@ -7430,8 +8164,8 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 19,
-      "last_commit": "2026-11-20",
+      "stars": 27,
+      "last_commit": "2026-12-04",
       "archived": false,
       "momentum": "rising",
       "works": "Wireless CarPlay/AA with cluster turn-by-turn",
@@ -7439,11 +8173,15 @@
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-11-07."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Re-verified: 27 stars, pushed 2026-12-04. No material change."
         }
       ]
     },
@@ -7454,8 +8192,8 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 175,
-      "last_commit": "2026-11-18",
+      "stars": 255,
+      "last_commit": "2026-12-02",
       "archived": false,
       "momentum": "rising",
       "works": "Wireless CarPlay/AA on Korean Gen5W via USB Wi-Fi dongle",
@@ -7463,11 +8201,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-11-05. README has affiliate (Coupang) links."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Re-verified: 255 stars, pushed 2026-12-02. No material change."
         }
       ]
     },
@@ -7478,8 +8220,8 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 5,
-      "last_commit": "2026-11-21",
+      "stars": 12,
+      "last_commit": "2026-12-02",
       "archived": false,
       "momentum": "rising",
       "works": "Walk-away auto lock via IBCMService.lockDoor; tested '22 Ioniq 5",
@@ -7487,11 +8229,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "README says entire project is AI-generated. Does not detect key fob inside car."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Re-verified: 12 stars, pushed 2026-12-02. No material change."
         }
       ]
     },
@@ -7563,11 +8309,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "CC-BY-4.0. Confidence tags per claim. Open asks: eMMC DAT0 test point, FTM RxAGC formats."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Re-verified: 1 stars, pushed 2026-10-04. No material change."
         }
       ]
     },
@@ -7778,7 +8528,7 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 390,
+      "stars": 432,
       "last_commit": "2026-10-21",
       "archived": false,
       "momentum": "steady",
@@ -7787,11 +8537,15 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-10-13. The GitHub license field shows NOASSERTION; the community hub calls it GPL-3.0."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "390 -> 432 stars, 86 forks. New firmwares this fortnight: tono, d-fiddy, cardbox, nyma, chordboy; FM13DS runs them on a 3DS."
         }
       ]
     },
@@ -7970,8 +8724,8 @@
       "devices": [
         "dev-magcubic-hy310-h713"
       ],
-      "stars": 35,
-      "last_commit": "2026-11-17",
+      "stars": 42,
+      "last_commit": "2026-12-01",
       "archived": false,
       "momentum": "rising",
       "works": "v0.97-beta: Debian 13 on verified boards",
@@ -7979,11 +8733,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "All code is AI-generated (Claude) per README. Help wanted for testers and reviewers."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "35 -> 42 stars, pushed 2026-12-01. Separate Android-side work: gsalucci/h713-projector-root (Nonete unit) and free-my-magcubic launcher."
         }
       ]
     },
@@ -8088,8 +8846,8 @@
       "devices": [
         "dev-nikon-z5-c150"
       ],
-      "stars": 19,
-      "last_commit": "2026-11-17",
+      "stars": 49,
+      "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
       "works": "Release A39 (2026-11-17)",
@@ -8097,11 +8855,15 @@
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-06",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Tested on the author's camera and a few users."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "19 -> 49 stars, pushed 2026-12-05; sister fork wonder-lantern-z7 (2026-11-27) brings the same approach to the original Z 7."
         }
       ]
     },
@@ -13485,6 +14247,530 @@
           "text": "Docs/releases only."
         }
       ]
+    },
+    {
+      "id": "proj-github-bve-openosc",
+      "name": "OpenOSC",
+      "url": "https://github.com/bve/OpenOSC",
+      "devices": [
+        "dev-zoyi-zt703s",
+        "dev-zoyi-zt706s"
+      ],
+      "stars": 1014,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Full replacement scope/DMM/generator firmware with SCPI, decoders, USB Recovery; stock restorable",
+      "ai_assisted": true,
+      "score": 9,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "429 commits since 2026-11-13, 14 Claude co-authored; v0.9.3; 19,506 downloads."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fletto2-zoyi_gui",
+      "name": "zoyi_gui",
+      "url": "https://github.com/fletto2/zoyi_gui",
+      "devices": [
+        "dev-zoyi-zt703s",
+        "dev-zoyi-zt706s"
+      ],
+      "stars": 219,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Desktop scope front end over OpenOSC SCPI extensions",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Created 2026-11-25; 104 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-johnborillo-tonex-one-cfw",
+      "name": "tonex-one-cfw",
+      "url": "https://github.com/johnborillo/tonex-one-cfw",
+      "devices": [
+        "dev-ik-tonex-one"
+      ],
+      "stars": 15,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "NAM A2-Lite on ToneX One; output matches desktop NAM to -126..-132 dB (per docs); build from source",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "86/86 commits Claude co-authored; created 2026-12-02."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fredbend-stomp-dxl",
+      "name": "stomp-dxl",
+      "url": "https://github.com/FredBend/stomp-dxl",
+      "devices": [
+        "dev-line6-hx-stomp-xl"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "HX Stomp XL 3.80.0 UI/footswitch CFW, built from owner's own firmware",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Runs on author's unit on stage; v2.0 beta."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-frxncyyy-nova",
+      "name": "nova",
+      "url": "https://github.com/frxncyyy/nova",
+      "devices": [
+        "dev-panasonic-lumix-gx80"
+      ],
+      "stars": 67,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SD-card add-on: film sims, LUTs, video modes, 1080p USB webcam",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "v1.0.0; 5/6 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lucas-qh-lai-lumix-s5-all-in-one",
+      "name": "lumix-s5-all-in-one",
+      "url": "https://github.com/Lucas-Qh-Lai/lumix-s5-all-in-one",
+      "devices": [
+        "dev-panasonic-lumix-dc-s5"
+      ],
+      "stars": 88,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Lumix S5 V2.9 mod suite; base flashed on real S5, module live load pending",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Ships a HANDOFF.md; 3 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iampaulc-open-camera-firmware",
+      "name": "open-camera-firmware",
+      "url": "https://github.com/iampaulc/open-camera-firmware",
+      "devices": [],
+      "stars": 59,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Unpack/decrypt/repack toolkit for Lumix/Leica/Fujifilm/Nikon firmware; most models roundtrip-only, TZ6 real flash",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Companion repos redistribute decrypted vendor firmware and decompilations: legal risk, may be taken down."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andymas82-qianniao-fh8616-camera-research",
+      "name": "QianNiao-FH8616-Camera-Research",
+      "url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research",
+      "devices": [
+        "dev-qianniao-qn-l23pa0904"
+      ],
+      "stars": 106,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Local RTSP/ONVIF/PTZ, SSH, raw NV12 capture, on-camera AI notes",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "62 commits; two personally owned units."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-uv32-wavex-wavex-uv32",
+      "name": "wavex-uv32",
+      "url": "https://github.com/uv32-wavex/wavex-uv32",
+      "devices": [
+        "dev-baofeng-uv32"
+      ],
+      "stars": 27,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "From-scratch GPL firmware for UV-32, browser flasher",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "One-way install; firmware 8.4 fills 120/120 KB."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-yoyicue-chitu-pro2-cfw",
+      "name": "chitu-pro2-cfw",
+      "url": "https://github.com/yoyicue/chitu-pro2-cfw",
+      "devices": [
+        "dev-mobapad-pro2-hd"
+      ],
+      "stars": 14,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Clean-room JieLi controller firmware, dual-bank safe",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Tested on Switch, Windows 11, Linux, macOS."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-smallgaps-gabagoolos",
+      "name": "gabagoolOS",
+      "url": "https://github.com/SmallGaps/gabagoolOS",
+      "devices": [
+        "dev-hiby-r1"
+      ],
+      "stars": 15,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rockbox-based player OS on SD card, OTA updates",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "v1.5."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-olegantonyan-discfw",
+      "name": "discfw",
+      "url": "https://github.com/olegantonyan/discfw",
+      "devices": [
+        "dev-fiio-snowsky-disc"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Buildroot firmware with MPD, AirPlay 2, LDAC; mainline 7.4 port near",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "86 commits; back-to-stock over USB."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ensui-dev-hidizs-ap30-docs",
+      "name": "hidizs-ap30-docs",
+      "url": "https://github.com/ensui-dev/hidizs-ap30-docs",
+      "devices": [
+        "dev-hidizs-ap30"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Documentation of RKNanoD player hardware, formats, recovery",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "First edition."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-miibrito92-ps4cam-linux",
+      "name": "ps4cam-linux",
+      "url": "https://github.com/miibrito92/ps4cam-linux",
+      "devices": [
+        "dev-sony-ps4-camera"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PS4 Camera as UVC webcam + 4-mic PipeWire source on Linux",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Single commit, Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rossiniscarface-sony-nexf3-clean-hdmi",
+      "name": "sony-nexf3-clean-hdmi",
+      "url": "https://github.com/rossiniscarface/sony-nexf3-clean-hdmi",
+      "devices": [
+        "dev-sony-nex-f3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Clean-HDMI webcam mode patch",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "One camera."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gsalucci-h713-projector-root",
+      "name": "h713-projector-root",
+      "url": "https://github.com/gsalucci/h713-projector-root",
+      "devices": [
+        "dev-nonete-smart-projector-h713"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "FEL recovery, root, de-bloat for H713 projector",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "1 of 4 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wonderlantern-wonder-lantern-z7",
+      "name": "wonder-lantern-z7",
+      "url": "https://github.com/WonderLantern/wonder-lantern-z7",
+      "devices": [
+        "dev-nikon-z7"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Z7 C3.80 feature firmware v2.1",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Fork of Z5 project."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fire18parrot-walksnail-open",
+      "name": "Walksnail-Open",
+      "url": "https://github.com/Fire18Parrot/Walksnail-Open",
+      "devices": [
+        "dev-walksnail-avatar-hd-goggles-v1"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Firmware analysis + plugin layer; not flashed",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "25 commits, 1 Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bookedos-bookedos-go7",
+      "name": "bookedos-go7",
+      "url": "https://github.com/bookedos/bookedos-go7",
+      "devices": [
+        "dev-boox-go7"
+      ],
+      "stars": 23,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android 17 LineageOS-based e-ink OS",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "AGPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-retrobunn-libdtusb",
+      "name": "libdtusb",
+      "url": "https://github.com/RetroBunn/libdtusb",
+      "devices": [],
+      "stars": 4,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Emulates DECtalk USB i.MX1 hardware running original firmware; all six language modules speak",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "31/31 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aveycole-fm13ds",
+      "name": "FM13DS",
+      "url": "https://github.com/AveyCole/FM13DS",
+      "devices": [
+        "dev-mvave-fm1"
+      ],
+      "stars": 16,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Runs M-VAVE FM-1 custom firmwares natively on a Nintendo 3DS",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "Created 2026-11-29."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-luisga521-galax-z",
+      "name": "Galax-z",
+      "url": "https://github.com/Luisga521/Galax-z",
+      "devices": [],
+      "stars": 6,
+      "last_commit": "2026-11-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Unofficial OS/companion for teenage engineering OP-Z",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "notes": [
+        {
+          "date": "2026-12-06",
+          "text": "10/10 commits Claude co-authored."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -13858,6 +15144,20 @@
       "title": "Why CAN feature boards make Tesla screens reboot, with the author's own mistakes",
       "date": "2026-12-01",
       "first_seen": "2026-12-05"
+    },
+    {
+      "id": "disc-pbxscience-kaihen-first-public-homebrew",
+      "url": "https://pbxscience.com/kaihen-brings-the-first-public-homebrew-environment-to-nintendo-switch-2/",
+      "title": "kaiHEN brings the first public homebrew environment to Nintendo Switch 2",
+      "date": "2026-11-21",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "disc-github-tonex-one-cfw-nam-conformance",
+      "url": "https://github.com/johnborillo/tonex-one-cfw/blob/main/docs/NAM_CONFORMANCE.md",
+      "title": "ToneX One CFW: NAM output conformance vs desktop",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-06"
     }
   ]
 }
