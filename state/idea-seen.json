@@ -3486,5 +3486,41 @@
   {
     "app": "Rhino 3D + Grasshopper (McNeel)",
     "date_seen": "2026-12-06"
+  },
+  {
+    "app": "Power BI + Tableau: \"why don't these two numbers match?\" metric dispute investigator (two Power BI reports as the starter wedge)",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "JTL-Wawi (German e-commerce ERP): supplier price-list and catalog operator",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "Google Sheets cross-file dependency map (IMPORTRANGE, IMPORTDATA and openById links across a Drive)",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "AWS Database Migration Service (DMS): replication task and cutover pilot",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "Microsoft Word / Excel forms: ActiveX control rescue ('Dead Form Rescue')",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "OpenColorIO / ACES configs: 'Colour Pipeline Doctor' for Nuke, Blender, After Effects, Resolve",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "Microsoft 365 co-authoring unblocker ('Why is this file locked?') for OneDrive and SharePoint",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "Oracle E-Business Suite 12.2 (Financials): month-end close-blocker doctor",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "app": "PeopleSoft PS/nVision (Financials report layouts): layout explainer and editor",
+    "date_seen": "2026-12-07"
   }
 ]
