@@ -6983,5 +6983,55 @@
     "url": "https://github.com/openai/mcpfs",
     "title": "openai/mcpfs - expose MCP servers as a read-only FUSE filesystem",
     "date_seen": "2026-12-06"
+  },
+  {
+    "url": "https://github.com/bigm4ngo/peekaboo",
+    "title": "peekaboo - private virtual display for coding agents on Linux",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/denny771/agents-usage-guard",
+    "title": "agents-usage-guard - hard stop for coding agents at a chosen share of subscription usage",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/karimelsherbinii/store-upload",
+    "title": "store-upload - ship Flutter apps to Google Play and the App Store from Claude Code",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/kendoes-projects/fiscally-fit",
+    "title": "Fiscally Fit - self-hosted household money app with local-model receipt reading",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/DALI951/futureself-open",
+    "title": "FutureSelf Open - local-first Flutter habit and reflection coach with your own Gemini key",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/hkmittal/dictationbox",
+    "title": "DictationBox - floating Android mic for English and Hinglish dictation",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/naorlov/status-pane",
+    "title": "status-pane - live agent plan in a terminal pane that you can send requests into",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/epoko77-ai/context-hygiene",
+    "title": "context-hygiene - scan and cut prompt-cache waste across Claude Code, Codex and Antigravity",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/flaviomartil/personal-pin",
+    "title": "personal-pin - keep Artifacts and Remote Control on one Claude account while another pays inference",
+    "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/varun-r-mallya/xbox-claude-plugin",
+    "title": "xbox-claude - drive Claude Code with an Xbox controller, voice and rumble",
+    "date_seen": "2026-12-07"
   }
 ]
