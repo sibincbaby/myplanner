@@ -3522,5 +3522,53 @@
   {
     "app": "PeopleSoft PS/nVision (Financials report layouts): layout explainer and editor",
     "date_seen": "2026-12-07"
+  },
+  {
+    "app": "Azure AI Foundry / Azure OpenAI model deployments (model lifecycle, quota, PTU); Amazon Bedrock as a later connector",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "GitHub Copilot AI-credit billing: budgets and cost centers (GitHub Enterprise Cloud / orgs); other AI coding tools as later connectors",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Salesforce OmniStudio (OmniScripts, Integration Procedures, Data Mappers/DataRaptors) in Financial Services, Health, Insurance and Communications Cloud",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "DonorPerfect (nonprofit donor CRM and fundraising database)",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Ink/Stitch (machine-embroidery digitizing on top of Inkscape): 'art to stitch file' operator",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Rezdy (online booking and e-commerce platform for tour and activity operators; Bokun as a possible second connector)",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Microsoft PowerPoint: merging several reviewers' copies of one deck ('Deck Merge')",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "SQL Server Master Data Services (MDS): exit and rebuild operator",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "PlentyONE (formerly plentymarkets), German multichannel e-commerce ERP: 'why is this variation not listed?' doctor",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Oracle Aconex (document register + transmittals): 'Document Controller Copilot'",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Microsoft Dynamics 365 Customer Insights - Journeys (formerly Dynamics 365 Marketing)",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Chef Infra estate (Chef Infra Server, cookbooks, knife; Cinc community builds); Puppet to OpenVox as a second connector",
+    "date_seen": "2026-12-08"
   }
 ]
