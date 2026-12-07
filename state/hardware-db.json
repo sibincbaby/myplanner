@@ -810,11 +810,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Local Wi-Fi CGI API reverse engineered: clips, GPS/IMU, settings the app hides, ADAS toggle. Built with AI coding agents under human direction."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Re-verified: companion API repo unchanged since 2026-10-16."
         }
       ]
     },
@@ -1608,7 +1612,8 @@
       "secure_boot": "Amazon bootloader/kernel retained",
       "alt_firmware": [
         "Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp)",
-        "KOReader"
+        "KOReader",
+        "Verso"
       ],
       "power": "",
       "evidence": "proven",
@@ -1622,11 +1627,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-07",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Keep offline to avoid OTA patches."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "New: cable-free Wi-Fi jailbreak documented on PW3 fw 5.16.2.1.1 (bariskayhan93, 2026-11-30); Verso Rust reader lists PW3 as untested, PW4 reported working."
         }
       ]
     },
@@ -7280,6 +7289,730 @@
           "text": "bookedos-go7 created 2026-12-01, 23 stars; Boox Palma next."
         }
       ]
+    },
+    {
+      "id": "dev-walmart-onn-4kpro-2026-jarvis2",
+      "name": "onn 4K Pro (2026)",
+      "maker": "Walmart onn",
+      "model": "4K Pro",
+      "revision": "2026 / jarvis2",
+      "sector": "A",
+      "soc": "Amlogic S905X5M (S7D)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet",
+      "interfaces": [
+        "HDMI",
+        "USB"
+      ],
+      "bootloader": "unlockable via one trusted-service AVB lock-state write from ADB (openensemble), exact build URO3.260203.035.A1 only",
+      "secure_boot": "AVB; SELinux stays enforcing after root",
+      "alt_firmware": [
+        "Magisk 30.7 root",
+        "Dolby Vision P7 FEL module",
+        "lossless audio passthrough module"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "US build 15640252 and Canada build 15016191 only; bricked one unit during development; recovery of a bad root not proven. Not sold in India (import only)."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-firetvcube-3gen-aftgazl",
+      "name": "Fire TV Cube (3rd gen)",
+      "maker": "Amazon",
+      "model": "Fire TV Cube",
+      "revision": "3rd gen, AFTGAZL (gazelle)",
+      "sector": "A",
+      "soc": "Amlogic (not verified today)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 6E, Ethernet, HDMI in",
+      "interfaces": [
+        "HDMI out",
+        "HDMI in",
+        "USB"
+      ],
+      "bootloader": "XDA community unlock (Pro-me3us) on firmware PS7717 or earlier",
+      "secure_boot": "unlock defeats it on old firmware only",
+      "alt_firmware": [
+        "Magisk",
+        "TWRP",
+        "Tesseract VP HDR processor"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Unlock only on firmware up to PS7717; units must not update first. Underlying bug reported as Arm Mali CVE-2022-38181 (sources conflict)."
+        }
+      ]
+    },
+    {
+      "id": "dev-meta-portal-go-terry",
+      "name": "Meta Portal Go",
+      "maker": "Meta",
+      "model": "Portal Go",
+      "revision": "terry, Android 10",
+      "sector": "A",
+      "soc": "Qualcomm (not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "locked; temporary root exploit during controlled reboot",
+      "secure_boot": "prod-keys, SELinux enforcing",
+      "alt_firmware": [
+        "portal-root-kiosk-satellite provisioning"
+      ],
+      "power": "battery + mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Tested in jxlarrea provisioner on exact fingerprint 5051355900018050."
+        }
+      ]
+    },
+    {
+      "id": "dev-meta-portal-1gen-aloha",
+      "name": "Meta Portal 10-inch / Portal+ (1st gen)",
+      "maker": "Meta",
+      "model": "Portal / Portal+",
+      "revision": "aloha, Android 9",
+      "sector": "A",
+      "soc": "Qualcomm (not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "locked; temporary root exploit",
+      "secure_boot": "prod-keys",
+      "alt_firmware": [
+        "portal-root-kiosk-satellite provisioning"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Tested in provisioner; kernel 4.4.153."
+        }
+      ]
+    },
+    {
+      "id": "dev-meta-portal-plus-2gen-cipher",
+      "name": "Meta Portal+ (2nd gen)",
+      "maker": "Meta",
+      "model": "Portal+",
+      "revision": "cipher, Android 10",
+      "sector": "A",
+      "soc": "Qualcomm (not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "locked; temporary root exploit",
+      "secure_boot": "prod-keys",
+      "alt_firmware": [
+        "portal-root-kiosk-satellite",
+        "meta-portal-voice-assistant (HA + local LLM)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Tested; 14-inch rotating display, large screen for HA voice display."
+        }
+      ]
+    },
+    {
+      "id": "dev-meta-portal-2gen-omni",
+      "name": "Meta Portal 10-inch (2nd gen) / Portal Mini",
+      "maker": "Meta",
+      "model": "Portal / Portal Mini",
+      "revision": "omni, Android 10",
+      "sector": "A",
+      "soc": "Qualcomm (not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "locked; temporary root exploit",
+      "secure_boot": "prod-keys",
+      "alt_firmware": [
+        "portal-root-kiosk-satellite",
+        "Muse_portal",
+        "portal-photo-frame",
+        "portal-heyportal (hardware DSP wake word)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Most active Portal target in late Nov 2026: 5+ new projects."
+        }
+      ]
+    },
+    {
+      "id": "dev-meta-portal-tv-ripley",
+      "name": "Meta Portal TV",
+      "maker": "Meta",
+      "model": "Portal TV",
+      "revision": "ripley, Android 9",
+      "sector": "A",
+      "soc": "Qualcomm (not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "HDMI",
+        "USB"
+      ],
+      "bootloader": "locked; temporary root exploit",
+      "secure_boot": "prod-keys",
+      "alt_firmware": [
+        "portal-root-kiosk-satellite",
+        "portal-tv HA call control over ADB"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "TV camera + mic array bar; HA control via ADB (nikf86/portal-tv)."
+        }
+      ]
+    },
+    {
+      "id": "dev-xteink-x4-esp32c3",
+      "name": "Xteink X4",
+      "maker": "Xteink",
+      "model": "X4",
+      "revision": "X4 (also X3)",
+      "sector": "A",
+      "soc": "Espressif ESP32-C3",
+      "ram": "",
+      "storage": "microSD",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "open: flash over USB from a web page",
+      "secure_boot": "none in practice",
+      "alt_firmware": [
+        "CrossPoint Reader",
+        "CrossInk",
+        "YACP",
+        "XType",
+        "xteink-terminal"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "high",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "~US$69 mini e-reader; CrossPoint (9.1k stars) is the de facto firmware; no backlight."
+        }
+      ]
+    },
+    {
+      "id": "dev-xteink-x4pro-esp32s3",
+      "name": "Xteink X4 Pro",
+      "maker": "Xteink",
+      "model": "X4 Pro",
+      "revision": "X4 Pro",
+      "sector": "A",
+      "soc": "Espressif ESP32-S3",
+      "ram": "",
+      "storage": "microSD",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "open (vendor ships it unlocked)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "CrossPoint Reader",
+        "pxos",
+        "InkPop",
+        "xteink-terminal"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "high",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "US$99 4.3-inch touchscreen; CrossPoint supports USB drive mode on it."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echoshow11-electra-vega",
+      "name": "Echo Show 11 (Vega OS)",
+      "maker": "Amazon",
+      "model": "Echo Show 11",
+      "revision": "electra",
+      "sector": "A",
+      "soc": "azma15 (per nnxdot)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT, Zigbee, Thread/Matter",
+      "interfaces": [],
+      "bootloader": "locked; boot0/boot1 chain, dm-verity, A/B slots",
+      "secure_boot": "yes",
+      "alt_firmware": [],
+      "power": "mains",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "First public security audit 2026-12-06; no root and no wire-reachable write primitive found. Vega OS Echos remain closed."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-galaxytab-s3-smt820",
+      "name": "Samsung Galaxy Tab S3",
+      "maker": "Samsung",
+      "model": "SM-T820 / SM-T825",
+      "revision": "gts3lwifi / gts3llte",
+      "sector": "A",
+      "soc": "Qualcomm MSM8996 (Snapdragon 820)",
+      "ram": "4 GB",
+      "storage": "32 GB + microSD",
+      "connectivity": "Wi-Fi, BT, LTE (T825)",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Samsung OEM unlock; lk2nd",
+      "secure_boot": "Knox",
+      "alt_firmware": [
+        "mainline 7.3 + open vendor for Android 15-17 GSIs (LineageOS 23.2)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Open vendor tested on a board without panel; 33 h uptime, freedreno GPU, Venus video. 57/58 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-kobo-libra2-n418",
+      "name": "Kobo Libra 2",
+      "maker": "Rakuten Kobo",
+      "model": "Libra 2",
+      "revision": "N418",
+      "sector": "A",
+      "soc": "NXP i.MX6 (single Cortex-A9, per README)",
+      "ram": "512 MB",
+      "storage": "32 GB",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "open (Kobo allows user code)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "KOReader",
+        "NickelMenu",
+        "Veradroid-Libra2 (Android 7.1.1 container)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Android 7.1.1 runs in a loop-mounted container without flashing; tested on fw 4.38.23852 and 4.34.20097."
+        }
+      ]
+    },
+    {
+      "id": "dev-microsoft-lumia735-superman",
+      "name": "Lumia 735",
+      "maker": "Microsoft",
+      "model": "Lumia 735",
+      "revision": "superman-lte",
+      "sector": "A",
+      "soc": "Qualcomm MSM8226 (Snapdragon 400)",
+      "ram": "1 GB",
+      "storage": "8 GB + microSD",
+      "connectivity": "Wi-Fi, BT, LTE",
+      "interfaces": [
+        "micro-USB"
+      ],
+      "bootloader": "unlockable (Windows Phone era)",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Cheip OS (postmarketOS + Rust shell)",
+        "postmarketOS"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Cheip OS 'ready' device; Yoga Tab 3, Galaxy S4 and Backflip are ports in progress."
+        }
+      ]
+    },
+    {
+      "id": "dev-fitpro-lt719-tlsr8232",
+      "name": "FitPro LT719 smartwatch",
+      "maker": "FitPro (generic)",
+      "model": "LT719",
+      "revision": "",
+      "sector": "A",
+      "soc": "Telink TLSR8232",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [],
+      "bootloader": "custom firmware via BLE OTA",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "mini-ayudante custom firmware"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "One-commit project; bricking risk noted by author."
+        }
+      ]
+    },
+    {
+      "id": "dev-vtech-kidizoom-smartwatch-dx4",
+      "name": "VTech KidiZoom Smartwatch DX4",
+      "maker": "VTech",
+      "model": "KidiZoom Smartwatch DX4",
+      "revision": "DX4",
+      "sector": "A",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "micro-USB"
+      ],
+      "bootloader": "no unlock needed: homebrew runs as an extra game",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "DX4 Launcher",
+        "Game Boy emulator",
+        "Doom port"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Writes nothing to firmware; homebrew via a free official game as host."
+        }
+      ]
+    },
+    {
+      "id": "dev-zaqe-p30-dap",
+      "name": "ZAQE P30 music player",
+      "maker": "ZAQE",
+      "model": "P30",
+      "revision": "",
+      "sector": "A",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C",
+        "3.5 mm"
+      ],
+      "bootloader": "fastboot flashing unlock works",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Magisk root",
+        "ES9018 DAC fix",
+        "Viper4Android"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Cheap Android DAP; sister device Oilsky G88 shares DAC fixes."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-h618-st-h313-v11",
+      "name": "Allwinner H618 TV box (board ST-H313_V1.1)",
+      "maker": "generic",
+      "model": "H618 TV box",
+      "revision": "ST-H313_V1.1",
+      "sector": "A",
+      "soc": "Allwinner H618",
+      "ram": "1.5 GB LPDDR3",
+      "storage": "8 GB eMMC",
+      "connectivity": "100M Ethernet, SV6256P Wi-Fi",
+      "interfaces": [
+        "HDMI",
+        "USB",
+        "UART"
+      ],
+      "bootloader": "secure boot enabled: needs TOC0-signed U-Boot",
+      "secure_boot": "enabled (TOC0)",
+      "alt_firmware": [
+        "Armbian Debian 13, kernel 6.18 (SD boot)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Most generic H618 images fail on this board; ready SD image published."
+        }
+      ]
+    },
+    {
+      "id": "dev-cosmote-hy4415-s905x4",
+      "name": "Cosmote TV Box V2 HY4415",
+      "maker": "Cosmote",
+      "model": "TV Box V2",
+      "revision": "HY4415",
+      "sector": "A",
+      "soc": "Amlogic S905X4",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "locked; wireless paths dead per author",
+      "secure_boot": "yes",
+      "alt_firmware": [],
+      "power": "mains",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-07"
+      },
+      "acquisition_priority": "none",
+      "score": 2,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Unlock research only, UART path pending."
+        }
+      ]
     }
   ],
   "projects": [
@@ -8248,7 +8981,7 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 62,
+      "stars": 65,
       "last_commit": "2024-09-23",
       "archived": false,
       "momentum": "stalled",
@@ -8257,11 +8990,15 @@
       "score": 4,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Predecessor research; last push 2024-09-23."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Re-verified 65 stars, still no push since 2024-09-23."
         }
       ]
     },
@@ -8331,17 +9068,21 @@
       "stars": 0,
       "last_commit": "2026-10-16",
       "archived": false,
-      "momentum": "steady",
+      "momentum": "stalled",
       "works": "Local client/CLI + firmware API reference; companion Android app z50-bridge",
       "ai_assisted": true,
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "MIT. Built with AI coding agents under human direction."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Re-verified 0 stars, no push since 2026-10-16."
         }
       ]
     },
@@ -8378,7 +9119,7 @@
       "name": "CAN bus reverse engineering skills",
       "url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills",
       "devices": [],
-      "stars": 260,
+      "stars": 268,
       "last_commit": "2026-11-13",
       "archived": false,
       "momentum": "rising",
@@ -8387,11 +9128,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Vendor repo (CANsub hardware). Self-described as illustration, not polished tool."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Re-verified 268 stars, 52 forks; last push 2026-11-13."
         }
       ]
     },
@@ -8400,8 +9145,8 @@
       "name": "car-use",
       "url": "https://github.com/october-dev/car-use",
       "devices": [],
-      "stars": 7,
-      "last_commit": "2026-11-20",
+      "stars": 17,
+      "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
       "works": "Agent-driven OBD-II diagnostics with simulator; pip/uv tool",
@@ -8409,11 +9154,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Created 2026-11-11. Has cloud early-access upsell."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Re-verified: 17 stars (was 7), pushed 2026-12-05."
         }
       ]
     },
@@ -14771,6 +15520,683 @@
           "text": "10/10 commits Claude co-authored."
         }
       ]
+    },
+    {
+      "id": "proj-github-openensemble-onn-4k-pro-2026-unlock-root",
+      "name": "onn 4K Pro (2026) unlock and root",
+      "url": "https://github.com/openensemble/onn-4k-pro-2026-unlock-root",
+      "devices": [
+        "dev-walmart-onn-4kpro-2026-jarvis2"
+      ],
+      "stars": 48,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Network-only guided unlock + permanent Magisk root; measured 2026-11-10",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "18 commits; no AI trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kushmint-onn-4k-pro-2026-unlock-root-windows",
+      "name": "onn 4K Pro (2026) unlock, Windows port",
+      "url": "https://github.com/kushmint/onn-4k-pro-2026-unlock-root-windows",
+      "devices": [
+        "dev-walmart-onn-4kpro-2026-jarvis2"
+      ],
+      "stars": 12,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Windows port + Canada/ROW network DSU root, bundles DV FEL modules",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "2/11 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kushmint-onn4k-dolby-vision-fel",
+      "name": "ONN4k Dolby Vision FEL",
+      "url": "https://github.com/kushmint/ONN4k-Dolby-Vision-FEL",
+      "devices": [
+        "dev-walmart-onn-4kpro-2026-jarvis2"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Magisk + kernel module for DV profile 7 FEL playback",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Bundled v2026.12.05.2."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tokenbleed-ghostlock-tv",
+      "name": "ghostlock-tv",
+      "url": "https://github.com/tokenbleed/ghostlock-tv",
+      "devices": [
+        "dev-walmart-onn-4kpro-2026-jarvis2"
+      ],
+      "stars": 10,
+      "last_commit": "2026-10-28",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "ADB-to-root kernel LPE (CVE-2026-43499) on locked onn 4K Pro",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Same CVE is listed as present in the Echo Show 11 Vega kernel by nnxdot."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wyrmbound-onnshell",
+      "name": "onnshell",
+      "url": "https://github.com/wyrmbound/onnshell",
+      "devices": [
+        "dev-walmart-onn-4kpro-2026-jarvis2"
+      ],
+      "stars": 3,
+      "last_commit": "2026-11-12",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Device Owner home layer, no root",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-javbomb-tesseract-vp",
+      "name": "Tesseract VP",
+      "url": "https://github.com/Javbomb/tesseract-vp",
+      "devices": [
+        "dev-amazon-firetvcube-3gen-aftgazl"
+      ],
+      "stars": 14,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "HDR dynamic tone mapping video processor on rooted Cube 3; stable 20261126",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "35/50 commits Claude co-authored; releases-only repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jxlarrea-portal-root-kiosk-satellite",
+      "name": "Portal root and provisioning",
+      "url": "https://github.com/jxlarrea/portal-root-kiosk-satellite",
+      "devices": [
+        "dev-meta-portal-go-terry",
+        "dev-meta-portal-1gen-aloha",
+        "dev-meta-portal-plus-2gen-cipher",
+        "dev-meta-portal-2gen-omni",
+        "dev-meta-portal-tv-ripley"
+      ],
+      "stars": 91,
+      "last_commit": "2026-11-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Temporary root during controlled reboot; persistent tweaks; tested on 7 models",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Created 2026-10-04; new to DB."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thatmuch-muse-portal",
+      "name": "Portal Muse",
+      "url": "https://github.com/THATMUCH/Muse_portal",
+      "devices": [
+        "dev-meta-portal-2gen-omni"
+      ],
+      "stars": 4,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Portal as Muse gadget/home screen",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "17/25 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nebula-cdr-meta-portal-voice-assistant",
+      "name": "Meta Portal Voice Assistant",
+      "url": "https://github.com/nebula-cdr/meta-portal-voice-assistant",
+      "devices": [
+        "dev-meta-portal-2gen-omni",
+        "dev-meta-portal-plus-2gen-cipher"
+      ],
+      "stars": 2,
+      "last_commit": "2026-11-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Guide: rooted Portal as local HA voice display with Ollama + Piper",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "5/5 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-patm85-portal-photo-frame",
+      "name": "Portal photo frame",
+      "url": "https://github.com/patm85/portal-photo-frame",
+      "devices": [
+        "dev-meta-portal-2gen-omni"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Restores photo-frame mode",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nikf86-portal-tv",
+      "name": "portal-tv",
+      "url": "https://github.com/nikf86/portal-tv",
+      "devices": [
+        "dev-meta-portal-tv-ripley"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "HA call control for Portal TV over ADB",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-knives69-portal-heyportal",
+      "name": "portal-heyportal",
+      "url": "https://github.com/knives69/portal-heyportal",
+      "devices": [
+        "dev-meta-portal-2gen-omni"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Uses Portal hardware DSP wake word (HEY_PORTAL_FB) via audiomanager, root",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Hidden-hardware angle: on-chip wake word."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-crosspoint-reader-crosspoint-reader",
+      "name": "CrossPoint Reader",
+      "url": "https://github.com/crosspoint-reader/crosspoint-reader",
+      "devices": [
+        "dev-xteink-x4-esp32c3",
+        "dev-xteink-x4pro-esp32s3"
+      ],
+      "stars": 9134,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Open-source e-reader firmware for ESP32 e-ink readers",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "high",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "2,557 forks; 64 new xteink repos since 2026-11-22."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-harshilshahxyz-xteink-terminal",
+      "name": "XTeInk Terminal",
+      "url": "https://github.com/harshilshahxyz/xteink-terminal",
+      "devices": [
+        "dev-xteink-x4-esp32c3",
+        "dev-xteink-x4pro-esp32s3"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Wi-Fi e-ink terminal/desk display, Claude Q&A",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "26/30 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-arussellturner-xtype",
+      "name": "XType",
+      "url": "https://github.com/arussellturner/XType",
+      "devices": [
+        "dev-xteink-x4-esp32c3"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Markdown writing firmware with BLE keyboard",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sichroteph-yacp",
+      "name": "YACP",
+      "url": "https://github.com/Sichroteph/YACP",
+      "devices": [
+        "dev-xteink-x4-esp32c3"
+      ],
+      "stars": 101,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Battery-focused CrossPoint fork",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nnxdot-not-just-a-lightbulb",
+      "name": "not-just-a-lightbulb",
+      "url": "https://github.com/nnxdot/not-just-a-lightbulb",
+      "devices": [
+        "dev-amazon-echoshow11-electra-vega"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Full-disclosure Vega OS attack-surface audit (9 findings)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "~25,000 decompiled functions; no persistent root path."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wh1ter0z3-android-device-samsung-gts3",
+      "name": "Galaxy Tab S3 open vendor",
+      "url": "https://github.com/wh1ter0z3/android_device_samsung_gts3",
+      "devices": [
+        "dev-samsung-galaxytab-s3-smt820"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline 7.3 vendor for Android 15-17 GSIs",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "57/58 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-scokyfei-veradroid-libra2",
+      "name": "Veradroid-Libra2",
+      "url": "https://github.com/scokyfei/Veradroid-Libra2",
+      "devices": [
+        "dev-kobo-libra2-n418"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android 7.1.1 container on Kobo Libra 2",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "190 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shadercompilation-verso",
+      "name": "Verso",
+      "url": "https://github.com/ShaderCompilation/Verso",
+      "devices": [
+        "dev-amazon-kindle-paperwhite-3-4"
+      ],
+      "stars": 53,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust e-reader for jailbroken Kindles (crengine)",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "872 commits since 2026-11-11; tested PW6, Colorsoft, Scribe 2, Voyage."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bariskayhan93-kindle-wifi-jailbreak",
+      "name": "Kindle PW3 Wi-Fi jailbreak",
+      "url": "https://github.com/bariskayhan93/kindle-wifi-jailbreak",
+      "devices": [
+        "dev-amazon-kindle-paperwhite-3-4"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Cable-free jailbreak on PW3 fw 5.16.2.1.1 via browser + KindleModding script",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Single device tested."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-cheipstudio-cmyk-cheip-os",
+      "name": "Cheip OS",
+      "url": "https://github.com/cheipstudio-cmyk/cheip-os",
+      "devices": [
+        "dev-microsoft-lumia735-superman"
+      ],
+      "stars": 696,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust shell on postmarketOS for old phones; Waydroid apps",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "55/61 commits Claude co-authored (44 authored as 'Claude'); sells refurbished Lumia 735 units."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-r3pwn-android-things-unlocker",
+      "name": "Android Things unlocker",
+      "url": "https://github.com/r3pwn/android-things-unlocker",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-11-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "WebUSB fastboot + authenticated-AVB credential signer",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "Needs your own Developer Console credential bundles."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-alaskagood-mini-ayudante",
+      "name": "Mini ayudante",
+      "url": "https://github.com/alaskagood/mini-ayudante",
+      "devices": [
+        "dev-fitpro-lt719-tlsr8232"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Custom TLSR8232 watch firmware + Ollama brain",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "1 commit, Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ripleyxlr8-vtech-dx4-launcher",
+      "name": "DX4 Launcher",
+      "url": "https://github.com/ripleyXLR8/vtech-dx4-launcher",
+      "devices": [
+        "dev-vtech-kidizoom-smartwatch-dx4"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Homebrew launcher, GB emulator, Doom",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "6/6 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pmcmal-zaqe-p30",
+      "name": "ZAQE P30 mods",
+      "url": "https://github.com/pmcmal/zaqe-p30",
+      "devices": [
+        "dev-zaqe-p30-dap"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Unlock, Magisk, DAC fix",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nayim12-h618-tvbox-linux",
+      "name": "h618-tvbox-linux",
+      "url": "https://github.com/nayim12/h618-tvbox-linux",
+      "devices": [
+        "dev-generic-h618-st-h313-v11"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Armbian on secure-boot H618 box via TOC0 U-Boot",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": "2/2 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-themis128-tvbox-linux-hacks",
+      "name": "tvbox-linux-hacks",
+      "url": "https://github.com/Themis128/tvbox-linux-hacks",
+      "devices": [
+        "dev-cosmote-hy4415-s905x4"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debian on WonderMedia box; Cosmote HY4415 unlock research",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-07",
+      "last_verified": "2026-12-07",
+      "notes": [
+        {
+          "date": "2026-12-07",
+          "text": ""
+        }
+      ]
     }
   ],
   "discussions": [
@@ -15158,6 +16584,20 @@
       "title": "ToneX One CFW: NAM output conformance vs desktop",
       "date": "2026-12-04",
       "first_seen": "2026-12-06"
+    },
+    {
+      "id": "disc-github-openensemble-onn2026-issue5",
+      "url": "https://github.com/openensemble/onn-4k-pro-2026-unlock-root/issues/5",
+      "title": "Canada/ROW onn 4K Pro network DSU root report",
+      "date": "2026-11",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "id": "disc-ha-community-facebook-portal-repurpose",
+      "url": "https://community.home-assistant.io/t/can-facebook-portal-be-repurposed-as-home-assistant/977511",
+      "title": "Can facebook portal be repurposed as home assistant",
+      "date": "2026",
+      "first_seen": "2026-12-07"
     }
   ]
 }

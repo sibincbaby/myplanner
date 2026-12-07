@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-06_
+_Updated 2026-12-07_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-06) OLX, Cashify, Amazon.in, Flipkart, Bajaao, abest.in and electronicspices.com could not be reached from the research sandbox (DNS refused by the network policy), so no India prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-07) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (connection refused by the network policy), so no India prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -24,21 +24,28 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO); T100-LiDAR (sdcnm, gandizm); mid360-agras-tools | not checked | medium | 7 | 2026-12-03 |
 | DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600); Shramko Goggles Link (PC display + head tracking); natartos / toolya | not checked | medium | 7 | 2026-12-03 |
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 7 | 2026-11-26 |
+| Fire TV Cube (3rd gen) | Amlogic (not verified today) | Magisk; TWRP; Tesseract VP HDR processor | not checked | medium | 7 | 2026-12-07 |
 | IK Multimedia ToneX One guitar pedal | Arm Cortex-M7 class MCU, 600 MHz (per tonex-one-cfw docs; exact part not verified) | tonex-one-cfw (Neural Amp Modeler A2-Lite captures, 2 amps, cab IRs, EQ, reverb) | not checked | medium | 7 | 2026-12-06 |
 | JD DingDong mini2 smart speaker | MediaTek MT8516 (4x Cortex-A35) | mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition) | not checked | medium | 7 | 2026-12-01 |
 | Lenovo ThinkSmart View (Teams/Zoom display) | Qualcomm APQ8053 / MSM8953 | thinksmart-ubuntu-image (Ubuntu 24.04, pmOS kernel 6.19, local voice assistant); jethac/lenovo-thinksmart-view (mainline 7.x, Arch ARM); postmarketOS lenovo-cd18781y; LineageOS 15.1 (unofficial) | not checked | medium | 7 | 2026-11-25 |
+| Meta Portal 10-inch (2nd gen) / Portal Mini | Qualcomm (not verified) | portal-root-kiosk-satellite; Muse_portal; portal-photo-frame; portal-heyportal (hardware DSP wake word) | not checked | medium | 7 | 2026-12-07 |
+| Meta Portal Go | Qualcomm (not verified) | portal-root-kiosk-satellite provisioning | not checked | medium | 7 | 2026-12-07 |
+| Meta Portal+ (2nd gen) | Qualcomm (not verified) | portal-root-kiosk-satellite; meta-portal-voice-assistant (HA + local LLM) | not checked | medium | 7 | 2026-12-07 |
 | Ola Electric S1 Pro Gen 2 (Android dashboard) | Qualcomm Snapdragon 625 (msm8953) per S1Mods | S1Mods; OpenDash (beta) | not checked | medium | 7 | 2026-12-05 |
 | Opal C1 4K webcam | Intel Movidius Myriad X (Luxonis DepthAI) | opal-c1-revive (macOS control app, flash backup/update) | not checked | medium | 7 | 2026-11-29 |
 | PF1007L / AiMOR 10.1" photo frames (many brands) | Allwinner A33 | Rooted Android + kiosk dashboard; Omarchy Linux (community build) | not checked | medium | 7 | 2026-11-23 |
 | Panasonic Lumix DMC-GX80 / GX85 / GX7 Mark II | Panasonic Venus Engine | NOVA v1.0.0 (82 film sims, real-time LUTs, V-Log L, 4K24p/open gate, 1080p30 USB webcam) | not checked | medium | 7 | 2026-12-06 |
 | QNAP TS-328 | Realtek RTD1296 (4x Cortex-A53) | ts328-unchained (Linux 6.18 + Debian 12) | not checked | medium | 7 | 2026-12-02 |
 | R36S V2.7 clone handheld (HiChip E3100) | HiChip E3100 (MIPS 74Kc, MIPS32r2 + FPU) | NZEUS Deck (Linux 7.2 + Debian 12, SD-only install) | not checked | medium | 7 | 2026-11-29 |
+| Samsung Galaxy Tab S3 | Qualcomm MSM8996 (Snapdragon 820) | mainline 7.3 + open vendor for Android 15-17 GSIs (LineageOS 23.2) | not checked | medium | 7 | 2026-12-07 |
 | Skylight Calendar 15" (150-CAL / D156) | Rockchip RK3566 (rk356x) | Rooted Android 12 + kiosk (photo-frame-dashboard); TECHO5 on mainline Linux 6.18 (one unit) | not checked | medium | 7 | 2026-11-23 |
 | Sophos XGS 2300 firewall | x86 host + Marvell OCTEON TX NPU on PCIe (177d:a300) | pfSense CE + xgs_octep; Linux xgs-octeon-linux | not checked | medium | 7 | 2026-12-02 |
 | Stratacache Spectra NG-4-64 signage player | NVIDIA Tegra K1 (T124), 4x Cortex-A15 + Kepler GK20A GPU | NVIDIA L4T R21.8 (Ubuntu 14.04) repaired; Debian armhf with mainline kernel (unverified) | not checked | medium | 7 | 2026-12-04 |
+| Xteink X4 | Espressif ESP32-C3 | CrossPoint Reader; CrossInk; YACP; XType; xteink-terminal | not checked | medium | 7 | 2026-12-07 |
+| Xteink X4 Pro | Espressif ESP32-S3 | CrossPoint Reader; pxos; InkPop; xteink-terminal | not checked | medium | 7 | 2026-12-07 |
 | AVATTO ZDMS16-2 two-channel Zigbee dimmer | Tuya Zigbee module + PY32 dimmer MCU | Open Dimmer (PY32); tuya-zigbee-switch fork (Zigbee side) | not checked | medium | 6 | 2026-11-24 |
 | Airtel Xstream Fiber ONT AOT5221ZY (Zyxel) | not verified | unlock-airtel-router (SSH + UI unlock); aot5221zy-unlock-cli | not checked | medium | 6 | 2026-12-02 |
-| Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | not verified | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp); KOReader | not checked | medium | 6 | 2026-11-23 |
+| Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | not verified | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp); KOReader; Verso | not checked | medium | 6 | 2026-12-07 |
 | Eureka J15 Max | not verified | Valetudo | not checked | medium | 6 | 2026-11-25 |
 | FiiO Snowsky Disc music player | Ingenic X2000 (per discfw docs) | discfw (Buildroot, MPD, AirPlay 2, LDAC); Linux 7.4 port almost working | not checked | medium | 6 | 2026-12-06 |
 | Hanshow Nebular 154 ESL | Telink TLSR8359 | badge154 (BLE); ZBee154 (Zigbee 3.0, pairing untested) | not checked | medium | 6 | 2026-12-01 |
@@ -46,7 +53,8 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | HiBy R1 digital audio player | Ingenic X1600 (per discfw mainline notes) | GabagoolOS 1.5 (Rockbox-based) | not checked | medium | 6 | 2026-12-06 |
 | Jio Set-Top Box JMSC200A v2 | Amlogic (model not verified) | Housekeeping-PoC (ADB + bootloader unlock) | not checked | medium | 6 | 2026-12-02 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
-| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | - | not checked | medium | 6 | 2026-11-22 |
+| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | — | not checked | medium | 6 | 2026-11-22 |
+| Meta Portal 10-inch / Portal+ (1st gen) | Qualcomm (not verified) | portal-root-kiosk-satellite provisioning | not checked | medium | 6 | 2026-12-07 |
 | Mova V50 | not verified | Valetudo | not checked | medium | 6 | 2026-11-22 |
 | Onyx Boox Go 7 | not verified | BookedOS (Android 17 on LineageOS, own e-ink display engine) | not checked | medium | 6 | 2026-12-06 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 6 | 2026-11-29 |
