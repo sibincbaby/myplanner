@@ -7033,5 +7033,55 @@
     "url": "https://github.com/varun-r-mallya/xbox-claude-plugin",
     "title": "xbox-claude - drive Claude Code with an Xbox controller, voice and rumble",
     "date_seen": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/Sh0oya/agent-secrets-hooks",
+    "title": "agent-secrets-hooks - Claude Code hooks that keep .env values out of the transcript",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/mortitech/agent-plugins",
+    "title": "cockpit - Claude Code mod showing prompt cache, context, plan usage and running agents",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/gabrieljoel/gabezen-board",
+    "title": "Zenboard - Kanban board that turns Claude Code sessions into cards",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/luna-prompts/akashic",
+    "title": "akashic - share a coding session by link and continue it in Claude Code or Codex",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/JoseMMello/inkwatch",
+    "title": "inkwatch - local dashboard comparing Claude Code's plan with what it did",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/TattooPro/AgentWatch",
+    "title": "AgentWatch - one status API for coding agents through their hooks",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/Amcrumbs/research-for-me",
+    "title": "research-for-me - skill that researches proven designs before the agent builds",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/Skyxu-001/agent-keyring",
+    "title": "agent-keyring - typed approval before an agent can use production secrets",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/nj376/tk-timer",
+    "title": "Time Keeper - per-client time tracking driven by Claude Code hooks",
+    "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/nicholas380/family-board",
+    "title": "Family Board - household planner where Claude files voice notes, emails and screenshots",
+    "date_seen": "2026-12-08"
   }
 ]
