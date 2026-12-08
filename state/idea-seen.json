@@ -3570,5 +3570,53 @@
   {
     "app": "Chef Infra estate (Chef Infra Server, cookbooks, knife; Cinc community builds); Puppet to OpenVox as a second connector",
     "date_seen": "2026-12-08"
+  },
+  {
+    "app": "Excel / Google Sheets template-copy patching: push one fix to every filled-in copy of a workbook ('Workbook Patcher')",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "IBM MQ: 'why is this app getting 2035?' channel-auth and authority operator",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Excel month-end / term / season roll-forward of a linked workbook pack",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "MinIO exit operator (MinIO Community Edition to Ceph RGW, SeaweedFS or Garage)",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Exchange Online Dynamic Distribution Groups (OPATH recipient filters)",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "1C:Enterprise (1C:Accounting, Trade Management, ERP): the dominant accounting and ERP platform in Russia and CIS markets such as Kazakhstan and Uzbekistan",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Google Ads call-only ad retirement (agency / manager-account 'Call Ads Mover')",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Adobe Animate: 'FLA Library Rescue and Batch' operator for the maintenance-mode era",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Infor SyteLine (CloudSuite Industrial): ERP for small and mid-size manufacturers",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "NetSuite SuiteProjects Pro (formerly OpenAir)",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Toon Boom Harmony (Premium): 'Scene TD' operator for 2D animation studios",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Sage 300 Construction and Real Estate (formerly Timberline): job-cost accounting for contractors and property firms",
+    "date_seen": "2026-12-09"
   }
 ]
