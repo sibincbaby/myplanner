@@ -7083,5 +7083,50 @@
     "url": "https://github.com/nicholas380/family-board",
     "title": "Family Board - household planner where Claude files voice notes, emails and screenshots",
     "date_seen": "2026-12-08"
+  },
+  {
+    "url": "https://github.com/gesposito/agent-librarian",
+    "title": "agent-librarian - memory hygiene and a tool catalog for coding agents",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/rdemirian/claude-usage-budget",
+    "title": "claude-usage-budget - hooks that tell Claude its live 5-hour and weekly limits",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/itsundoable/undo-cli",
+    "title": "undo - restore code, database and env files after an agent breaks them",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "title": "sleepytoken - spends leftover AI quota overnight on ideas from your notes",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/https-shubhamsahu/claude-16gb",
+    "title": "claude-16gb - run several Claude Code sessions on a 16 GB Linux laptop",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/Yash19815/cli-ping",
+    "title": "cli-ping - phone notifications when a coding agent finishes",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/RavanaYogan/nyabagam",
+    "title": "Nyabagam - local-first diary that answers questions from your own entries",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/Sujit560/SnapSplit",
+    "title": "SplitSnap - receipt photo to a split bill",
+    "date_seen": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/nssurendhiran2008-tech/money-mind-ai",
+    "title": "MONEY MIND - AI personal finance web app in rupees",
+    "date_seen": "2026-12-09"
   }
 ]
