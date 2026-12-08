@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-07_
+_Updated 2026-12-08_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-07) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (connection refused by the network policy), so no India prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-08) OLX, Cashify, Amazon.in, Flipkart and ikea.com could not be reached from the research sandbox (connection refused by the network policy), so no India prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Ola Electric S1 Pro Gen 1 (Android dashboard) | Qualcomm SDM450 per ola-s1-pro-gen1 (S1Mods README says APQ8009; conflicting) | OpenDash; ola-dash-sdk 0.1; OlaMate; S1Mods | not checked | high | 8 | 2026-12-05 |
 | ZOYI ZT703S handheld oscilloscope multimeter | STMicro STM32H7 (per OpenOSC vendor tree) | OpenOSC v0.9.x (scope, DMM, generator, SCPI, protocol decoders incl. CAN FD/I2C/SPI/UART/DMX512, Bode) | not checked | high | 8 | 2026-12-06 |
 | Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 7 | 2026-11-24 |
-| Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family); VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 7 | 2026-11-22 |
+| Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family); VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 7 | 2026-12-08 |
 | BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90) | TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5 | NBT Manager; NBTApps; nbt-evo-homebrew; nbtevo-carplay-advanced; nbt-evo-wired-carplay; supra-native-hud | not checked | medium | 8 | 2026-12-05 |
 | Drobo 5N 5-bay NAS | Marvell Armada XP MV78460 | drobo-5n kit: Debian 13 armhf from stock U-Boot (georgestephanis/drobo-5n) | not checked | medium | 8 | 2026-11-25 |
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 8 | 2026-11-26 |
@@ -26,6 +26,7 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 7 | 2026-11-26 |
 | Fire TV Cube (3rd gen) | Amlogic (not verified today) | Magisk; TWRP; Tesseract VP HDR processor | not checked | medium | 7 | 2026-12-07 |
 | IK Multimedia ToneX One guitar pedal | Arm Cortex-M7 class MCU, 600 MHz (per tonex-one-cfw docs; exact part not verified) | tonex-one-cfw (Neural Amp Modeler A2-Lite captures, 2 amps, cab IRs, EQ, reverb) | not checked | medium | 7 | 2026-12-06 |
+| IKEA VINDSTYRKA air quality sensor | Silicon Labs MGM210L022JNF (EFR32MG21) | Vindstille (0.01 C / 0.01 %RH, Z2M OTA) | not checked | medium | 7 | 2026-12-08 |
 | JD DingDong mini2 smart speaker | MediaTek MT8516 (4x Cortex-A35) | mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition) | not checked | medium | 7 | 2026-12-01 |
 | Lenovo ThinkSmart View (Teams/Zoom display) | Qualcomm APQ8053 / MSM8953 | thinksmart-ubuntu-image (Ubuntu 24.04, pmOS kernel 6.19, local voice assistant); jethac/lenovo-thinksmart-view (mainline 7.x, Arch ARM); postmarketOS lenovo-cd18781y; LineageOS 15.1 (unofficial) | not checked | medium | 7 | 2026-11-25 |
 | Meta Portal 10-inch (2nd gen) / Portal Mini | Qualcomm (not verified) | portal-root-kiosk-satellite; Muse_portal; portal-photo-frame; portal-heyportal (hardware DSP wake word) | not checked | medium | 7 | 2026-12-07 |
@@ -64,12 +65,14 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Solum 2.9in / 1.54in e-paper shelf labels (ZBS243) | ZBS243 (8051) | OpenEPaperLink; openESL | not checked | medium | 6 | 2026-11-24 |
 | Solum EL016 / EL022 e-paper shelf labels (BG22) | EFR32BG22C224F512IM40 | pin16 (Web Bluetooth slideshow, OTA) | not checked | medium | 6 | 2026-11-24 |
 | Split (Gen2.x) hoverboard mainboard with MindMotion MM32 | MindMotion MM32SPIN05PF / MM32F031 | Hoverboard-Firmware-Hack-Gen2.X-MM32 (FOC, ODrive CANSimple over UART) | not checked | medium | 6 | 2026-12-03 |
+| Tuya G01Pro Zigbee gateway | Realtek RTL8721CSM + Silicon Labs EFR32MG21 | g01pro-zigbee-conversion (EmberZNet 9.1.2 NCP + TCP bridge) | not checked | medium | 6 | 2026-12-08 |
 | Wyze Cam v3 (and v4 / T41) | Ingenic T31 (v3); Ingenic T41 with NNA (v4) | Thingino; thingino-ai detectors | not checked | medium | 6 | 2026-11-24 |
 | Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC) | not checked | medium | 6 | 2026-11-23 |
 | ZOYI ZT706S handheld oscilloscope multimeter | STM32H7 family (shared OpenOSC build; exact part not verified) | OpenOSC (users run it; many features untested by author) | not checked | medium | 6 | 2026-12-06 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 5 | 2026-11-26 |
 | Hanshow Stellar-L3N ESL | Telink TLSR8359 | stellar-prog (pogo fixture + web flasher) | not checked | medium | 5 | 2026-12-01 |
 | Jio Set-Top Box JMSD200A | Amlogic (model not verified) | JioSTB-JMSD200A-Unlock (ADB, debloat) | not checked | medium | 5 | 2026-12-02 |
+| NoiseFit Curve Calling smartwatch | not documented | noisefit-offline companion app (APRICOT BLE protocol) | not checked | medium | 5 | 2026-12-08 |
 | QUBO Q400 smart air purifier | not verified | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 5 | 2026-11-24 |
 | Qubo Smart Wi-Fi Video Doorbell Pro | unknown | ha-qubo-doorbell (local P2P stream, needs Qubo account) | not checked | medium | 5 | 2026-12-01 |
 | Sony PlayStation 4 Camera | not verified | ps4cam-linux (1280x800 webcam + 4-mic array on PipeWire) | not checked | medium | 5 | 2026-12-06 |
