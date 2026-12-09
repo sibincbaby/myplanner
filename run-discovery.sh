@@ -36,24 +36,19 @@ User interest profile:
 
 Score interest_score 0-4 (one point per interest area). Collect 8-10 candidates with interest_score >= 2. Skip URLs already in seen.json.
 
-Step 3 — Viability. Score each candidate on 4 criteria (0 or 1 each):
-1. weekend_buildable: Clear MVP in 1-2 Claude sessions
-2. fills_gap: Fills a real gap in user's toolkit
-3. novel: Not a polished widely-used OSS clone
-4. daily_utility: User would use it every day
-Viable = total >= 3. Be strict — most should score 2.
+Step 3 — Screening. Read routines/ai-discovery.md in full and follow it exactly: judge each candidate as TEST, BUILD or SKIP using its definitions, own-toolkit list and safety rules. Check each repo and search for existing alternatives before deciding. Do not use the old 4-criteria viability scoring.
 
-Step 4 — Planning (viable only). For each viable project write a Claude-executable implementation plan: stack, MVP scope, 3-5 phases, effort estimate, blockers.
+Step 4 — Planning (BUILD ideas only). For each BUILD idea write a Claude-executable implementation plan: stack, MVP scope, 3-5 phases, effort estimate, blockers.
 
 Step 5 — Write files:
-- docs/daily/$DATE.md with candidates table and viable project links
-- docs/projects/$DATE-<slug>.md for each viable project
+- docs/daily/$DATE.md in the output format from routines/ai-discovery.md (Test today, Build ideas, Skipped, Source notes)
+- docs/projects/$DATE-<slug>.md for each BUILD idea
 - Update state/seen.json: append {url, title, date_seen: '$DATE'} for ALL candidates
 - Update docs/.vitepress/config.ts sidebar (list docs/daily/ and docs/projects/ newest first; leave the nav, the pages() helper and the generated AI-Operator Ideas section untouched)
 
 Step 6 — Commit:
 git add -A
-git commit -m 'chore: daily discovery $DATE — N viable project(s)'
+git commit -m 'chore: daily discovery $DATE — T to test, B to build'
 " 2>&1
 
 git push git@github-personal:sibincbaby/myplanner.git master 2>&1
