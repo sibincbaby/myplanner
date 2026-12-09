@@ -4794,11 +4794,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-02",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "notes": [
         {
           "date": "2026-12-02",
           "text": "OpenWrt PR #26498 open with approvals on 2026-11-26; per-SKU images required; 2.4 GHz needs q6_region fix."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "New tool JioRouter-Factory-TX-Power (2026-12-01) patches Factory-partition TX power targets for JIDU6101/6J01 family; regulatory and hardware-damage risk, not recommended."
         }
       ]
     },
@@ -4832,11 +4836,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-02",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "notes": [
         {
           "date": "2026-12-02",
           "text": "Config backup/restore unlock enables SSH and hidden UI; no alternative firmware."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "lookout dashboard runs daily on AOT5222ZY vendor OpenWrt 22.03; airtel-sip-guide uses the Zyxel unlock to expose the fibre landline as a SIP account."
         }
       ]
     },
@@ -8679,6 +8687,680 @@
           "text": "External bridge, stock controller untouched."
         }
       ]
+    },
+    {
+      "id": "dev-nokia-g2425g-a",
+      "name": "Nokia G-2425G-A GPON ONT (Tata Play Fiber / Airtel)",
+      "maker": "Nokia",
+      "model": "G-2425G-A",
+      "revision": "ri hw code 3FE48299DDAC",
+      "sector": "C",
+      "soc": "EcoNet EN7528 (MIPS 1004Kc)",
+      "ram": "256 MiB DDR3",
+      "storage": "256 MiB SPI-NAND",
+      "connectivity": "GPON, dual-band Wi-Fi (mt76), GbE, FXS",
+      "interfaces": [
+        "UART J431 115200",
+        "GPON SFU",
+        "FXS",
+        "USB"
+      ],
+      "bootloader": "stock dual-slot (image0/image1), one-shot trial boot",
+      "secure_boot": "none observed; install from stock root shell",
+      "alt_firmware": [
+        "g2425g-openwrt (OpenWrt main, Linux 6.18, GPON PPPoE, FXS SIP)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "OpenWrt in slot B with automatic fallback; GPON PPPoE tested on Tata Play Fiber, reported on Airtel; 461/478 commits AI co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-arcadyan-telstra-aw1000-ultra",
+      "name": "Telstra 5G Modem 2 (Arcadyan AW1000 Ultra)",
+      "maker": "Arcadyan (for Telstra)",
+      "model": "AW1000 Ultra / board telstra,meteor2",
+      "revision": "",
+      "sector": "C",
+      "soc": "MediaTek T750 (MT6890), Fibocom FG360-EAU",
+      "ram": "not verified",
+      "storage": "eMMC",
+      "connectivity": "5G NSA/LTE, 2x MT7915 Wi-Fi 6",
+      "interfaces": [
+        "Ethernet"
+      ],
+      "bootloader": "vendor preloader/LK untouched; A/B rootfs",
+      "secure_boot": "signed vendor chain kept",
+      "alt_firmware": [
+        "telstra-5g-modem-2 (OpenWrt 25.12.6, Linux 6.12.118 port)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "No proven USB/BROM recovery per README; Australian device, unlikely in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-softbank-air6-a775",
+      "name": "SoftBank Air Terminal 6",
+      "maker": "SoftBank",
+      "model": "A775 / A901",
+      "revision": "",
+      "sector": "C",
+      "soc": "MediaTek MT6990 (T830) + Quectel RG620T",
+      "ram": "not verified",
+      "storage": "eMMC",
+      "connectivity": "5G, MT7990 Wi-Fi 7",
+      "interfaces": [
+        "Ethernet",
+        "USB"
+      ],
+      "bootloader": "MediaTek LK with A/B slots",
+      "secure_boot": "signed modem images (stock signed baseband reused)",
+      "alt_firmware": [
+        "Angrtoy/openwrt (OpenWrt, Linux 6.18.65)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Japan-only device; flash via SP Flash pack."
+        }
+      ]
+    },
+    {
+      "id": "dev-zte-sr7410-be7200proplus",
+      "name": "ZTE SR7410 (Wentian BE7200 Pro+)",
+      "maker": "ZTE",
+      "model": "SR7410",
+      "revision": "stock V1.0.0.6B3.8000 / V1.0.0.7B4.8000",
+      "sector": "C",
+      "soc": "ZTE ZX279133",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi 7, dual 2.5GbE",
+      "interfaces": [
+        "Ethernet"
+      ],
+      "bootloader": "dual system A/B",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "zte-sr7410-openwrt (ImmortalWrt 25.12.1, Linux 6.18.38+)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Only two stock versions supported; China-market router."
+        }
+      ]
+    },
+    {
+      "id": "dev-comtrend-jio-jrdu4311",
+      "name": "Jio RMDU / Comtrend JRDU4311 8-port PoE switch",
+      "maker": "Comtrend (for Jio)",
+      "model": "JRDU4311",
+      "revision": "stock JRDU4301_R1.0.13",
+      "sector": "C",
+      "soc": "Realtek RTL8197F-VG (MIPS 24Kc) + RTL8370MB switch",
+      "ram": "64 MiB DDR2",
+      "storage": "128 MiB SPI-NAND (MX35LF1GE4AB)",
+      "connectivity": "8x GbE, PoE in on ports 1-7, PoE out on 8",
+      "interfaces": [
+        "UART",
+        "I2C MSP430 power MCU"
+      ],
+      "bootloader": "stock A/B NAND banks",
+      "secure_boot": "none noted",
+      "alt_firmware": [
+        "jrdu4311-openwrt (OpenWrt, Linux 6.18, swconfig RTL8370B driver)"
+      ],
+      "power": "PoE",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Jio field hardware; UART install; tested on one unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-sercomm-jio-jco4032-jcow414",
+      "name": "JioFiber JCO4032 / Sercomm JCOW414 gateway",
+      "maker": "Sercomm (for Jio)",
+      "model": "JCO4032 / JCOW414",
+      "revision": "",
+      "sector": "C",
+      "soc": "EcoNet EN7528HU (mipsel_24kc)",
+      "ram": "not verified",
+      "storage": "dual-bank flash",
+      "connectivity": "GPON, dual-band Wi-Fi, GbE",
+      "interfaces": [
+        "Ethernet"
+      ],
+      "bootloader": "dual-bank; stock kept in bank 2",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "jco4032-openwrt-flash (OpenWrt 23.05 router mode)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Root via one-click unlocker or JFxploit RCE kit on own device; single commit repo (2026-11-26)."
+        }
+      ]
+    },
+    {
+      "id": "dev-glinet-gl-mt3600be",
+      "name": "GL.iNet Beryl 7 GL-MT3600BE",
+      "maker": "GL.iNet",
+      "model": "GL-MT3600BE",
+      "revision": "",
+      "sector": "C",
+      "soc": "MediaTek (Wi-Fi 7 platform; exact SoC not verified today)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi 7, 2.5GbE",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "open (vendor OpenWrt-based)",
+      "secure_boot": "none known",
+      "alt_firmware": [
+        "NeoPhoenix (OpenWrt, no GL.iNet software)"
+      ],
+      "power": "USB-C",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Travel router; 89/90 commits AI co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-nt-ftth-h313-ip1305",
+      "name": "Nepal Telecom FTTH IPTV box (PCB IP1305-H313-01(D))",
+      "maker": "unknown OEM (for Nepal Telecom)",
+      "model": "IP1305-H313-01(D)",
+      "revision": "",
+      "sector": "C",
+      "soc": "Allwinner H313 (H616 die), AXP313 PMIC",
+      "ram": "2 GB LPDDR3",
+      "storage": "16 GB eMMC",
+      "connectivity": "100 Mbit Ethernet",
+      "interfaces": [
+        "USB FEL via SW1",
+        "HDMI"
+      ],
+      "bootloader": "secure boot: boot ROM accepts TOC0 only",
+      "secure_boot": "enabled (TOC0), bypassed with TOC0-wrapped U-Boot",
+      "alt_firmware": [
+        "nt-ftth-h313-armbian (Armbian mainline, SD or eMMC)"
+      ],
+      "power": "2-3 W",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Secure-boot H313 box made into a Debian server; the TOC0 U-Boot recipe may carry to LPDDR3 H313/H616 clones (untested)."
+        }
+      ]
+    },
+    {
+      "id": "dev-zte-ecloudbook-pro-24rtw-w600d2",
+      "name": "ZTE eCloudBook Pro 24RTW (W600D2)",
+      "maker": "ZTE",
+      "model": "eCloudBook Pro 24RTW",
+      "revision": "rk3568_r_w600d2",
+      "sector": "C",
+      "soc": "Rockchip RK3568B2, Mali-G52",
+      "ram": "4 GB LPDDR4",
+      "storage": "32 GB eMMC",
+      "connectivity": "MT7920 PCIe Wi-Fi 6",
+      "interfaces": [
+        "USB",
+        "eDP panel"
+      ],
+      "bootloader": "factory U-Boot, A/B slots",
+      "secure_boot": "see CloudBook Air entry",
+      "alt_firmware": [
+        "ecloudbook-pro-24rtw-linux (Linux 6.12, Debian 13)"
+      ],
+      "power": "battery laptop",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Sibling of CT2000-24RTW; different panel, keyboard rail, Wi-Fi."
+        }
+      ]
+    },
+    {
+      "id": "dev-wd-mycloud-gen1",
+      "name": "WD My Cloud Gen1 (single bay)",
+      "maker": "Western Digital",
+      "model": "My Cloud Gen1 (sequoia)",
+      "revision": "",
+      "sector": "C",
+      "soc": "Mindspeed Comcerto 2000 / NXP LS1024A (2x Cortex-A9)",
+      "ram": "256 MiB",
+      "storage": "SATA disk",
+      "connectivity": "GbE (PFE)",
+      "interfaces": [
+        "UART",
+        "SPI flash"
+      ],
+      "bootloader": "barebox 2011 2nd stage; uloader in SPI",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "wd-mycloud-gen1 (Linux 6.2 + Debian 12, PFE driver port, 900 MHz uloader)"
+      ],
+      "power": "12 V adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Overclocked uloader to 900 MHz; all 14 commits AI co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-uniview-xvr301-04g3",
+      "name": "Uniview XVR301-04G3 DVR",
+      "maker": "Uniview",
+      "model": "XVR301-04G3",
+      "revision": "VS01NMSU VER.A",
+      "sector": "C",
+      "soc": "SigmaStar Mercury6 SSC017A (2x A53, AArch32)",
+      "ram": "256 MiB",
+      "storage": "16 MiB SPI NOR + SATA",
+      "connectivity": "Ethernet",
+      "interfaces": [
+        "UART 115200",
+        "SATA",
+        "USB"
+      ],
+      "bootloader": "vendor U-Boot 2015.01",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "XVR301-04G3-Linux-6.6 (bring-up)"
+      ],
+      "power": "12 V",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Mainline boots; userspace init still being debugged; no video functions."
+        }
+      ]
+    },
+    {
+      "id": "dev-buffalo-ls220d",
+      "name": "Buffalo LinkStation LS220D",
+      "maker": "Buffalo",
+      "model": "LS220D",
+      "revision": "",
+      "sector": "C",
+      "soc": "Marvell Armada 370 (88F6707)",
+      "ram": "256 MB",
+      "storage": "2x SATA",
+      "connectivity": "GbE",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "stock U-Boot",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "ls220d-nas (Buildroot, never flashed)"
+      ],
+      "power": "mains",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Never flashed; boot layout unproven."
+        }
+      ]
+    },
+    {
+      "id": "dev-jio-jhsd200-franklin",
+      "name": "Jio JHSD200 set-top box (franklin)",
+      "maker": "Jio",
+      "model": "JHSD200",
+      "revision": "stock STB-JHSD200-11.3.46",
+      "sector": "A",
+      "soc": "Amlogic S905X2-class (G12A)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi, BT, Ethernet",
+      "interfaces": [
+        "HDMI-CEC",
+        "USB"
+      ],
+      "bootloader": "not documented in repo",
+      "secure_boot": "AVB (repo ships no vbmeta builds)",
+      "alt_firmware": [
+        "android_device_jio_franklin (LineageOS 18.1 TV)"
+      ],
+      "power": "12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Daily-drivable LineageOS TV build38 (2026-12-03) per author; Widevine L1 unverified."
+        }
+      ]
+    },
+    {
+      "id": "dev-sercomm-airtel-aot4221sr",
+      "name": "Airtel ONT AOT-4221SR (Sercomm)",
+      "maker": "Sercomm (for Airtel)",
+      "model": "AOT-4221SR",
+      "revision": "",
+      "sector": "C",
+      "soc": "not verified",
+      "ram": "",
+      "storage": "",
+      "connectivity": "GPON, Wi-Fi, Ethernet, FXS",
+      "interfaces": [],
+      "bootloader": "stock",
+      "secure_boot": "n/a (UI-level)",
+      "alt_firmware": [
+        "Airtel-AOT4221SR-OpenWrt-SIP (bridge mode + SIP relay)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Editable UI exposes bridge mode and SIP; no firmware change."
+        }
+      ]
+    },
+    {
+      "id": "dev-asus-p8c-ws",
+      "name": "ASUS P8C WS workstation board",
+      "maker": "ASUS",
+      "model": "P8C WS",
+      "revision": "",
+      "sector": "C",
+      "soc": "Intel C216 + Xeon E3-1200 v2 (Ivy Bridge)",
+      "ram": "up to 32 GiB DDR3 ECC",
+      "storage": "8 MiB SPI (W25Q64)",
+      "connectivity": "GbE",
+      "interfaces": [
+        "SPI",
+        "PCIe"
+      ],
+      "bootloader": "coreboot port",
+      "secure_boot": "Intel ME/blobs inventoried",
+      "alt_firmware": [
+        "asus-p8c-ws-coreboot (coreboot + MrChromebox EDK2 + iPXE)"
+      ],
+      "power": "ATX",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "One-commit repo; single board."
+        }
+      ]
+    },
+    {
+      "id": "dev-xunlei-onecloud",
+      "name": "Xunlei OneCloud (Wanke) box",
+      "maker": "Xunlei",
+      "model": "OneCloud",
+      "revision": "",
+      "sector": "C",
+      "soc": "Amlogic S805 (armhf)",
+      "ram": "1 GB",
+      "storage": "8 GB eMMC",
+      "connectivity": "GbE",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "open (Armbian community builds)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "Linux-Printer-SCX-4521F (print/scan server)",
+        "Armbian"
+      ],
+      "power": "12 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Cheap Chinese PCDN box; print/scan server project at Phase 0 evidence."
+        }
+      ]
+    },
+    {
+      "id": "dev-realtek-rtl9617c-onts",
+      "name": "Realtek RTL9617C (Taurus) ONT-routers: Youhua PT1500/PT1570, Tianyi TYFZA1",
+      "maker": "Youhua / Tianyi",
+      "model": "PT1500-H10/H01, PT1570-H10-CU, TYFZA1",
+      "revision": "2.5G variants",
+      "sector": "C",
+      "soc": "Realtek RTL9617C",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "PON, 2.5GbE, Wi-Fi (some)",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "custom U-Boot available (rtl9617c-uboot)",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "lyq1996/rtl9617c-openwrt"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-09"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "China-telecom ONTs; prebuilt mirror by luxinxin0378-create."
+        }
+      ]
     }
   ],
   "projects": [
@@ -8930,7 +9612,7 @@
       "score": 4,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-09",
       "notes": [
         {
           "date": "2026-11-19",
@@ -8939,6 +9621,10 @@
         {
           "date": "2026-11-22",
           "text": "Re-verified: single push 2026-09-26. No change."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Re-verified: no activity since 2026-09-26."
         }
       ]
     },
@@ -9906,7 +10592,7 @@
         "dev-meta-quest1",
         "dev-meta-quest2"
       ],
-      "stars": 232,
+      "stars": 244,
       "last_commit": "2026-08-28",
       "archived": false,
       "momentum": "steady",
@@ -9915,11 +10601,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-09",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "GPL-3.0, created 2026-07-31."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Re-verified: 244 stars, no commits since 2026-08-28."
         }
       ]
     },
@@ -9931,20 +10621,24 @@
         "dev-meta-quest1",
         "dev-meta-quest2"
       ],
-      "stars": 108,
+      "stars": 110,
       "last_commit": "2026-11-20",
       "archived": false,
-      "momentum": "rising",
+      "momentum": "steady",
       "works": "Works only on listed old firmware builds",
       "ai_assisted": true,
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-09",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Commit on 2026-11-20 adds Quest 2 build 12018400103000000, carries a Claude co-author trailer, and adds a release CI workflow."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Re-verified: 110 stars, last commit 2026-11-20."
         }
       ]
     },
@@ -17303,6 +17997,662 @@
         {
           "date": "2026-12-08",
           "text": "656 commits in 8 days; AGENTS.md for AI agents; personal non-commercial licence."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dtechterminal-g2425g-openwrt",
+      "name": "OpenWrt for the Nokia G-2425G (Cortex UI)",
+      "url": "https://github.com/dtechterminal/g2425g-openwrt",
+      "devices": [
+        "dev-nokia-g2425g-a"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt main/Linux 6.18 in slot B with stock fallback; GPON PPPoE (Tata Play Fiber tested, Airtel user-reported), HW NAT, FXS SIP (experimental)",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "478 commits since 2026-12-01; 461 carry Claude/Codex co-author trailers; release v2026.12.30; installs from stock root shell without UART."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dpusta-telstra-5g-modem-2",
+      "name": "OpenWrt 25.12.6 for Telstra 5G Modem 2",
+      "url": "https://github.com/dpusta/telstra-5g-modem-2",
+      "devices": [
+        "dev-arcadyan-telstra-aw1000-ultra"
+      ],
+      "stars": 26,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux 6.12.118 in slot A, vendor 4.19 fallback in slot B; tested on hardware",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "20/32 commits Claude co-authored; project began after a resold unit came pre-joined to the seller's Tailscale network (per README)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-angrtoy-openwrt",
+      "name": "SoftBank Air 6 OpenWrt",
+      "url": "https://github.com/Angrtoy/openwrt",
+      "devices": [
+        "dev-softbank-air6-a775"
+      ],
+      "stars": 18,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt Linux 6.18.65 with A/B OTA and signed stock baseband",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "22 forks in a week."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-oyang66-zte-sr7410-openwrt",
+      "name": "ZTE SR7410 ImmortalWrt",
+      "url": "https://github.com/OYang66/zte-sr7410-openwrt",
+      "devices": [
+        "dev-zte-sr7410-be7200proplus"
+      ],
+      "stars": 18,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ImmortalWrt 25.12.1 with SSH flasher; two stock versions only",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Stock-version collector to add support."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-darsaliq00-jrdu4311-openwrt",
+      "name": "OpenWrt for Jio JRDU4311 RMDU",
+      "url": "https://github.com/darsaliq00/jrdu4311-openwrt",
+      "devices": [
+        "dev-comtrend-jio-jrdu4311"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Managed 8-port PoE switch with LuCI, RTL8370B swconfig driver",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "One unit tested; UART needed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hanshgoyal-jco4032-openwrt-flash",
+      "name": "JioFiber JCO4032 OpenWrt flash",
+      "url": "https://github.com/HanshGoyal/jco4032-openwrt-flash",
+      "devices": [
+        "dev-sercomm-jio-jco4032-jcow414"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Root + fail-closed dual-bank flash to OpenWrt 23.05",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Single commit; verified end-to-end per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-misal1337-gl-mt3600be-openwrt",
+      "name": "NeoPhoenix (GL-MT3600BE)",
+      "url": "https://github.com/misal1337/gl-mt3600be-openwrt",
+      "devices": [
+        "dev-glinet-gl-mt3600be"
+      ],
+      "stars": 16,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt with UniFi-style UI, no GL.iNet software",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "89/90 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aakrishtsp-nt-ftth-h313-armbian",
+      "name": "Armbian on Nepal Telecom H313 STB",
+      "url": "https://github.com/AakrishtSP/nt-ftth-h313-armbian",
+      "devices": [
+        "dev-nt-ftth-h313-ip1305"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "steady",
+      "works": "TOC0 U-Boot, Armbian from SD or eMMC; Ethernet/2GB/HDMI console verified",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Wi-Fi/BT/IR/video untested."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-willxluke-ecloudbook-pro-24rtw-linux",
+      "name": "ZTE eCloudBook Pro mainline port",
+      "url": "https://github.com/WillXLuke/ecloudbook-pro-24rtw-linux",
+      "devices": [
+        "dev-zte-ecloudbook-pro-24rtw-w600d2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux 6.12 + Debian 13, panel, keyboard, touchpad, Wi-Fi 6, audio working",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Bluetooth untried; no Vulkan."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-puppywang-wd-mycloud-gen1",
+      "name": "WD My Cloud Gen1 Linux 6.2",
+      "url": "https://github.com/puppywang/wd-mycloud-gen1",
+      "devices": [
+        "dev-wd-mycloud-gen1"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Linux 6.2 + Debian 12 with ported PFE GbE driver; 900 MHz uloader",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "All 14 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-omartharwat2-xvr301-04g3-linux-6.6",
+      "name": "Uniview XVR301 Linux 6.6",
+      "url": "https://github.com/omartharwat2/XVR301-04G3-Linux-6.6",
+      "devices": [
+        "dev-uniview-xvr301-04g3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Mainline bring-up, userspace init debugging",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Not a DVR replacement."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ironroofer-ls220d-nas",
+      "name": "LS220D Buildroot NAS",
+      "url": "https://github.com/ironroofer/ls220d-nas",
+      "devices": [
+        "dev-buffalo-ls220d"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Never flashed",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Drafted by Grok Build, reviewed with ChatGPT and Claude per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-massacre80-android_device_jio_franklin",
+      "name": "LineageOS 18.1 TV for Jio JHSD200",
+      "url": "https://github.com/Massacre80/android_device_jio_franklin",
+      "devices": [
+        "dev-jio-jhsd200-franklin"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-03",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Device tree; HDMI audio, CEC, DRM HALs fixed",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Blobs extracted from own dump."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shubham-valesha-jio-stb-clean-home",
+      "name": "Jio STB Clean Home",
+      "url": "https://github.com/Shubham-Valesha/jio-stb-clean-home",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ADB unlock + debloat + launcher without root, agent-driven",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Designed to be run by an AI agent (opencode) reading AGENTS.md; no co-author trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-the-diy-daddy-airtel-aot4221sr-openwrt-sip",
+      "name": "Airtel AOT-4221SR SIP + bridge guide",
+      "url": "https://github.com/the-diy-daddy/Airtel-AOT4221SR-OpenWrt-SIP",
+      "devices": [
+        "dev-sercomm-airtel-aot4221sr"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Bridge mode + SIP relay for IPv4/IPv6 IMS",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Generalises airtel-sip-guide relay."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hiomkarpatel-airtel-sip-guide",
+      "name": "Airtel fiber landline as SIP",
+      "url": "https://github.com/hiomkarpatel/airtel-sip-guide",
+      "devices": [
+        "dev-zyxel-airtel-aot5221zy"
+      ],
+      "stars": 13,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Zyxel ONT unlock + IPv6 SIP relay",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Landline usable by softphones/Asterisk/AI agents."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sanjayravindran-asus-p8c-ws-coreboot",
+      "name": "coreboot for ASUS P8C WS",
+      "url": "https://github.com/SanjayRavindran/asus-p8c-ws-coreboot",
+      "devices": [
+        "dev-asus-p8c-ws"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "steady",
+      "works": "coreboot + EDK2 + iPXE",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Single commit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-yuanshi233-linux-printer-scx-4521f",
+      "name": "OneCloud print/scan server",
+      "url": "https://github.com/yuanshi233/Linux-Printer-SCX-4521F",
+      "devices": [
+        "dev-xunlei-onecloud"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Armbian print/scan server for old Samsung MFP; Phase 0 on device",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Evidence levels tracked separately."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lyq1996-rtl9617c-openwrt",
+      "name": "OpenWrt for Realtek RTL9617C",
+      "url": "https://github.com/lyq1996/rtl9617c-openwrt",
+      "devices": [
+        "dev-realtek-rtl9617c-onts"
+      ],
+      "stars": 44,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "5 board profiles",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Prebuilt mirror at luxinxin0378-create/rtl9617c-openwrt-firmware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-therohit-lookout",
+      "name": "lookout (on-router network dashboard)",
+      "url": "https://github.com/TheRohit/lookout",
+      "devices": [
+        "dev-zyxel-airtel-aot5221zy"
+      ],
+      "stars": 73,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Runs daily on Airtel AOT5222ZY vendor OpenWrt 22.03",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "168/190 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-vikk20-linkpool",
+      "name": "linkpool",
+      "url": "https://github.com/Vikk20/linkpool",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Per-connection multi-WAN incl. phone tethering, fw4 native",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Tested on MT7986."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-d1-m4ss-topologifi",
+      "name": "Topologifi",
+      "url": "https://github.com/d1-m4ss/topologifi",
+      "devices": [],
+      "stars": 17,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Live network map LuCI page (aarch64)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Created 2026-12-08."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-reflex-hs-hwntools",
+      "name": "hwntools",
+      "url": "https://github.com/reflex-hs/hwntools",
+      "devices": [],
+      "stars": 4,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Python library for UART/U-Boot/SPI/JTAG scripting; PyPI 0.3.0",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Zero-dependency core per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-todayisshy-gnd-hil",
+      "name": "GND HIL",
+      "url": "https://github.com/TodayisShy/gnd-hil",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Hardware-in-the-loop MCP daemon for coding agents (UART/SWD, verifier)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Built for Claude Code/Codex/Cursor; measured on STM32H743."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-eloirotava-amvdec-wrapper",
+      "name": "amvdec-wrapper",
+      "url": "https://github.com/eloirotava/amvdec-wrapper",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Unmodified Amlogic vdec as V4L2 M2M on Linux 6.18 (S905W/X)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "HEVC 1080p 194.8 fps vs 154.4 mainline per README; 7/7 commits AI co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-myucxy-screenbridge",
+      "name": "ScreenBridge",
+      "url": "https://github.com/myucxy/ScreenBridge",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wyse 3040 (Debian 13) as Windows LAN extended display via Sunshine/Moonlight",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Links to known dev-dell-wyse-3040."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-anishthevictorious-jiorouter-factory-tx-power",
+      "name": "JioRouter Factory TX Power Tool",
+      "url": "https://github.com/anishthevictorious/JioRouter-Factory-TX-Power",
+      "devices": [
+        "dev-jio-jidu6j11-ax6000"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Patches Wi-Fi EEPROM TX power targets (does not flash)",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Raising TX power can exceed Indian regulatory limits and damage the FEM; not recommended."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-impilcature-synology-ds918-bios-recovery",
+      "name": "DS918+ in-circuit BIOS recovery",
+      "url": "https://github.com/impilcature/Synology-DS918-BIOS-Recovery",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Case report: CH341A + 1.8 V clip recovery after failed DSM update",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "medium",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-09",
+      "notes": [
+        {
+          "date": "2026-12-09",
+          "text": "Single unit."
         }
       ]
     }
