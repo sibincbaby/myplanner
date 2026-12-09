@@ -118,59 +118,32 @@ phase('Viability')
 
 const VIABILITY_SCHEMA = {
   type: 'object',
-  required: ['url', 'title', 'scores', 'total', 'viable', 'reasoning'],
+  required: ['url', 'title', 'test', 'build', 'reasoning'],
   properties: {
     url: { type: 'string' },
     title: { type: 'string' },
-    scores: {
-      type: 'object',
-      required: ['weekend_buildable', 'fills_gap', 'novel', 'daily_utility'],
-      properties: {
-        weekend_buildable: { type: 'number', minimum: 0, maximum: 1 },
-        fills_gap: { type: 'number', minimum: 0, maximum: 1 },
-        novel: { type: 'number', minimum: 0, maximum: 1 },
-        daily_utility: { type: 'number', minimum: 0, maximum: 1 }
-      }
-    },
-    total: { type: 'number', minimum: 0, maximum: 4 },
-    viable: { type: 'boolean' },
+    test: { type: 'boolean' },
+    test_idea: { type: 'string' },
+    post_angle: { type: 'string' },
+    build: { type: 'boolean' },
+    gap: { type: 'string' },
+    closest_existing: { type: 'string' },
+    first_version: { type: 'string' },
     reasoning: { type: 'string' }
   }
 }
 
 const viabilityResults = await parallel(candidates.map(c => () =>
   agent(`
-Score this project's viability for the user to build with Claude's help.
+Screen this find using the rules in ${REPO_ROOT}/routines/ai-discovery.md. Read that file first and follow its TEST / BUILD / SKIP definitions, own-toolkit list and safety rules exactly.
 
 Title: ${c.title}
 URL: ${c.url}
 Description: ${c.description}
 
-${INTEREST_PROFILE}
-
-SCORING CRITERIA (0 or 1 each):
-1. weekend_buildable: Can a clear MVP be built in 1-2 Claude Code sessions (a day or two of Claude work)?
-   Score 1 if: the core useful thing is achievable in a focused sprint with clear scope.
-   Score 0 if: requires months of work, specialized infrastructure, or a large team.
-2. fills_gap: Would this fill a real gap in the user's existing toolkit?
-   Score 1 if: this would genuinely add a capability they're clearly missing based on their profile.
-   Score 0 if: they almost certainly have something equivalent already.
-3. novel: Is this meaningfully distinct from widely-used polished open-source alternatives?
-   Score 1 if: the concept is fresh or existing tools are poor/incomplete.
-   Score 0 if: a popular, mature, well-maintained open-source version already exists.
-4. daily_utility: Would the user genuinely open and use this every single day?
-   Score 1 if: it solves a daily workflow problem they encounter constantly.
-   Score 0 if: it solves a niche problem they'd reach for once a month.
-
-viable = true when total >= 3.
-
-For each criterion, provide BOTH sides:
-- Score 1 if: [positive condition]
-- Score 0 if: [negative condition]
-
-Be honest and strict — most projects should score 2. Reserve viable=true for genuinely strong fits where the user would immediately want to build it. Write 2-3 sentences of reasoning.
+Check the repo (licence, creation date, README limits, issues) and search for existing alternatives before deciding. Set test=true and/or build=true, fill the related fields, and write 2-3 sentences of reasoning that name the alternatives you found.
 `, {
-    label: `viability:${c.title.slice(0, 25)}`,
+    label: `screen:${c.title.slice(0, 25)}`,
     schema: VIABILITY_SCHEMA,
     phase: 'Viability',
     effort: 'medium'
@@ -178,8 +151,9 @@ Be honest and strict — most projects should score 2. Reserve viable=true for g
 ))
 
 const scored = viabilityResults.filter(Boolean)
-const viable = scored.filter(v => v.viable)
-log(`Viability: ${viable.length}/${scored.length} passed (threshold: 3/4)`)
+const tests = scored.filter(v => v.test)
+const viable = scored.filter(v => v.build)
+log(`Screening: ${tests.length} to test, ${viable.length} to build, ${scored.length} screened`)
 
 phase('Planning')
 
@@ -193,7 +167,7 @@ Project: ${v.title}
 URL: ${v.url}
 Description: ${c?.description ?? ''}
 Why interesting: ${c?.why_interesting ?? ''}
-Viability assessment: ${v.reasoning}
+Gap: ${v.gap}. First version: ${v.first_version}. Assessment: ${v.reasoning}
 
 ${INTEREST_PROFILE}
 
@@ -234,32 +208,25 @@ log(`Planning: ${successfulPlans.length}/${viable.length} plans generated`)
 
 phase('Write')
 
-const tableRows = scored.map(v => {
-  const c = candidates.find(c => c.url === v.url)
-  const slug = v.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')
-  const viableCell = v.viable
-    ? `✅ [Plan](../projects/${DATE}-${slug}.md)`
-    : '❌'
-  return `| [${v.title}](${v.url}) | ${c?.source ?? '—'} | ${v.scores.weekend_buildable}/${v.scores.fills_gap}/${v.scores.novel}/${v.scores.daily_utility} | ${v.total}/4 | ${viableCell} |`
-}).join('\n')
+const slugOf = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+const testMd = tests.length
+  ? tests.slice(0, 3).map(v => `- **[${v.title}](${v.url})** — ${v.test_idea}\n  - Post angle: ${v.post_angle}`).join('\n')
+  : '_Nothing worth testing today._'
+const buildMd = viable.length
+  ? viable.slice(0, 2).map(v => `- **[${v.title}](../projects/${DATE}-${slugOf(v.title)}.md)** — Gap: ${v.gap} Closest existing: ${v.closest_existing}. First version: ${v.first_version}`).join('\n')
+  : '_No build ideas today._'
+const skipMd = scored.filter(v => !v.test && !v.build).map(v => `| [${v.title}](${v.url}) | ${v.reasoning.replace(/\|/g, '/').replace(/\n/g, ' ')} |`).join('\n')
 
-const viableListMd = viable.length > 0
-  ? viable.map(v => {
-      const slug = v.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')
-      return `- **[${v.title}](../projects/${DATE}-${slug}.md)** — ${v.reasoning}`
-    }).join('\n')
-  : '_No projects passed the viability threshold today (required: ≥ 3/4 criteria)._'
-
-const digestMd = `# Discovery Digest — ${DATE}\n\n## Candidates Screened\n\n| Project | Source | WB/FG/N/DU | Score | Viable |\n|---------|--------|-----------|-------|--------|\n${tableRows}\n\n_WB = Weekend-buildable · FG = Fills-gap · N = Novel · DU = Daily-utility_\n\n## Viable Projects\n\n${viableListMd}\n`
+const digestMd = `# Discovery Digest — ${DATE}\n\n## Test today\n\n${testMd}\n\n## Build ideas\n\n${buildMd}\n\n## Skipped\n\n| Project | Why |\n|---------|-----|\n${skipMd}\n`
 
 const projectFiles = viable.map((v, i) => {
   const c = candidates.find(c => c.url === v.url)
   const plan = planResults[i] ?? '_Plan generation failed — will retry tomorrow._'
-  const slug = v.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+  const slug = slugOf(v.title)
   return {
     slug,
     path: `${REPO_ROOT}/docs/projects/${DATE}-${slug}.md`,
-    content: `# ${v.title}\n\n**Source:** <${v.url}>\n**Discovered:** ${DATE}\n**Viability:** ${v.total}/4\n\n> ${c?.why_interesting ?? ''}\n\n## Viability Scores\n\n| Criterion | Score |\n|-----------|-------|\n| Weekend-buildable | ${v.scores.weekend_buildable}/1 |\n| Fills a gap | ${v.scores.fills_gap}/1 |\n| Novel | ${v.scores.novel}/1 |\n| Daily utility | ${v.scores.daily_utility}/1 |\n| **Total** | **${v.total}/4** |\n\n${v.reasoning}\n\n---\n\n## Implementation Plan\n\n${plan}\n`
+    content: `# ${v.title}\n\n**Source:** <${v.url}>\n**Discovered:** ${DATE}\n**Gap:** ${v.gap}\n**Closest existing:** ${v.closest_existing}\n**First version:** ${v.first_version}\n\n> ${c?.why_interesting ?? ''}\n\n${v.reasoning}\n\n---\n\n## Implementation Plan\n\n${plan}\n`
   }
 })
 
@@ -284,7 +251,7 @@ await agent(
 // The sidebar is generated from docs/daily and docs/projects by config.ts; never edit config.ts here.
 
 await agent(
-  `Run: cd ${REPO_ROOT} && git add -A && git commit -m "chore: daily discovery ${DATE} — ${viable.length} viable project(s)". Report the commit hash.`,
+  `Run: cd ${REPO_ROOT} && git add -A && git commit -m "chore: daily discovery ${DATE} — ${tests.length} to test, ${viable.length} to build". Report the commit hash.`,
   { label: 'git-commit', phase: 'Write', effort: 'low' }
 )
 
