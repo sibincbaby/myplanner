@@ -1,8 +1,8 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-09_
+_Updated 2026-12-10_
 
-Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-09) OLX, Cashify, Amazon.in and Flipkart could not be reached from the research sandbox (DNS refused by the network policy), so no India prices were checked.
+Regenerated from `state/hardware-db.json` each run. Prices appear only when they come from a listing fetched that day. On this run (2026-12-10) OLX and Cashify could not be reached from the research sandbox (refused by the network policy), so no India prices were checked.
 
 | Device | SoC | What it unlocks | India price | Priority | Score | Last verified |
 |---|---|---|---|---|---|---|
@@ -17,13 +17,14 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 7 | 2026-11-24 |
 | Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family); VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 7 | 2026-12-08 |
 | BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90) | TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5 | NBT Manager; NBTApps; nbt-evo-homebrew; nbtevo-carplay-advanced; nbt-evo-wired-carplay; supra-native-hud | not checked | medium | 8 | 2026-12-05 |
+| DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600); Shramko Goggles Link (PC display + head tracking); natartos / toolya; OpenDJI (ADB root, Sparrow2 SDR, analog RX, mod loader); OpenGoggles (persistent root + analog menu, fw 1600); OpenG3 (boot-persistent mod loader, fw 1600); free-visor (analog RX research prototype); G3AR (AR race gates, runtime root) | not checked | medium | 8 | 2026-12-10 |
 | Drobo 5N 5-bay NAS | Marvell Armada XP MV78460 | drobo-5n kit: Debian 13 armhf from stock U-Boot (georgestephanis/drobo-5n) | not checked | medium | 8 | 2026-11-25 |
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 8 | 2026-11-26 |
 | Mersive Solstice Pod Gen3 (SP8096) | Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530 | Stock Android 7.1.1 debloated to Android TV box (erikb-lab); LineageOS 22.2 / Android 15 on Linux 4.4.302; Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture; OpenPod local collaboration/signage suite | not checked | medium | 8 | 2026-12-04 |
 | 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 7 | 2026-12-05 |
 | Creality Nebula Pad / K1 mainboard (Ingenic X2000E) | Ingenic X2000E (XBurst2, MIPS32r5) | nocry (rescue/backup/firmware install); nocry-vm (QEMU machine model); NebulaOS / SimpleAF (third-party, not verified today) | not checked | medium | 7 | 2026-11-29 |
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO); T100-LiDAR (sdcnm, gandizm); mid360-agras-tools | not checked | medium | 7 | 2026-12-03 |
-| DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600); Shramko Goggles Link (PC display + head tracking); natartos / toolya | not checked | medium | 7 | 2026-12-03 |
+| DJI Goggles N3 | not verified (Verisilicon vc8000e/vc8000d codec blocks) | N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods); OpenDJI (ADB root, Sparrow2 SDR, analog RX) | not checked | medium | 7 | 2026-12-10 |
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 7 | 2026-11-26 |
 | Fire TV Cube (3rd gen) | Amlogic (not verified today) | Magisk; TWRP; Tesseract VP HDR processor | not checked | medium | 7 | 2026-12-07 |
 | IK Multimedia ToneX One guitar pedal | Arm Cortex-M7 class MCU, 600 MHz (per tonex-one-cfw docs; exact part not verified) | tonex-one-cfw (Neural Amp Modeler A2-Lite captures, 2 amps, cab IRs, EQ, reverb) | not checked | medium | 7 | 2026-12-06 |
@@ -60,17 +61,18 @@ Regenerated from `state/hardware-db.json` each run. Prices appear only when they
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks); charmera-toolkit (CFW builder + Android app); keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 6 | 2026-11-29 |
 | Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | n/a | not checked | medium | 6 | 2026-11-22 |
 | Meta Portal 10-inch / Portal+ (1st gen) | Qualcomm (not verified) | portal-root-kiosk-satellite provisioning | not checked | medium | 6 | 2026-12-07 |
-| Mova V50 | unknown | Valetudo | not checked | medium | 6 | 2026-11-22 |
+| Mova V50 | unknown | Valetudo; mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 6 | 2026-12-10 |
 | Onyx Boox Go 7 | not verified | BookedOS (Android 17 on LineageOS, own e-ink display engine) | not checked | medium | 6 | 2026-12-06 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 6 | 2026-11-29 |
 | QianNiao QN-L23PA0904 Wi-Fi PTZ camera (~US$6) | Fullhan FH8616 (ARMv6) | local RTSP/ONVIF, owner-installed Dropbear SSH, DOOM demo | not checked | medium | 6 | 2026-12-06 |
-| Roborock S5 Max | unknown | Valetudo; VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 6 | 2026-11-22 |
+| Roborock S5 Max | unknown | Valetudo; VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 6 | 2026-12-10 |
 | SES-imagotag HRD3-0210-A e-paper shelf label | Silicon Labs EFR32FG22C121F512GM40 | hacking-imagotags firmware | not checked | medium | 6 | 2026-11-24 |
 | Solum 2.9in / 1.54in e-paper shelf labels (ZBS243) | ZBS243 (8051) | OpenEPaperLink; openESL | not checked | medium | 6 | 2026-11-24 |
 | Solum EL016 / EL022 e-paper shelf labels (BG22) | EFR32BG22C224F512IM40 | pin16 (Web Bluetooth slideshow, OTA) | not checked | medium | 6 | 2026-11-24 |
 | Split (Gen2.x) hoverboard mainboard with MindMotion MM32 | MindMotion MM32SPIN05PF / MM32F031 | Hoverboard-Firmware-Hack-Gen2.X-MM32 (FOC, ODrive CANSimple over UART) | not checked | medium | 6 | 2026-12-03 |
 | Tuya G01Pro Zigbee gateway | Realtek RTL8721CSM + Silicon Labs EFR32MG21 | g01pro-zigbee-conversion (EmberZNet 9.1.2 NCP + TCP bridge) | not checked | medium | 6 | 2026-12-08 |
 | Wyze Cam v3 (and v4 / T41) | Ingenic T31 (v3); Ingenic T41 with NNA (v4) | Thingino; thingino-ai detectors | not checked | medium | 6 | 2026-11-24 |
+| Xiaomi Mi 9 (cepheus) | Qualcomm Snapdragon 855 + WCN3990 Wi-Fi | mi9-wifi-fpv (KernelSU + kernel module) | not checked | medium | 6 | 2026-12-10 |
 | Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC) | not checked | medium | 6 | 2026-11-23 |
 | ZOYI ZT706S handheld oscilloscope multimeter | STM32H7 family (shared OpenOSC build; exact part not verified) | OpenOSC (users run it; many features untested by author) | not checked | medium | 6 | 2026-12-06 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 5 | 2026-11-26 |

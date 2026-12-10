@@ -79,7 +79,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-11-19",
@@ -88,6 +88,10 @@
         {
           "date": "2026-11-22",
           "text": "Re-verified: Valetudo active (push 2026-11-21), no new release since 2026.10.0. No change."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Re-verified: Valetudo 10,126 stars, last push 2026-11-21, latest tag still 2026.10.0. No change."
         }
       ]
     },
@@ -106,7 +110,8 @@
       "bootloader": "Dreame-family PCB/breakout root (per Valetudo guide: Dreames require PCB rooting route)",
       "secure_boot": "",
       "alt_firmware": [
-        "Valetudo"
+        "Valetudo",
+        "mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9)"
       ],
       "power": "",
       "evidence": "proven",
@@ -120,7 +125,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-11-19",
@@ -129,6 +134,10 @@
         {
           "date": "2026-11-22",
           "text": "Re-verified: Valetudo active (push 2026-11-21), no new release since 2026.10.0. No change."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "MATERIAL: mova-local-ha (created 2026-12-05) runs a MOVA V50 Ultra (fw 4.3.9) fully local on stock firmware, no root: the add-on stands in for the cloud via DNS overrides, ~150 HA entities, live camera. Catch: needs a TLS chain under the vendor root, which the repo does not supply or explain. Other MOVA/Dreame models untried."
         }
       ]
     },
@@ -857,11 +866,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Tested on one car only. Protocol data from ChryslerScanner (GPLv3)."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Re-verification attempted: no new public activity found today; status unchanged."
         }
       ]
     },
@@ -5352,7 +5365,7 @@
       "name": "DJI Goggles 3",
       "maker": "DJI",
       "model": "Goggles 3 (e3t_zv902)",
-      "revision": "firmware 01.00.1300-01.00.1600",
+      "revision": "firmware 01.00.1300-01.00.1600 (persistent root: 1600 only; OpenDJI SDR: 1400)",
       "sector": "D",
       "soc": "4x Cortex-A55 (DJI E3T platform)",
       "ram": "~450 MB + 150 MB zram",
@@ -5361,12 +5374,17 @@
       "interfaces": [
         "USB-C (RNDIS, ADB, DUML bulk)"
       ],
-      "bootloader": "DJI IM*H boot container, not an Android boot image",
+      "bootloader": "DJI IM*H boot container; Sparrow2 radio die reachable via BootROM -> LK (per OpenDJI)",
       "secure_boot": "dm-verity (restart_on_corruption), SELinux enforcing; no known unbrick path",
       "alt_firmware": [
         "tinkerglass mod platform (fw 01.00.1600)",
         "Shramko Goggles Link (PC display + head tracking)",
-        "natartos / toolya"
+        "natartos / toolya",
+        "OpenDJI (ADB root, Sparrow2 SDR, analog RX, mod loader)",
+        "OpenGoggles (persistent root + analog menu, fw 1600)",
+        "OpenG3 (boot-persistent mod loader, fw 1600)",
+        "free-visor (analog RX research prototype)",
+        "G3AR (AR race gates, runtime root)"
       ],
       "power": "battery headset",
       "evidence": "proven",
@@ -5376,15 +5394,19 @@
         "checked": null
       },
       "acquisition_priority": "medium",
-      "score": 7,
+      "score": 8,
       "confidence": "medium",
-      "status": "new",
+      "status": "watching",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-12-03",
           "text": "Owner tools enable a root ADB service session over USB; mods live in /vendor or RAM only. Writing /system bricks the unit."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "MATERIAL: 2026-12-07..09 OpenDJI opens the internal Sparrow2 radio as a receive-only 5.8 GHz SDR (I/Q at 15.36-61.44 MSPS, live NTSC analog decode on fw 1400); OpenGoggles and OpenG3 add boot-persistent root/mods on fw 01.00.1600 (stock upgrade_test saved-command path; RAM-only modem hook). free-visor reports ~34.6 fields/s from colour bars on one unit. Closed paid alternative: Visor Analog."
         }
       ]
     },
@@ -5405,7 +5427,8 @@
       "bootloader": "not verified",
       "secure_boot": "dm-verity (restart_on_corruption)",
       "alt_firmware": [
-        "N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods)"
+        "N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods)",
+        "OpenDJI (ADB root, Sparrow2 SDR, analog RX)"
       ],
       "power": "battery headset",
       "evidence": "experimental",
@@ -5414,16 +5437,20 @@
         "source_url": null,
         "checked": null
       },
-      "acquisition_priority": "low",
-      "score": 6,
+      "acquisition_priority": "medium",
+      "score": 7,
       "confidence": "medium",
-      "status": "new",
+      "status": "watching",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-12-03",
           "text": "Root is session-only and gone after reboot; tested on firmware 0900 only."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "MATERIAL: OpenDJI (2026-12-07) adds ADB root via a DUML blackbox handler on fw 0900 and the same Sparrow2 SDR / analog RX stack, live-verified on N3. Root still session-based."
         }
       ]
     },
@@ -9361,6 +9388,315 @@
           "text": "China-telecom ONTs; prebuilt mirror by luxinxin0378-create."
         }
       ]
+    },
+    {
+      "id": "dev-caddx-ascent-vrx-pro",
+      "name": "Caddx Ascent VRX Pro + Ascent Lite+ air unit",
+      "maker": "Caddx",
+      "model": "Ascent VRX Pro / Ascent Lite+",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "digital FPV link",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "fpvOS (gehee)",
+        "PandoraOS 1.3"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "PandoraOS (created 2026-12-08) on top of fpvOS: low-latency mode, auto record on arm, .srt/.gpx flight data, drone finder. Patcher downloads stock firmware from Caddx and builds the image locally. Tested only on this VRX + air unit pair."
+        }
+      ]
+    },
+    {
+      "id": "dev-unitree-l2-lidar",
+      "name": "Unitree L2 4D LiDAR",
+      "maker": "Unitree",
+      "model": "L2",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet (UDP)",
+      "interfaces": [
+        "Ethernet UDP"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "openl2 (header-only C++20 driver, no ROS/vendor lib)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "openl2 (created 2026-12-02) fixes documented vendor-driver bugs: work mode reset to 0 every start, IMU quaternion w/x swap in ROS 2 node, lidar clock ~half real time, no standby on exit. Firmware unchanged."
+        }
+      ]
+    },
+    {
+      "id": "dev-letianpai-rux-aad2c",
+      "name": "Letianpai Rux desktop robot",
+      "maker": "Letianpai",
+      "model": "Rux",
+      "revision": "AAD2C",
+      "sector": "D",
+      "soc": "not verified (Android 11)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "/dev/ttyS5 MCU serial (borrowed via ILetianpaiService binder)",
+        "ADB"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "letianpai-auto-docking (stock Android 11 app)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "Auto-docking app (2026-12-07) uses the camera, IR beacon, QMI8658 gyro and four foot light sensors; no root, borrows and returns the MCU serial port through the vendor binder. Single author, 2 commits."
+        }
+      ]
+    },
+    {
+      "id": "dev-eufy-robovac-c10-t2292",
+      "name": "eufy Robot Vacuum Auto-Empty C10",
+      "maker": "eufy (Anker)",
+      "model": "C10",
+      "revision": "T2292, board CRL_C10_V04",
+      "sector": "D",
+      "soc": "SigmaStar SSC9211D (dual Cortex-A7, 64 MB in-package DDR2)",
+      "ram": "64 MB",
+      "storage": "128 MB SPI-NAND",
+      "connectivity": "Wi-Fi (Tuya-based cloud agent)",
+      "interfaces": [
+        "UART ttyS0 115200 (unpopulated header by U10)",
+        "GD32F130 + VI5300 dToF nav module UART",
+        "3irobotix RevoLDS lidar"
+      ],
+      "bootloader": "U-Boot 2015.01 -> Linux 4.9.84; secure-boot state not documented",
+      "secure_boot": "unknown",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "Docs-only notes (2026-11-29, Claude-co-authored): hardware, MTD map, userland (cloud_cli, everest-server), read-only extraction routes. No root or alt firmware yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-lefant-m3-ultra",
+      "name": "Lefant M3 Ultra",
+      "maker": "Lefant",
+      "model": "M3 Ultra",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi (Tuya, TCP 6668)",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "lefant-m3-ultra local CLI (tinytuya)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "Local control via Tuya LAN protocol after extracting the local_key from the vendor app (emulator + Frida). Stock firmware; cloud needed once."
+        }
+      ]
+    },
+    {
+      "id": "dev-xdl-v16-hoverboard-n32g031",
+      "name": "Hoverboard split board XDL-V1.6 / B-Ti-003",
+      "maker": "unbranded",
+      "model": "XDL-V1.6",
+      "revision": "B-Ti-003",
+      "sector": "D",
+      "soc": "Nations N32G031 (marking sanded off; ID'd over SWD)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "SWD",
+        "one-wire serial command link"
+      ],
+      "bootloader": "read-protected; protection removal erases stock firmware",
+      "secure_boot": "",
+      "alt_firmware": [
+        "hoverboard-xdl-v1.6-n32g031 (from-scratch sinusoidal motor firmware)"
+      ],
+      "power": "hoverboard pack (~36 V)",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "One master board tested, wheel in the air: hall sensing, sinusoidal drive, current limit, Arduino one-wire commands. Auxiliary board and loaded riding untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-ubtech-alpha-mini-servo",
+      "name": "UBTECH Alpha Mini bus servo (surplus)",
+      "maker": "UBTECH",
+      "model": "Alpha Mini servo (believed)",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "single-wire half-duplex UART 1,000,000 baud"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ubtech-alpha-mini-servo tools"
+      ],
+      "power": "6-10 V (7.4 V nominal)",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "Surplus servo answers UBTECH FA AF frames at 1 Mbaud (not 115200) and needs an external pull-up; repo documents the command table with logged moves."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-mi9-cepheus",
+      "name": "Xiaomi Mi 9 (cepheus)",
+      "maker": "Xiaomi",
+      "model": "Mi 9",
+      "revision": "cepheus",
+      "sector": "G",
+      "soc": "Qualcomm Snapdragon 855 + WCN3990 Wi-Fi",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "unlockable",
+      "secure_boot": "",
+      "alt_firmware": [
+        "mi9-wifi-fpv (KernelSU + kernel module)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "mi9-wifi-fpv (2026-12-06): the phone's own WCN3990 Wi-Fi chip receives analog 5.8 GHz FPV via firmware debug capture (PHYDBG2AXI) with stock signed firmware; tested with one 25 mW VTX at bench range. One phone/firmware/kernel combination only."
+        }
+      ]
     }
   ],
   "projects": [
@@ -9375,7 +9711,7 @@
         "dev-eureka-j15max",
         "dev-dreame-l40ultra-r2492"
       ],
-      "stars": 10101,
+      "stars": 10126,
       "last_commit": "2026-11-21",
       "archived": false,
       "momentum": "steady",
@@ -9384,7 +9720,7 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-11-19",
@@ -9405,6 +9741,10 @@
         {
           "date": "2026-12-03",
           "text": "Re-verified: pushed 2026-11-21."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Re-verified: 10,126 stars, 547 forks, last commit 2026-11-21, latest tag 2026.10.0. No change."
         }
       ]
     },
@@ -10821,7 +11161,7 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 143,
+      "stars": 154,
       "last_commit": "2026-09-08",
       "archived": false,
       "momentum": "stalled",
@@ -10830,11 +11170,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-10",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-07-19 (pre-SDK)."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Re-verified: 154 stars (was 143), last commit still 2026-09-08. Stalled; the community has moved to the official SDK."
         }
       ]
     },
@@ -18655,6 +18999,486 @@
           "text": "Single unit."
         }
       ]
+    },
+    {
+      "id": "proj-github-lap87-opendji",
+      "name": "OpenDJI",
+      "url": "https://github.com/LAP87/OpenDJI",
+      "devices": [
+        "dev-dji-goggles3-e3t",
+        "dev-dji-goggles-n3"
+      ],
+      "stars": 255,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ADB root (N3 fw 0900, G3 fw 1400), receive-only Sparrow2 SDR, live analog NTSC decode on G3, LD_PRELOAD mod loader",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "16 commits, 2 outside contributors; MIT; TX register space blocked in software."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-morrob955-opengoggles",
+      "name": "OpenGoggles",
+      "url": "https://github.com/morrob955/OpenGoggles",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 57,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "One-click persistent root + analog FPV menu on G3 fw 01.00.1600; RAM-only modem hook; unroot button",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "2 commits; analog part from OpenDJI."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lezed97-openg3",
+      "name": "OpenG3",
+      "url": "https://github.com/LeZed97/OpenG3",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 55,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Boot-persistent mod loader with watchdog; themes, OSD, PC mirroring, OBS studio; analog not done",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "Single commit public dump; author tested on one Avata 2 + one goggles."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mojavemesa-lgtm-fuck-visor",
+      "name": "free-visor",
+      "url": "https://github.com/mojavemesa-lgtm/fuck-visor",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 45,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Analog RX research prototype on Sparrow2; colour bars at ~34.6 fields/s; 1 in 3 starts slow; no real FPV camera tried",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "22 of 25 commits Claude-co-authored; README says written by Claude for an anonymous owner."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andriishramko-shramko-analog-fpv-link",
+      "name": "Shramko Analog FPV Link",
+      "url": "https://github.com/AndriiShramko/shramko-analog-fpv-link",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 18,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Real analog drone decoded on G3 radio (2026-12-08); 4-7 updates/s, modelled 215-340 ms latency",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "16 of 64 commits Claude-co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hambats-g3ar",
+      "name": "G3AR",
+      "url": "https://github.com/hambats/g3ar",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 31,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "GPS-anchored AR race gates drawn into G3 live feed + DVR with Avata 2; runtime root from Android app",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "26 of 30 commits Claude-co-authored; paid Pro version exists."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-twotoz-gxvrx",
+      "name": "GxVRX",
+      "url": "https://github.com/Twotoz/GxVRX",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-04",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Browser root ADB for Goggles 2 (fw V01.05 only); analog in development; G3 not started",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-devilcg-goggles2-android-bridge",
+      "name": "Goggles 2 Android Bridge",
+      "url": "https://github.com/devilcg/goggles2-android-bridge",
+      "devices": [],
+      "stars": 6,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Phone + UVC analog receiver -> stock (unrooted) Goggles 2 via Virtual Flight mode",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": [
+        {
+          "date": "2026-12-10",
+          "text": "55 of 87 commits Claude-co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zeyphers-rosiv-analog-rx",
+      "name": "Rosiv analog RX notes",
+      "url": "https://github.com/Zeyphers/Rosiv-analog-rx",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Research notes; blocked at encrypted Sparrow2 CP firmware (superseded by OpenDJI's decryption)",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-pandorasbuechse-pandoraos",
+      "name": "PandoraOS",
+      "url": "https://github.com/PandorasBuechse/PandoraOS",
+      "devices": [
+        "dev-caddx-ascent-vrx-pro"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CFW 1.3 for Caddx Ascent VRX Pro + Lite+ on fpvOS",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-justanotherpu-mova-local-ha",
+      "name": "MOVA Local for Home Assistant",
+      "url": "https://github.com/JustAnotherPU/mova-local-ha",
+      "devices": [
+        "dev-mova-v50"
+      ],
+      "stars": 65,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Cloud stand-in, ~150 entities, camera, map editing; needs a vendor-rooted TLS chain not supplied",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-exoad-openl2",
+      "name": "openl2",
+      "url": "https://github.com/exoad/openl2",
+      "devices": [
+        "dev-unitree-l2-lidar"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Header-only C++20 L2 decoder + health/time helpers",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-shjborage-letianpai-auto-docking",
+      "name": "letianpai-auto-docking",
+      "url": "https://github.com/shjborage/letianpai-auto-docking",
+      "devices": [
+        "dev-letianpai-rux-aad2c"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Stock-Android auto-docking app for Rux",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-neptune100-eufy-c10-firmware",
+      "name": "eufy C10 firmware notes",
+      "url": "https://github.com/neptune100/eufy-c10-firmware",
+      "devices": [
+        "dev-eufy-robovac-c10-t2292"
+      ],
+      "stars": 0,
+      "last_commit": "2026-11-29",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Docs only",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-raxpa-lefant-m3-ultra",
+      "name": "Lefant local control",
+      "url": "https://github.com/raxpa/lefant-m3-ultra",
+      "devices": [
+        "dev-lefant-m3-ultra"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "tinytuya CLI with verified DP map",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-iurivilarinho-hoverboard-xdl-v1.6-n32g031",
+      "name": "XDL-V1.6 hoverboard firmware",
+      "url": "https://github.com/iurivilarinho/hoverboard-xdl-v1.6-n32g031",
+      "devices": [
+        "dev-xdl-v16-hoverboard-n32g031"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "From-scratch motor firmware, one board tested",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-snegkin-hoverflash",
+      "name": "hoverflash",
+      "url": "https://github.com/snegkin/hoverflash",
+      "devices": [
+        "dev-generic-hoverboard-gen2x-mm32"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ST-Link/OpenOCD flasher + prebuilt FOC builds incl. AT32F403 boards, bench mode",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-eloivilalta-ubtech-alpha-mini-servo",
+      "name": "ubtech-alpha-mini-servo",
+      "url": "https://github.com/EloiVilalta/ubtech-alpha-mini-servo",
+      "devices": [
+        "dev-ubtech-alpha-mini-servo"
+      ],
+      "stars": 1,
+      "last_commit": "2026-11-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "1 Mbaud servo protocol + bench tools",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-abdukir-mi9-wifi-fpv",
+      "name": "mi9-wifi-fpv",
+      "url": "https://github.com/abdukir/mi9-wifi-fpv",
+      "devices": [
+        "dev-xiaomi-mi9-cepheus"
+      ],
+      "stars": 16,
+      "last_commit": "2026-12-06",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Analog FPV via phone Wi-Fi chip; one VTX tested",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-nonameisready-hnbot",
+      "name": "hnbot (ECOVACS Bajie apps)",
+      "url": "https://github.com/nonameisready/hnbot",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Telegram/BCI/MCP/LeRobot apps; simulator only so far, real-robot SDK pending",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-francesconobili1598-claude-plc-benchmark",
+      "name": "Can Claude program a PLC?",
+      "url": "https://github.com/francesconobili1598/claude-plc-benchmark",
+      "devices": [],
+      "stars": 13,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "20/20 IEC 61131-3 programs passed frozen acceptance tests on simulated machines (STruC++)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-samtreesandbushes-reykjavik-robotics",
+      "name": "Reykjavik Robotics",
+      "url": "https://github.com/samtreesandbushes/Reykjavik-Robotics",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Reviving scrap toy robots; motion analysis from video",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-hxxns-code-ez-b-robot-software-restoration",
+      "name": "EZ-B v4 animatronic restoration",
+      "url": "https://github.com/hxxns-code/ez-b-robot-software-restoration",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ARC project repair + offline EZScript interpreter; no hardware test",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
+    },
+    {
+      "id": "proj-github-yangslhappy-ninebotdebug-web",
+      "name": "NinebotDebug-web",
+      "url": "https://github.com/yangslhappy/NinebotDebug-web",
+      "devices": [],
+      "stars": 18,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Web Bluetooth debug tool for Ninebot e-bikes (firmware flash, battery calibration, registers)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10",
+      "notes": []
     }
   ],
   "discussions": [
@@ -19063,6 +19887,27 @@
       "title": "EEVblog had Claude Code rebuild his 121GW multimeter firmware in C overnight",
       "date": "",
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "disc-github-opendji-changelog",
+      "url": "https://github.com/LAP87/OpenDJI/blob/main/CHANGELOG.md",
+      "title": "OpenDJI changelog: live analog VTX decode and G3 SDR parity",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "disc-github-openg3-author-note",
+      "url": "https://github.com/LeZed97/OpenG3#a-word-from-the-author",
+      "title": "OpenG3 author on racing to publish boot persistence",
+      "date": "2026-12-08",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "disc-github-shramko-analog-status",
+      "url": "https://github.com/AndriiShramko/shramko-analog-fpv-link/blob/main/docs/STATUS.md",
+      "title": "Shramko analog link running status log",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-10"
     }
   ]
 }
