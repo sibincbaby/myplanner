@@ -3666,5 +3666,53 @@
   {
     "app": "Dropshipping supplier stack: CJdropshipping Open API (plus AliExpress Dropshipping API / DSers) feeding a Shopify or WooCommerce store",
     "date_seen": "2026-12-11"
+  },
+  {
+    "app": "npm / PyPI package publishing hardening (trusted publishing, tokens, 2FA) across an org",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Microsoft Word: converted-PDF and pasted-text rescue into clean, styled .docx",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Heroku (Platform API + Postgres + Pipelines) exit operator",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "AWS Health + deprecation radar across an AWS Organization",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Adobe Admin Console + User Management API (Creative Cloud Teams/Enterprise, incl. K-12 and agency seat estates)",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Voicemeeter (Banana / Potato) + Equalizer APO (Windows creator audio routing); PipeWire/WirePlumber as the Linux open-source sibling",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Microsoft Word (desktop, Windows/Mac): Compatibility Mode sunset for .doc and Word 2010-era .docx files",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Wildberries Seller + Ozon Seller (CIS marketplace seller back-offices)",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Office macro estate: VBA projects and .vbs/.wsf/.hta scripts that drive Excel, Word, Outlook and Access, facing VBScript deprecation and 64-bit Office",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Manager.io (free accounting; Desktop, Server and Cloud editions; closed source but free to self-host)",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Alfresco Community / Content Services (Hyland); Mayan EDMS as a sibling",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Oracle Analytics Cloud / Oracle Analytics Server Semantic Modeler (OBIEE successor; RPD-to-SMML)",
+    "date_seen": "2026-12-12"
   }
 ]
