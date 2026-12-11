@@ -7163,5 +7163,30 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "title": "oh-my-claudecode - teams-first multi-agent orchestration for Claude Code",
     "date_seen": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/BrunkenClaas/lx",
+    "title": "lx \u2014 72 composable LLM-powered CLI tools",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "url": "https://github.com/kisyntra/agent_sudo",
+    "title": "agent-sudo-mcp \u2014 MCP permission gateway",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "url": "https://github.com/cactus-compute/cactus",
+    "title": "cactus \u2014 sub-50MB on-device inference engine",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "url": "https://mcpservers.org/servers/rwnalds/engram",
+    "title": "engram \u2014 git-backed Markdown vault MCP server",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "url": "https://npm/package/@dial-coder/cli",
+    "title": "Dial Coder \u2014 terminal agent with dialectic review",
+    "date_seen": "2026-12-11"
   }
 ]
