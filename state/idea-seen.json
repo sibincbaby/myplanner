@@ -3618,5 +3618,53 @@
   {
     "app": "Sage 300 Construction and Real Estate (formerly Timberline): job-cost accounting for contractors and property firms",
     "date_seen": "2026-12-09"
+  },
+  {
+    "app": "Linux host firewalls (nftables / iptables-nft / firewalld / ufw, with Docker's iptables rules, fail2ban and CrowdSec)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "OpenSCAP + SCAP Security Guide (CIS / STIG / PCI-DSS hardening for RHEL, Ubuntu, Debian, SUSE, Rocky/Alma, Amazon Linux)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "JVM diagnostics stack (JDK Flight Recorder + jcmd, GC logs, thread/heap dumps, Eclipse MAT, async-profiler, JDK Mission Control)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "ServiceNow Reports + Performance Analytics (report builder, encoded queries, indicators, dashboards)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "Google Groups (Google Workspace) - collaborative inbox, posting and access policies, nested groups, group-as-shared-mailbox",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "Elementor (Free + Pro, Theme Builder; Divi / Bricks as sibling connectors)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "Excel and Google Sheets timesheets and shift-time arithmetic ('Punch-to-Pay Hours' engine): durations, overtime rules, rounding, midnight crossings, business-hours math",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "TechSmith Camtasia (project JSON, via pycamtasia / python-camtasia libraries)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "Todoist (filters, recurring due-date grammar, templates, labels, Sync API) with TickTick as a second connector",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "Baserow + NocoDB (open-source Airtable alternatives; Baserow as lead connector, NocoDB second)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "ServiceNow Knowledge Management (KB articles, user criteria, KCS lifecycle, review and retire workflow)",
+    "date_seen": "2026-12-11"
+  },
+  {
+    "app": "Dropshipping supplier stack: CJdropshipping Open API (plus AliExpress Dropshipping API / DSers) feeding a Shopify or WooCommerce store",
+    "date_seen": "2026-12-11"
   }
 ]
