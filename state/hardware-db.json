@@ -1088,11 +1088,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Same 'HY300' name as the H713 models but a different SoC, and the H713 Linux port does not apply. One owner reports serious security problems in the stock firmware (see BruBread/Hy300-Root README). Avoid it, or isolate it on the network."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Re-verified: Hy300-Root 9 stars, last push 2026-11-22; no change."
         }
       ]
     },
@@ -4401,7 +4405,8 @@
       "secure_boot": "none known",
       "alt_firmware": [
         "badge437 (BLE slideshow, OTA after first flash)",
-        "hanshow_packet_sniffer (passive RF sniffer)"
+        "hanshow_packet_sniffer (passive RF sniffer)",
+        "ZBee437 (Zigbee 3.0, Z2M converter, OTA feed)"
       ],
       "power": "battery",
       "evidence": "experimental",
@@ -4415,11 +4420,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-12-01",
           "text": "480x176 BWRY e-paper. First flash needs wired programmer; tested on one tag."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "New: steanlab/ZBEE437 (created 2026-11-30) adds Zigbee 3.0 firmware; first flash via RP2040 bridge + Python CLI only; web flasher is read-only backup. Battery CF332544 Li-CFx must be disconnected."
         }
       ]
     },
@@ -5871,7 +5880,8 @@
         "Stock Android 7.1.1 debloated to Android TV box (erikb-lab)",
         "LineageOS 22.2 / Android 15 on Linux 4.4.302",
         "Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture",
-        "OpenPod local collaboration/signage suite"
+        "OpenPod local collaboration/signage suite",
+        "One-KVM PoE+ IP-KVM on mainline 6.12.22 (birwin88)"
       ],
       "power": "12 V 2 A barrel (centre positive) or PoE+; ~6-10 W average per README",
       "evidence": "proven",
@@ -5885,11 +5895,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-12-04",
           "text": "Five repos in three weeks (2026-11-13 to 2026-12-03). Mainline 1080p60 HDMI capture verified on author's hardware. Used price seen only as a single eBay.de asking price (~US$30, ended); India not checked."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "New IP-KVM build (created 2026-12-09) and docs hub; Pod-Patcher, Solstice-Pod-Linux, Solstice-Pod-Android, OpenPod all pushed 2026-12-09. OpenPod adds dual-display."
         }
       ]
     },
@@ -9697,6 +9711,528 @@
           "text": "mi9-wifi-fpv (2026-12-06): the phone's own WCN3990 Wi-Fi chip receives analog 5.8 GHz FPV via firmware debug capture (PHYDBG2AXI) with stock signed firmware; tested with one 25 mW VTX at bench range. One phone/firmware/kernel combination only."
         }
       ]
+    },
+    {
+      "id": "dev-toss-front-gen1-5-plf02wh",
+      "name": "Toss Front 1.5 gen (PLF02WH) countertop payment terminal",
+      "maker": "Sunmi (for Toss Place)",
+      "model": "Toss Front",
+      "revision": "PLF02WH (1.5 gen); one repo labels its 1.5-gen unit PLF01WH",
+      "sector": "E",
+      "soc": "Rockchip RK3399",
+      "ram": "2 GB (per Sminho repo)",
+      "storage": "eMMC ~16 GB",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "micro-USB (MaskROM)",
+        "USB-C power",
+        "UART ttyS3 to secure payment coprocessor"
+      ],
+      "bootloader": "Rockchip MaskROM reachable (pad short or button); RKDevTool v2.96 write-by-address",
+      "secure_boot": "Not enforced for GSI boot per three repos",
+      "alt_firmware": [
+        "LineageOS 18.1 GSI (jshsakura one-click tool, toss-front-stream-deck)",
+        "LineageOS 23.2 / Android 16 GSI on LineageOS 20 vendor (Sminho)"
+      ],
+      "power": "USB-C",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Korea-only payment terminal; payment function is lost after flashing. Stock: Android 11 build 799, kernel 4.19.193, 800x1280. Repeated on at least two units (toss-front-stream-deck tested.md). Not sold in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-toss-front-gen2-plf20wh",
+      "name": "Toss Front 2nd gen (PLF20WH) payment terminal",
+      "maker": "Sunmi (for Toss Place)",
+      "model": "Toss Front",
+      "revision": "PLF20WH (2nd gen)",
+      "sector": "E",
+      "soc": "Qualcomm 'khaje' platform (per repo)",
+      "ram": "not verified",
+      "storage": "UFS ~32 GB",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB (EDL 05c6:9008 via button under bottom cover)"
+      ],
+      "bootloader": "EDL Sahara/Firehose reachable without disassembly; ABL build 2025-05-09",
+      "secure_boot": "Not verified; installer stops on ABL builds other than the one analysed",
+      "alt_firmware": [
+        "LineageOS 23.2 with Google Play (toss-front-stream-deck, one unit)"
+      ],
+      "power": "USB-C",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "One unit: backup, install, first boot, Play Store present. Deck app, Google login and restore to stock untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-pax-d177-mh1903",
+      "name": "PAX D177 payment terminal",
+      "maker": "PAX Technology",
+      "model": "D177",
+      "revision": "not specified",
+      "sector": "E",
+      "soc": "MegaHunt MH1903 (Cortex-M, 1 MiB RAM, 1 MiB internal flash)",
+      "ram": "1 MiB",
+      "storage": "1 MiB internal + external SPI NOR (JEDEC 20 40 17)",
+      "connectivity": "not verified",
+      "interfaces": [
+        "UART0 bootloader (115200 8N1)",
+        "ST7735 160x128 LCD",
+        "keypad matrix",
+        "buzzer (PWM)"
+      ],
+      "bootloader": "UART bootloader accepts uploads via air105-uploader (one unit, needed erase-ACK fix)",
+      "secure_boot": "Not documented in SimpleDoom",
+      "alt_firmware": [
+        "SimpleDoom (bare-metal DoomGeneric)",
+        "d177-crasharalho (2025, display/keypad bring-up)"
+      ],
+      "power": "not verified",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Doom runs at ~5-6 FPS on one bench unit (2026-12-04 log). Keypad map incomplete. India: sister model D180 is sold on Flipkart/Amazon.in per search; D177 India price not checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-verifone-vx820",
+      "name": "Verifone VX820 PIN pad (VX series)",
+      "maker": "Verifone",
+      "model": "VX820",
+      "revision": "not specified",
+      "sector": "E",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "RS-232 / USB-serial",
+      "interfaces": [
+        "serial XDL download mode"
+      ],
+      "bootloader": "XDL download mode (banner VFI,VX820,XDL,...)",
+      "secure_boot": "Signed apps expected; unsigned-code path not verified",
+      "alt_firmware": [
+        "VXWorkstation (Windows XDL GUI)",
+        "vx_pos_hacks / pyxdl (ThomasRinsma)"
+      ],
+      "power": "not verified",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "VXWorkstation is a management GUI only; does not by itself bypass signing."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-stellar-xl3n-e31pa",
+      "name": "Hanshow Stellar-XL-3N@ E31PA 4.2-inch BWR ESL",
+      "maker": "Hanshow",
+      "model": "Stellar-XL-3N@",
+      "revision": "E31PA",
+      "sector": "B",
+      "soc": "Telink TLSR825x (ZigbeeTLc-based firmware)",
+      "ram": "not verified",
+      "storage": "on-chip",
+      "connectivity": "proprietary 2.4 GHz -> Zigbee 3.0 after flash; NFC (ST25DV)",
+      "interfaces": [
+        "SWS",
+        "NRST",
+        "reed switch PC5",
+        "red LED PD2"
+      ],
+      "bootloader": "Wired SWire first flash",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ZBee420 (Zigbee 3.0 end device)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "400x300 BWR (UC8176/IL0398). Built-in reed switch makes it a door/window sensor with a display. Repo created 2026-12-09, 0 stars."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-stellar-pro-420rn-d5lw",
+      "name": "Hanshow Stellar Pro 420R-N (D5LW) 4.2-inch BWR ESL",
+      "maker": "Hanshow",
+      "model": "Stellar Pro 420R-N",
+      "revision": "D5LW",
+      "sector": "B",
+      "soc": "Telink TLSR825x",
+      "ram": "not verified",
+      "storage": "on-chip + external SPI NOR",
+      "connectivity": "Zigbee 3.0 after flash; NFC (ST25DV)",
+      "interfaces": [
+        "SWS",
+        "NRST"
+      ],
+      "bootloader": "Wired SWire first flash",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ZBee420RN"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "SSD1683 400x300 BWR."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-stellar-el5102-213",
+      "name": "Hanshow Stellar 2.13-inch ESL (board HS_EL5102-0_V2-4)",
+      "maker": "Hanshow",
+      "model": "Stellar 2.13",
+      "revision": "HS_EL5102-0_V2-4",
+      "sector": "B",
+      "soc": "TI MSP430G2755 + AMICCOM A7106 radio",
+      "ram": "on-chip",
+      "storage": "on-chip flash",
+      "connectivity": "A7106 (proprietary); WiFi only via attached ESP32",
+      "interfaces": [
+        "Spy-Bi-Wire (TEST/NRST pads)"
+      ],
+      "bootloader": "Flash dump/erase/write via SBW from ESP32-S3 (no LaunchPad)",
+      "secure_boot": "none observed (JTAG fuse readable)",
+      "alt_firmware": [
+        "hanshow-eink-esl-msp430-esp32-spybiwire (ESP32-S3 WiFi editor)"
+      ],
+      "power": "coin cells / 3.3V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "250x122 HINK-E0213A04. Author destroyed one tag by tearing the NRST pad; hot-glue wires. Claude-co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-zkong-zkc26b-nae4",
+      "name": "ZKONG ZKC26B-NAE4 ESL",
+      "maker": "ZKONG",
+      "model": "ZKC26B",
+      "revision": "NAE4",
+      "sector": "B",
+      "soc": "OnMicro OM6626B",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD"
+      ],
+      "bootloader": "SWD flash",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "OpenDisplay-OM6626B port"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "152x296 four-colour JD79661 + RGB LED; BLE image upload tested on hardware (single repo, 1 commit)."
+        }
+      ]
+    },
+    {
+      "id": "dev-hx-et0240bnid-da14585",
+      "name": "HX-ET0240BNID-B 2.4-inch LCD shelf label",
+      "maker": "unknown (HX)",
+      "model": "HX-ET0240BNID-B",
+      "revision": "V1.0",
+      "sector": "B",
+      "soc": "Dialog DA14585",
+      "ram": "not verified",
+      "storage": "512 KiB FM25Q04 SPI flash",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD (assumed, not verified)"
+      ],
+      "bootloader": "not documented here",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "esl-panel-da14585 (dual-image BLE secondary display firmware)"
+      ],
+      "power": "not verified",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "320x240 ST7789 colour LCD ESL; BLE GATT dirty-rectangle protocol; watchdog hotfix verified on board."
+        }
+      ]
+    },
+    {
+      "id": "dev-paloalto-pa200",
+      "name": "Palo Alto Networks PA-200 firewall",
+      "maker": "Palo Alto Networks",
+      "model": "PA-200",
+      "revision": "not specified",
+      "sector": "C",
+      "soc": "Cavium OCTEON II CN6320 (2x 800 MHz MIPS64)",
+      "ram": "4 GB DDR3 ECC (8 GB tested with 2nd DIMM)",
+      "storage": "16 GB SATA SSD (swappable)",
+      "connectivity": "4x GbE",
+      "interfaces": [
+        "serial console",
+        "SATA",
+        "DDR3 DIMM slot"
+      ],
+      "bootloader": "Stock U-Boot fallback boots /boot/vmlinux.oct2-mp from SSD; no NOR write",
+      "secure_boot": "n/a for SSD path",
+      "alt_firmware": [
+        "OpenWrt 24.10 (Linux 6.6) port by ph7ti"
+      ],
+      "power": "not verified",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Revert = swap original SSD back. Reverse-engineered LCMXO640C CPLD LEDs, fan control. Single developer, 1 star."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-ilce7m4-a7iv",
+      "name": "Sony a7 IV (ILCE-7M4) camera",
+      "maker": "Sony",
+      "model": "ILCE-7M4",
+      "revision": "firmware 6.02",
+      "sector": "G",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi, USB",
+      "interfaces": [
+        "SD update package"
+      ],
+      "bootloader": "Requires separate verifier patch (Erlla project) before patched BODYDATA.DAT is accepted",
+      "secure_boot": "Vendor-signed updates; bypass not verified by this run",
+      "alt_firmware": [
+        "A7 IV Video Extensions (4K Full 50/60p, 3.5K 3:2 open gate, custom 3D-LUT)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "README warns against use on work bodies; heat stability and per-frame exposure at 59.94p not yet validated. Brick risk."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echodot-2gen-biscuit",
+      "name": "Amazon Echo Dot 2nd gen (biscuit)",
+      "maker": "Amazon",
+      "model": "Echo Dot",
+      "revision": "2nd gen (biscuit)",
+      "sector": "A",
+      "soc": "MediaTek (keypad node mt6779-keypad per dotdot README)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "action button",
+        "LED ring",
+        "mic array"
+      ],
+      "bootloader": "Nura/postmarketOS installer exists (liamtw22/pmaports-biscuit)",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "Nura / postmarketOS",
+        "dotdot voice satellite"
+      ],
+      "power": "micro-USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "dotdot turns it into a Wi-Fi voice satellite for any OpenAI-compatible STT/LLM/TTS stack; on-device 'Hey Dot' wake word via sherpa-onnx. Installer not independently verified."
+        }
+      ]
+    },
+    {
+      "id": "dev-google-homemini-gen1-nestmini-gen2",
+      "name": "Google Home Mini (Gen1) / Nest Mini (Gen2)",
+      "maker": "Google",
+      "model": "Home Mini / Nest Mini",
+      "revision": "Gen1 / Gen2",
+      "sector": "A",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "Wi-Fi, Cast",
+      "interfaces": [],
+      "bootloader": "stock firmware unchanged",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "Spoofoogle (local Whisper/Piper bridge on stock firmware)"
+      ],
+      "power": "USB/DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Uses a TLS compatibility mechanism with a known revoked intermediate certificate; acceptance depends on speaker firmware. Alpha."
+        }
+      ]
     }
   ],
   "projects": [
@@ -11017,8 +11553,8 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 432,
-      "last_commit": "2026-11-21",
+      "stars": 456,
+      "last_commit": "2026-12-09",
       "archived": false,
       "momentum": "rising",
       "works": "Resource hub: 270+ firmwares, flasher, SysEx docs",
@@ -11026,7 +11562,7 @@
       "score": 7,
       "confidence": "high",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-11-22",
@@ -11041,8 +11577,8 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 763,
-      "last_commit": "2026-11-15",
+      "stars": 834,
+      "last_commit": "2026-11-27",
       "archived": false,
       "momentum": "rising",
       "works": "Custom firmware, base for many forks",
@@ -11050,7 +11586,7 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-11-22",
@@ -11217,16 +11753,16 @@
       "devices": [
         "dev-txcz-hy300-rk3326"
       ],
-      "stars": 8,
-      "last_commit": "2026-11-21",
+      "stars": 9,
+      "last_commit": "2026-11-22",
       "archived": false,
-      "momentum": "rising",
+      "momentum": "steady",
       "works": "Persistent ADB + root on one RK3326 unit",
       "ai_assisted": false,
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-11-22",
@@ -15565,7 +16101,7 @@
         "dev-mersive-solsticepod-gen3-sp8096"
       ],
       "stars": 13,
-      "last_commit": "2026-11-22",
+      "last_commit": "2026-11-23",
       "archived": false,
       "momentum": "rising",
       "works": "Stock Android 7.1.1 over adb + RAM-booted signed TWRP; 4K VP9 30fps 0 dropped frames shown; HDMI-in app",
@@ -15573,7 +16109,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "notes": [
         {
           "date": "2026-12-04",
@@ -15589,7 +16125,7 @@
         "dev-mersive-solsticepod-gen3-sp8096"
       ],
       "stars": 1,
-      "last_commit": "2026-12-03",
+      "last_commit": "2026-12-09",
       "archived": false,
       "momentum": "rising",
       "works": "Android 15 on Linux 4.4.302 using LG G5 / Mi 5 donors; built via FT232H UART + fastboot boot",
@@ -15597,7 +16133,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "notes": []
     },
     {
@@ -15607,8 +16143,8 @@
       "devices": [
         "dev-mersive-solsticepod-gen3-sp8096"
       ],
-      "stars": 1,
-      "last_commit": "2026-12-03",
+      "stars": 2,
+      "last_commit": "2026-12-09",
       "archived": false,
       "momentum": "rising",
       "works": "Debian 12 on mainline 6.12.22; Adreno 530 freedreno, dual HDMI, 1080p60 HDMI-in capture + 48 kHz audio via TC358840",
@@ -15616,7 +16152,7 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "notes": []
     },
     {
@@ -15626,8 +16162,8 @@
       "devices": [
         "dev-mersive-solsticepod-gen3-sp8096"
       ],
-      "stars": 1,
-      "last_commit": "2026-11-28",
+      "stars": 2,
+      "last_commit": "2026-12-09",
       "archived": false,
       "momentum": "rising",
       "works": "Rust flasher/backup tool; Android 15 TV, Debian desktop, Debian+Docker targets",
@@ -15635,7 +16171,7 @@
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "notes": []
     },
     {
@@ -15646,7 +16182,7 @@
         "dev-mersive-solsticepod-gen3-sp8096"
       ],
       "stars": 1,
-      "last_commit": "2026-12-03",
+      "last_commit": "2026-12-09",
       "archived": false,
       "momentum": "rising",
       "works": "Go app: browser WebRTC sharing, HDMI-in MJPEG, uxplay AirPlay, usbip BYOM, MQTT HA discovery, fleet controller; created 2026-12-03",
@@ -15654,7 +16190,7 @@
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-12-04",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-11",
       "notes": []
     },
     {
@@ -19479,6 +20015,387 @@
       "first_seen": "2026-12-10",
       "last_verified": "2026-12-10",
       "notes": []
+    },
+    {
+      "id": "proj-github-sminho-lineageos-23.2-for-toss-device",
+      "name": "LineageOS 23.2 for Toss Front",
+      "url": "https://github.com/Sminho/LineageOS-23.2-for-Toss-Device",
+      "devices": [
+        "dev-toss-front-gen1-5-plf02wh"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android 16 GSI over LineageOS 20 vendor; super grown 2->4 GiB with recomputed GPT; flash by LBA in RKDevTool",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-jshsakura-toss-front-1.5-lineageos",
+      "name": "Toss Front 1.5 LineageOS one-click tool",
+      "url": "https://github.com/jshsakura/toss-front-1.5-lineageos",
+      "devices": [
+        "dev-toss-front-gen1-5-plf02wh"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Windows tool: download (SHA-256), driver, backup, build, flash, wipe, restore stock; LineageOS 18.1 + Pico GApps on build 424",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "All 4 commits co-authored by Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sminho-toss-front-smart-panel",
+      "name": "Toss Smart Panel",
+      "url": "https://github.com/Sminho/toss-front-smart-panel",
+      "devices": [
+        "dev-toss-front-gen1-5-plf02wh"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Photo frame + big-tile launcher with camera motion wake; Magisk module talks to secure payment coprocessor over ttyS3 @921600 for card-present detection only",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-beomyoonheo-toss-front-stream-deck",
+      "name": "Toss Front Stream Deck",
+      "url": "https://github.com/BeomyoonHeo/toss-front-stream-deck",
+      "devices": [
+        "dev-toss-front-gen1-5-plf02wh",
+        "dev-toss-front-gen2-plf20wh"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "C# installer tf.exe (MaskROM gen1/1.5, EDL gen2) + deck app + Mac/Windows companion with signed/encrypted protocol",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-steanlab-zbee437",
+      "name": "ZBee437",
+      "url": "https://github.com/steanlab/ZBEE437",
+      "devices": [
+        "dev-hanshow-nebular-pro-437q-n"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Zigbee 3.0 firmware for Nebular Pro 437Q-N with Z2M converter, HA blueprints, OTA feed; RP2040 SWire flasher with dual backup",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-steanlab-zbee420",
+      "name": "ZBee420",
+      "url": "https://github.com/steanlab/ZBee420",
+      "devices": [
+        "dev-hanshow-stellar-xl3n-e31pa",
+        "dev-hanshow-stellar-pro-420rn-d5lw"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Zigbee 3.0 end-device firmware for 4.2-inch Stellar tags; reed switch on XL-3N",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-the-chri-hanshow-eink-esl-msp430-esp32-spybiwire",
+      "name": "Hanshow MSP430 ESL via ESP32 Spy-Bi-Wire",
+      "url": "https://github.com/The-Chri/hanshow-eink-esl-msp430-esp32-spybiwire",
+      "devices": [
+        "dev-hanshow-stellar-el5102-213"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32-S3 bit-bangs SBW (Replicator430 port) to dump/erase/write MSP430G2755; WiFi image editor",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Both commits co-authored by Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thelok1s-opendisplay-om6626b",
+      "name": "OpenDisplay for ZKC26B",
+      "url": "https://github.com/thelok1s/OpenDisplay-OM6626B",
+      "devices": [
+        "dev-zkong-zkc26b-nae4"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-02",
+      "archived": false,
+      "momentum": "steady",
+      "works": "OpenDisplay BLE firmware port to OnMicro OM6626B",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-huang22333-esl-panel-da14585",
+      "name": "ESL-Panel DA14585",
+      "url": "https://github.com/Huang22333/esl-panel-da14585",
+      "devices": [
+        "dev-hx-et0240bnid-da14585"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-01",
+      "archived": false,
+      "momentum": "steady",
+      "works": "BLE secondary-display firmware for a 2.4-inch LCD ESL",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-teskeslab-simpledoom",
+      "name": "SimpleDoom",
+      "url": "https://github.com/TeskesLab/SimpleDoom",
+      "devices": [
+        "dev-pax-d177-mh1903"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Bare-metal Doom on PAX D177 MH1903 with WAD in SPI NOR, buzzer PCM",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-racerxdl-d177-crasharalho",
+      "name": "D177 Crasharalho",
+      "url": "https://github.com/racerxdl/d177-crasharalho",
+      "devices": [
+        "dev-pax-d177-mh1903"
+      ],
+      "stars": 7,
+      "last_commit": "2025-07-22",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Earlier D177 display/keypad bring-up reused by SimpleDoom",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-ralseimai-vxworkstation",
+      "name": "Verifone VX Workstation",
+      "url": "https://github.com/ralseimai/VXWorkstation",
+      "devices": [
+        "dev-verifone-vx820"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Windows XDL upload/identify/console tool for Verifone VX terminals",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-ph7ti-port_openwrt_to_pa200",
+      "name": "OpenWrt for Palo Alto PA-200",
+      "url": "https://github.com/ph7ti/port_openwrt_to_pa200",
+      "devices": [
+        "dev-paloalto-pa200"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt 24.10 on OCTEON II, both cores, ECC RAM, CPLD LEDs, fan control, no U-Boot change",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-xcsilent-a7iv-video-extensions",
+      "name": "A7 IV Video Extensions",
+      "url": "https://github.com/xcsilent/a7iv-video-extensions",
+      "devices": [
+        "dev-sony-ilce7m4-a7iv"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Patched Sony 6.02 firmware: 4K Full 50/60p HEVC, 3.5K 3:2 open gate, 3.5K-to-HD, bad-pixel mapping, custom LUTs",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-sai2fast-zword",
+      "name": "Zword",
+      "url": "https://github.com/sai2fast/zword",
+      "devices": [],
+      "stars": 2201,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust decompiler with native MCP server for AI agents; claims whole-binary decompilation and 53-33 win vs Ghidra in its own benchmark",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Star count (2,201 in 4 days) is unusually fast; benchmarks are self-reported. Not run here."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-buddyh-dotdot",
+      "name": "dotdot",
+      "url": "https://github.com/buddyh/dotdot",
+      "devices": [
+        "dev-amazon-echodot-2gen-biscuit"
+      ],
+      "stars": 41,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust voice-satellite bridge for postmarketOS Echo Dot 2nd gen",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-bskrobek-spoofoogle",
+      "name": "Spoofoogle",
+      "url": "https://github.com/bskrobek/spoofoogle",
+      "devices": [
+        "dev-google-homemini-gen1-nestmini-gen2"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Local voice assistant using stock Google Home Mini/Nest Mini wake word, Whisper, Piper, HA",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
+    },
+    {
+      "id": "proj-github-birwin88-solstice-pod-onekvm",
+      "name": "Solstice Pod One-KVM",
+      "url": "https://github.com/birwin88/solstice-pod-onekvm",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PoE+ 1080p IP-KVM on mainline 6.12.22: HDMI-in, USB-C HID/mass storage gadget, Venus H.264 ~57 fps",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": [
+        {
+          "date": "2026-12-11",
+          "text": "Warns of USB-C VBUS backfeed under PoE and lockups at 1.25 GHz OPP."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-notadeviamameatpopsicle-solstice-pod-hub",
+      "name": "Solstice Pod Hub",
+      "url": "https://github.com/NotADevIAmaMeatPopsicle/Solstice-Pod-Hub",
+      "devices": [
+        "dev-mersive-solsticepod-gen3-sp8096"
+      ],
+      "stars": null,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Docs hub: teardown, UART, Android 15, Linux 6.12, OpenPod, 3D enclosure",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "notes": []
     }
   ],
   "discussions": [
@@ -19908,6 +20825,27 @@
       "title": "Shramko analog link running status log",
       "date": "2026-12-10",
       "first_seen": "2026-12-10"
+    },
+    {
+      "id": "disc-github-toss-stream-deck-tested",
+      "url": "https://github.com/BeomyoonHeo/toss-front-stream-deck/blob/main/docs/tested.md",
+      "title": "Toss Front stream deck: what was and was not verified per generation",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "disc-github-simpledoom-d177-progress",
+      "url": "https://github.com/TeskesLab/SimpleDoom/blob/main/docs/progress.md",
+      "title": "SimpleDoom D177 development log (bootloader upload failures, keypad discrepancy, WAD stalls)",
+      "date": "2026-12-04",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "disc-github-toss-card-reader-protocol",
+      "url": "https://github.com/Sminho/toss-front-smart-panel/blob/main/docs/card-reader-protocol.md",
+      "title": "Toss Front secure-coprocessor UART protocol notes (detection only)",
+      "date": "2026-12-06",
+      "first_seen": "2026-12-11"
     }
   ]
 }
