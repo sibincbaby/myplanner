@@ -7188,5 +7188,55 @@
     "url": "https://npm/package/@dial-coder/cli",
     "title": "Dial Coder \u2014 terminal agent with dialectic review",
     "date_seen": "2026-12-11"
+  },
+  {
+    "url": "https://github.com/wrong-nebula/forma",
+    "title": "wrong-nebula/forma \u2014 headless 3D modelling for AI agents (Rust + MCP)",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/abpandey-dev/agent-memory-engine",
+    "title": "abpandey-dev/agent-memory-engine \u2014 hybrid graph + keyword agent memory MCP",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/JayDev-27/claude-desktop-ditto",
+    "title": "JayDev-27/claude-desktop-ditto \u2014 macOS desktop wrapper for Claude Code + Codex + OpenCode",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/mnemoverse/mcp-memory-server",
+    "title": "mnemoverse/mcp-memory-server \u2014 hosted MCP memory with feedback reranking",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/BennettXai/FounderOS",
+    "title": "BennettXai/FounderOS \u2014 AI command center for solo founders (Go)",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "title": "MervinPraison/PraisonAI \u2014 multi-agent framework, MIT, local/offline capable",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/openai/symphony",
+    "title": "openai/symphony \u2014 Codex orchestration via Linear/GitHub Issues as state machine",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/Automattic/symphony",
+    "title": "Automattic/symphony \u2014 fork of OpenAI Symphony with optional quality gate",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/dan-calin/shared-agent-memory",
+    "title": "dan-calin/shared-agent-memory \u2014 shared knowledge graph across MCP coding agents",
+    "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/jayzeng/agentmemory",
+    "title": "jayzeng/agentmemory \u2014 local-first markdown agent memory for Claude Code / Codex",
+    "date_seen": "2026-12-12"
   }
 ]
