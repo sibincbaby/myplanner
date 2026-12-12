@@ -7238,5 +7238,55 @@
     "url": "https://github.com/jayzeng/agentmemory",
     "title": "jayzeng/agentmemory \u2014 local-first markdown agent memory for Claude Code / Codex",
     "date_seen": "2026-12-12"
+  },
+  {
+    "url": "https://github.com/caesarnine/wisp",
+    "title": "Wisp \u2013 one inbox for all your coding agents",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/rabira-hierpa/nightshift",
+    "title": "nightshift \u2013 overnight coding agents inside your subscriptions",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/jaeil-park/duet-room",
+    "title": "duet-room \u2013 async group chat for a human and their AI agents",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/demondevx/diffduel",
+    "title": "Diffduel \u2013 race Claude, Codex and Gemini in isolated git worktrees",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/codemasteroy/kirja",
+    "title": "Kirja \u2013 immutable SQLite bookkeeping in Rust with Typst and local MCP",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/FC2866/cc-ledger",
+    "title": "cc-ledger \u2013 offline encrypted personal expense ledger (Flutter + SQLite)",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/bizbooks-pro/bizbooks-pro-mcp",
+    "title": "BizBooks Pro MCP \u2013 read-only plugin for Claude over your books",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/DogukanK/wrapped-for-claude",
+    "title": "wrapped-for-claude \u2013 local-first year in review for Claude Code",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/sx4im/replaylens",
+    "title": "ReplayLens \u2013 local DevTools for Claude Code JSONL sessions",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/sohaibt/sideledger",
+    "title": "Sideledger \u2013 per-turn receipt of what Claude Code changed outside Git",
+    "date_seen": "2026-12-13"
   }
 ]
