@@ -3714,5 +3714,53 @@
   {
     "app": "Oracle Analytics Cloud / Oracle Analytics Server Semantic Modeler (OBIEE successor; RPD-to-SMML)",
     "date_seen": "2026-12-12"
+  },
+  {
+    "app": "Salesforce legacy automation retirement: Workflow Rules + Process Builder to Flow migration operator",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Amazon SageMaker AI (Studio, Training Jobs, Endpoints, Inference Components) - 'ML Infra Doctor', with Vertex AI and Azure ML as later connectors",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "freee Accounting and Money Forward Cloud Accounting (Japan SME accounting) - 'Kaikei Operator'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Excel / Google Sheets / CSV data masking - 'Spreadsheet Safe-Share' (reversible pseudonymization)",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Lottie / dotLottie animation toolchain (After Effects Bodymovin export, lottie-web, python-lottie, dotlottie-js) - 'Motion Handoff Doctor'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Topaz Video AI + Topaz Photo AI (CLI-driven enhancement pipelines) - 'Enhancement Director'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Indonesia Coretax (DJP e-Faktur / withholding-slip XML import) with Mekari Jurnal and Accurate Online as source ledgers - 'Coretax Filing Operator'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Bazel (Bzlmod / MODULE.bazel, BUILD files, Bazel Central Registry) - 'Bzlmod Migrator'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Microsoft Outlook PST data files (with Exchange Online / Gmail as import targets) - 'PST Liberator'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Microsoft Word / Google Docs - academic and legal 'Scholarly Apparatus' operator (footnotes, citations, bibliography, APA/MLA/Chicago compliance)",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "ServiceNow GRC / Integrated Risk Management (Policy & Compliance, Risk, Audit Management, Vendor Risk) - 'Control Cartographer'",
+    "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Sumo Logic (Log Analytics, Flex licensing/scan credits, Field Extraction Rules, Partitions, Monitors) - 'Scan-Credit Detective and Query Smith'",
+    "date_seen": "2026-12-13"
   }
 ]
