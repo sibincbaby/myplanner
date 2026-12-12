@@ -690,7 +690,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-12",
       "notes": [
         {
           "date": "2026-11-21",
@@ -699,6 +699,10 @@
         {
           "date": "2026-12-05",
           "text": "Ecosystem growth: 8+ new third-party NEMESIS packages created 2026-11-17 to 2026-11-25 (JMK Gen5W 53 stars, ccnc-gen5w 27)."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "NDG: RAM-only, no-vendor-files add-on pack tested on Hyundai Inster (sw 260128) — reversible alternative to the NEMESIS root."
         }
       ]
     },
@@ -6316,11 +6320,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-12",
       "notes": [
         {
           "date": "2026-12-05",
           "text": "Wired Android Auto beta, car-tested on a few cars in November 2026."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "nbt-id4-carplay: wired CarPlay on NBT non-EVO ID4 via Carlinkit; 12/12 commits Claude Sonnet."
         }
       ]
     },
@@ -6586,11 +6594,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-12",
       "notes": [
         {
           "date": "2026-12-05",
           "text": "Tested on two cars (US and EU TT). 104/119 commits Claude-coauthored."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "mhi2-wireless-carplay adds dongle-free wireless CarPlay on MHI2 fw MU1161."
         }
       ]
     },
@@ -10233,6 +10245,235 @@
           "text": "Uses a TLS compatibility mechanism with a known revoked intermediate certificate; acceptance depends on speaker firmware. Alpha."
         }
       ]
+    },
+    {
+      "id": "dev-psa-stellantis-nac-imx6",
+      "name": "PSA/Stellantis NAC head unit",
+      "maker": "PSA/Stellantis",
+      "model": "NAC (Navigation Audio Connectee)",
+      "revision": "Wave 2/3/4, AIO",
+      "sector": "F",
+      "soc": "NXP i.MX6",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 2.4GHz, BT",
+      "interfaces": [
+        "USB host"
+      ],
+      "bootloader": "locked vendor BSP",
+      "secure_boot": "n/a (kernel 3.10)",
+      "alt_firmware": [
+        "root via open-my-nac USB usbserial overflow"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "ESP32-S3 fake PL2303 descriptor overflows usbserial driver -> root shell on :31337, then SSH over the board's Wi-Fi. Two geometries auto-selected (3.10.53-rt56 slot25 / 3.10.17-rt12 slot17); Wave1 TBC. One shot per boot. Builds on jcmfernandes/psa-nac-usbserial-overflow."
+        }
+      ]
+    },
+    {
+      "id": "dev-bmw-entrynav2-entryevo",
+      "name": "BMW/MINI EntryNav2 (EntryEvo)",
+      "maker": "BMW",
+      "model": "EntryNav2 / EntryEvo",
+      "revision": "sw 202402191339",
+      "sector": "F",
+      "soc": "(Linux-based entry iDrive)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "USB",
+        "i2c-0 Apple auth chip 0x10",
+        "ENET"
+      ],
+      "bootloader": "vendor",
+      "secure_boot": "",
+      "alt_firmware": [
+        "wired CarPlay port (entry-carplay, Linux port of nbt_carplay)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "entry-carplay: bench-only, never used in a car. Pairing/iAP2/CarPlay picture/touch/iDrive work; speaker audio not yet, mic untried."
+        }
+      ]
+    },
+    {
+      "id": "dev-ford-sync3-apim-omap5432",
+      "name": "Ford SYNC 3 APIM",
+      "maker": "Ford",
+      "model": "SYNC 3 (APIM NU5T-14G381-AD)",
+      "revision": "SYNC 3.4.23188",
+      "sector": "F",
+      "soc": "TI OMAP5432",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "vendor",
+      "secure_boot": "",
+      "alt_firmware": [
+        "QEMU emulation (synemu3)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "synemu3 emulates the OMAP5432 board in QEMU from the official update package (SHA-256 pinned); develop mods on a laptop. 23/23 commits Claude-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-android-headunit-armv7",
+      "name": "Generic armeabi-v7a Android head unit",
+      "maker": "generic",
+      "model": "Android 12 aftermarket head unit",
+      "revision": "armeabi-v7a (32-bit)",
+      "sector": "F",
+      "soc": "low-end automotive SoC (GPU TFLite capable)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT, GPS",
+      "interfaces": [
+        "USB",
+        "HDMI varies"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "Lajur runs YOLOv8n INT8 GPU detector + offline plate OCR + 3D OSM on a cheap 32-bit head unit: cheap edge-AI target, widely available incl. India."
+        }
+      ]
+    },
+    {
+      "id": "dev-toyota-entune3-rcar-e2",
+      "name": "Toyota Entune 3.0 head unit",
+      "maker": "Toyota/Pioneer",
+      "model": "Entune 3.0 Audio/Audio Plus/Premium",
+      "revision": "US 2018-2022",
+      "sector": "F",
+      "soc": "Renesas R-Car E2",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "vendor",
+      "secure_boot": "",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "entune3-headunits: documentation/ID effort (model-ID tables, update path, chips, licences). Research only, no unlock yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-toyota-kline-obd-gauge-cyd",
+      "name": "ESP32 CYD OBD gauge (K-line Toyota)",
+      "maker": "DIY (orangemtbrider)",
+      "model": "Hakari Gauge on ESP32-2432S028R",
+      "revision": "1999 4Runner 5VZ-FE",
+      "sector": "F",
+      "soc": "ESP32",
+      "ram": "",
+      "storage": "",
+      "connectivity": "classic BT (OBD)",
+      "interfaces": [
+        "OBD-II"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "~$60 CAD plug-in dash showing trans-fluid temp the factory gauges hide; needs classic-BT OBD adapter (BLE won't pair). 17/24 commits AI."
+        }
+      ]
     }
   ],
   "projects": [
@@ -11601,7 +11842,7 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 851,
+      "stars": 1004,
       "last_commit": "2026-11-04",
       "archived": false,
       "momentum": "steady",
@@ -11610,11 +11851,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-12",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-10-04."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "Re-verified: 1004 stars, alive, not archived."
         }
       ]
     },
@@ -11625,8 +11870,8 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 246,
-      "last_commit": "2026-11-21",
+      "stars": 277,
+      "last_commit": "2026-11-29",
       "archived": false,
       "momentum": "rising",
       "works": "909/808/303 groovebox firmware",
@@ -11634,11 +11879,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-12",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-10-04."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "Re-verified: 277 stars, alive."
         }
       ]
     },
@@ -11649,8 +11898,8 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 304,
-      "last_commit": "2026-11-21",
+      "stars": 385,
+      "last_commit": "2026-12-11",
       "archived": false,
       "momentum": "rising",
       "works": "Emulator running FM-1 firmwares unchanged in browser",
@@ -11658,11 +11907,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-12",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-10-12."
+        },
+        {
+          "date": "2026-12-12",
+          "text": "Re-verified: 385 stars, freshly pushed 2026-12-11, active."
         }
       ]
     },
@@ -20396,6 +20649,266 @@
       "first_seen": "2026-12-11",
       "last_verified": "2026-12-11",
       "notes": []
+    },
+    {
+      "id": "proj-github-ludwig-v-open-my-nac",
+      "name": "open-my-nac",
+      "url": "https://github.com/ludwig-v/open-my-nac",
+      "devices": [
+        "dev-psa-stellantis-nac-imx6"
+      ],
+      "stars": 45,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32-S3 USB overflow roots PSA/Stellantis NAC; root shell + SSH over Wi-Fi",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "45 stars/8 forks in 2 days, GPL-2.0. Whole project AI-assisted per README. Follow-up to jcmfernandes exploit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-cohaolain-ndg",
+      "name": "NDG (Gen5W open add-ons)",
+      "url": "https://github.com/cohaolain/ndg",
+      "devices": [
+        "dev-hyundai-kia-gen5w-s5w-m"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "RAM-only dashboards/preconditioning/CAN-RX on Hyundai Gen5W; ships no vendor files",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "GPL-3.0. Tested on Hyundai Inster sw 260128. Tested/expected/untested/theory gating; 3D-High CAN TX marked theory, never run."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-carp3-synemu3",
+      "name": "synemu3",
+      "url": "https://github.com/carp3/synemu3",
+      "devices": [
+        "dev-ford-sync3-apim-omap5432"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "QEMU emulator boots real Ford SYNC 3 firmware on macOS",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "23/23 commits Claude Opus 5.5. One pinned firmware (3.4.23188). Ships no Ford code."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-deeeznuds-nbt-id4-carplay",
+      "name": "nbt-id4-carplay",
+      "url": "https://github.com/deeeznuds/nbt-id4-carplay",
+      "devices": [
+        "dev-bmw-nbt-hu-nbt"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wired CarPlay on BMW NBT (non-EVO ID4) via Carlinkit dongle; QNX toolchain",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "12/12 commits Claude Sonnet 5. Needs NBT root SSH + BimmerCode flags."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-deathwalker80-entry-carplay",
+      "name": "entry-carplay",
+      "url": "https://github.com/deathwalker80/entry-carplay",
+      "devices": [
+        "dev-bmw-entrynav2-entryevo"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wired CarPlay on BMW EntryNav2 (Linux port of nbt_carplay); bench-only",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "Never used in a car. Bench: pairing/iAP2/picture/touch/iDrive OK; no speaker audio yet. 1 commit Claude-co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-chrzanowy-mhi2-wireless-carplay",
+      "name": "mhi2-wireless-carplay",
+      "url": "https://github.com/chrzanowy/mhi2-wireless-carplay",
+      "devices": [
+        "dev-audi-mhi2-mu1462"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Dongle-free wireless CarPlay on VW MIB2 High (MHI2), fw MU1161, own AirPlay receiver",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "GPL-3.0. Updates MHI2 tracking (was MU1462) with a no-dongle wireless path."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-malikabdl-lajur",
+      "name": "Lajur",
+      "url": "https://github.com/malikabdl/Lajur",
+      "devices": [
+        "dev-generic-android-headunit-armv7"
+      ],
+      "stars": 14,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "On-device YOLOv8n ADAS + offline plate OCR + 3D OSM + dashcam on a 32-bit Android head unit",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "AGPL-3.0, 14 stars/6 forks, 332 unit tests claimed. INT8 GPU TFLite on armeabi-v7a."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-st1ng-clusterhud-service",
+      "name": "clusterhud-service",
+      "url": "https://github.com/st1ng/clusterhud-service",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "WIP: one service for instrument cluster + HUD on BMW/MINI NBT Evo",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "MIT, 9/10 commits AI. Continues NBT Evo app ecosystem."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-orangemtbrider-hakari-gauge",
+      "name": "hakari-gauge",
+      "url": "https://github.com/orangemtbrider/hakari-gauge",
+      "devices": [
+        "dev-toyota-kline-obd-gauge-cyd"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32 CYD + OBD gauge for old K-line Toyota trucks (trans temp, codes)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "17/24 commits AI. Classic-BT OBD adapter required (BLE won't pair)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-k1ngofpugs-bitwerk",
+      "name": "Bitwerk",
+      "url": "https://github.com/K1ngOfPugs/Bitwerk",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Open VAG diagnostics + long coding for iPhone via OBDeleven adapter",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "MIT, 4/4 commits AI. Sideload via LiveContainer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ltomo2-tesla-can-diag-research",
+      "name": "tesla-firmware-can-usb-diagnostics-research",
+      "url": "https://github.com/ltomo2/tesla-firmware-can-usb-diagnostics-research",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Independent Tesla firmware/CAN/USB/diagnostic Ethernet/OdinMode research notes",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "notes": [
+        {
+          "date": "2026-12-12",
+          "text": "Created 2026-12-10, 7 stars/6 forks. Radar item for an open Tesla diagnostics stack."
+        }
+      ]
     }
   ],
   "discussions": [
