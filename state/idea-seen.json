@@ -3762,5 +3762,53 @@
   {
     "app": "Sumo Logic (Log Analytics, Flex licensing/scan credits, Field Extraction Rules, Partitions, Monitors) - 'Scan-Credit Detective and Query Smith'",
     "date_seen": "2026-12-13"
+  },
+  {
+    "app": "Power BI row-level security and access model (RLS/OLS roles, workspace roles, app audiences, Build/Reshare permissions)",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Shopify catalog readiness for AI shopping and cross-border selling (Standard Product Taxonomy, category attributes, GTIN/brand, variant options, HS codes, country of origin)",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Amazon Athena (S3 data lakes, workgroups, Iceberg) cost and query operator",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Azure Cosmos DB (NoSQL API): RU/s, partition keys, indexing policy and cost doctor",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Salesforce connected-app / OAuth third-party access auditor and containment operator",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Office Localizer: Word / PowerPoint / Excel (OOXML) translation and localization with layout re-fit (Google Docs/Slides as second connector)",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Microsoft Purview Information Protection: sensitivity labels, label policies and auto-labeling (Label Architect)",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Power BI semantic models prepared for Copilot and natural-language Q&A (descriptions, synonyms, AI instructions, canonical measures)",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "HubSpot-Salesforce native connector 'Why isn't this record syncing?' doctor",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Power BI report design layer (PBIR/PBIP report definitions, theme JSON, visual formatting, alt text, tab order, mobile layout)",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Lexicon DJ library manager driving rekordbox / Serato / Traktor / Engine DJ libraries",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Azure Functions .NET in-process end-of-support exit and Flex Consumption move (fleet migration pilot)",
+    "date_seen": "2026-12-14"
   }
 ]
