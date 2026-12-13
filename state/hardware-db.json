@@ -999,7 +999,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
@@ -1012,6 +1012,10 @@
         {
           "date": "2026-12-06",
           "text": "Ecosystem still growing: tono (20 stars), FM13DS (3DS host), better-smc-mixer for the sibling SMC-Mixer."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "FM-1 firmware ecosystem spreads to M-Vave SMK-37 Pro/Elite/MKE-P37 (18 ports via SMK-37 Firmware Hub); fm1_open 446 stars/91 forks."
         }
       ]
     },
@@ -1048,7 +1052,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
@@ -1057,6 +1061,10 @@
         {
           "date": "2026-12-06",
           "text": "More H713 activity: Android root/FEL recovery notes on a Nonete unit; free-my-magcubic launcher."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Sibling HY450 (same H713) now runs own U-Boot 2026.07 + Linux 6.18 + Android TV 17 from eMMC (hy450-unchained); separate from the Debian/Kodi path."
         }
       ]
     },
@@ -1092,7 +1100,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
@@ -1101,6 +1109,10 @@
         {
           "date": "2026-12-11",
           "text": "Re-verified: Hy300-Root 9 stars, last push 2026-11-22; no change."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Factory malware confirmed on this family: txcz-projector-cleanup (2026-12-07) finds daemon12138 root backdoor = GreedyRat (XLab, Nov 2026; XLab names hy320 on TXCZ firmware) plus com.rockchip.itvbox proxy bot; step-by-step removal, one unit."
         }
       ]
     },
@@ -1256,11 +1268,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Custom OSes run from SD autorun. SampleBoot (2026-11-16) adds a multi-OS boot menu."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Re-verified 2026-12-13: SampleBoot active (44 stars, push 2026-12-10). No hardware change."
         }
       ]
     },
@@ -10474,6 +10490,641 @@
           "text": "~$60 CAD plug-in dash showing trans-fluid temp the factory gauges hide; needs classic-BT OBD adapter (BLE won't pair). 17/24 commits AI."
         }
       ]
+    },
+    {
+      "id": "dev-magcubic-hy450-h713",
+      "name": "Magcubic HY450 projector (Allwinner H713, sold as 'H716M')",
+      "maker": "Magcubic",
+      "model": "HY450",
+      "revision": "one unit; stock firmware Feb and Jul 2025",
+      "sector": "G",
+      "soc": "Allwinner H713 (marked H716), 4x Cortex-A53 1.512 GHz, Mali-G31 MP1",
+      "ram": "2 GB DDR3",
+      "storage": "29 GiB eMMC",
+      "connectivity": "Wi-Fi/BT (AIC8800)",
+      "interfaces": [
+        "HDMI in",
+        "USB",
+        "FEL boot ROM",
+        "IR"
+      ],
+      "bootloader": "Own U-Boot 2026.07 + TF-A 2.15 built from source; FEL recovery always reachable",
+      "secure_boot": "Stock system/OTA signed with public test keys",
+      "alt_firmware": [
+        "Android TV 17 (AOSP) on Linux 6.18.38, HY450 Unchained"
+      ],
+      "power": "mains; ~72 W at wall after LED trimmer turned down (per project)",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "recommended",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "HY450 Unchained (Claude-co-authored, 13/14 commits): own bootloader, Linux 6.18 and Android TV 17 installed to eMMC on one unit; HDMI-in latency ~150 ms -> ~15-20 ms; stock had three root backdoors and silent app store. Burn-spot warning: menu brightness does not lower LED current."
+        }
+      ]
+    },
+    {
+      "id": "dev-macrosilicon-ms2130-capture",
+      "name": "MacroSilicon/UltraSemi MS2130 USB 3.0 HDMI capture stick",
+      "maker": "MacroSilicon / UltraSemi (white-label)",
+      "model": "MS2130 sticks (USB ID 345f:2130)",
+      "revision": "25-series SPI NOR; MS2130S/MS2131/MS2131S untested",
+      "sector": "G",
+      "soc": "MS2130 (8051 core + HDMI RX + MJPEG/UVC hardware)",
+      "ram": "on-chip SDRAM",
+      "storage": "SPI NOR flash",
+      "connectivity": "not checked",
+      "interfaces": [
+        "USB 3.0",
+        "HDMI in",
+        "SPI flash"
+      ],
+      "bootloader": "Firmware is plain SPI flash, reflashable over USB HID (ms213x_flash)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "open-ms2130 (from-scratch 8051 firmware, MIT)"
+      ],
+      "power": "USB bus",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "open-ms2130: correct pillarbox/letterbox in hardware, native 1440p30, UAC audio, unique serials, ~30 ms latency with llmon. Bad flash needs CH341A to recover."
+        }
+      ]
+    },
+    {
+      "id": "dev-soran-dual-stomp-lite-jme02",
+      "name": "SORAN Dual Stomp Lite (JME-02) / Dual Stomp / Tiny Stomp guitar pedals",
+      "maker": "SORAN (Ji You Technology)",
+      "model": "Dual Stomp Lite JME-02, Dual Stomp, Tiny Stomp",
+      "revision": "one unit of each tested",
+      "sector": "G",
+      "soc": "ARM MCU (CMSIS-DSP; exact part not stated in README)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Bluetooth (MIDI + audio)",
+      "interfaces": [
+        "USB (MIDI + audio)",
+        "expression pedal (Dual Stomp)"
+      ],
+      "bootloader": "Installs via stock update path; vendor update mode untouched",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "Open Stomp (GPL-3.0)"
+      ],
+      "power": "battery, firmware-controlled charging",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Open Stomp (created 2026-12-11, 15/33 commits Claude-co-authored): NAM amp, IR cab, looper, USB audio interface, BT MIDI. Charging logic tested on few units."
+        }
+      ]
+    },
+    {
+      "id": "dev-ankermake-m5",
+      "name": "AnkerMake / eufyMake M5 3D printer",
+      "maker": "Anker",
+      "model": "M5",
+      "revision": "not checked",
+      "sector": "G",
+      "soc": "Ingenic X2000",
+      "ram": "not checked",
+      "storage": "eMMC",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART 3.3 V",
+        "USB boot mode"
+      ],
+      "bootloader": "ADB root via modified USB OTG init script in squashfs",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "M5-Open local MQTT broker"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "M5-Open: full eMMC backup via USB boot mode, ADB root, MQTT (AES-CBC) protocol reversed, local Mosquitto replaces cloud; printer does not verify broker TLS cert."
+        }
+      ]
+    },
+    {
+      "id": "dev-moog-sub37",
+      "name": "Moog Subsequent 37 / Sub 37",
+      "maker": "Moog Music",
+      "model": "Subsequent 37 / Sub 37",
+      "revision": "firmware 1.2.0 only (CV 1.3.x refused)",
+      "sector": "G",
+      "soc": "not checked",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "MIDI",
+      "interfaces": [
+        "USB MIDI (SysEx update)"
+      ],
+      "bootloader": "Stock SysEx update accepts patched image; Moog update restores stock",
+      "secure_boot": "none documented",
+      "alt_firmware": [
+        "sub37-fw patches"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "sub37-fw: knob snapping, LFO slew/fade-in, Turing-style sources, Euclidean arp; built from user's own Moog 1.2.0 download; flashed and reverted on a real unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-panasonic-lumix-gm1",
+      "name": "Panasonic Lumix DMC-GM1",
+      "maker": "Panasonic",
+      "model": "DMC-GM1",
+      "revision": "firmware GM1__V11.bin",
+      "sector": "G",
+      "soc": "Panasonic Venus Engine (not stated)",
+      "ram": "not checked",
+      "storage": "SD",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB service mode"
+      ],
+      "bootloader": "unknown",
+      "secure_boot": "unknown",
+      "alt_firmware": [
+        "GM-STORM1 (simulator only)"
+      ],
+      "power": "battery",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "GM-STORM1: film LUTs, grain, glitch rack and new UI — README says pre-hardware; nothing shown running on a camera yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-ulanzi-tc002-pixbar",
+      "name": "Ulanzi TC002 Pixbar (U-Clock II)",
+      "maker": "Ulanzi",
+      "model": "TC002",
+      "revision": "stock Ulanzi OS",
+      "sector": "B",
+      "soc": "not stated in README",
+      "ram": "~33 MB free",
+      "storage": "8 MB writable internal",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB-C (host via hub)"
+      ],
+      "bootloader": "Boots Linux from a USB drive; unplug to boot stock",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "AWTRIX NG",
+        "Atomicstack"
+      ],
+      "power": "USB-C",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "tc002-dualboot (17 Claude-co-authored commits): dual-boot custom Linux from USB stick; stock stays on flash."
+        }
+      ]
+    },
+    {
+      "id": "dev-nikon-z6-gen1",
+      "name": "Nikon Z6 (Gen 1)",
+      "maker": "Nikon",
+      "model": "Z6",
+      "revision": "firmware C 3.80",
+      "sector": "G",
+      "soc": "not checked",
+      "ram": "not checked",
+      "storage": "XQD/CFexpress",
+      "connectivity": "not checked",
+      "interfaces": [],
+      "bootloader": "Locally patched stock firmware (EG162080.BIN) flashed via normal update",
+      "secure_boot": "not blocking for this patch",
+      "alt_firmware": [
+        "nikon-z6-custom-wide-af"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Patch adds face/eye/animal detect in Wide-Area AF(L) and adjustable box size; RAM-only state; verified on one camera per author."
+        }
+      ]
+    },
+    {
+      "id": "dev-baofeng-dm32",
+      "name": "Baofeng DM-32 DMR handheld",
+      "maker": "Baofeng",
+      "model": "DM-32",
+      "revision": "not checked",
+      "sector": "G",
+      "soc": "C-SKY CK803S MCU",
+      "ram": "not checked",
+      "storage": "880 KB app space",
+      "connectivity": "RF (DMR)",
+      "interfaces": [
+        "programming cable"
+      ],
+      "bootloader": "Vendor update mode untouched; reversible to Baofeng firmware",
+      "secure_boot": "none documented",
+      "alt_firmware": [
+        "WaveX DM-32 1.4.1"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "WaveX DM-32 (37 stars/9 forks in 6 days): browser install; P25 trunking, NXDN, YSF, M17, D-STAR, APRS, scope. Sibling of WaveX UV-32. Transmit use needs a licence."
+        }
+      ]
+    },
+    {
+      "id": "dev-mvave-smk37-pro",
+      "name": "M-Vave SMK-37 Pro / Elite / MKE-P37 MIDI keyboards",
+      "maker": "M-Vave",
+      "model": "SMK-37 Pro, SMK-37 Elite, MKE-P37",
+      "revision": "not checked",
+      "sector": "G",
+      "soc": "believed same family as FM-1 (not verified)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Bluetooth MIDI",
+      "interfaces": [
+        "USB MIDI"
+      ],
+      "bootloader": "WebMIDI .fwsc install",
+      "secure_boot": "none documented",
+      "alt_firmware": [
+        "18 FM-1 firmwares ported"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "SMK-37 Firmware Hub: 18 FM-1 custom firmwares ported (54 packages), one-click WebMIDI installer."
+        }
+      ]
+    },
+    {
+      "id": "dev-xgimi-rs30-ultra-max-cn",
+      "name": "XGIMI RS 30 Ultra Max (China firmware)",
+      "maker": "XGIMI",
+      "model": "RS 30 Ultra Max",
+      "revision": "China-market firmware",
+      "sector": "G",
+      "soc": "not checked",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi/BT",
+      "interfaces": [
+        "HDMI"
+      ],
+      "bootloader": "not touched (no root)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "Lanterna launcher (no root)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Lanterna: English home screen, voice, remote remap as an ordinary app; firmware untouched."
+        }
+      ]
+    },
+    {
+      "id": "dev-geeboon-tc22",
+      "name": "Geeboon TC22 soldering station",
+      "maker": "Geeboon",
+      "model": "TC22",
+      "revision": "HardVER 3.00, BootVER 1.01, AppVER 1.28",
+      "sector": "G",
+      "soc": "STM32-class MCU (flash map 0x0807xxxx; exact part not verified)",
+      "ram": "not checked",
+      "storage": "internal flash",
+      "connectivity": "USB CDC",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "Reflashable (see project's Linux flashing doc)",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "TC22 custom firmware v2.00"
+      ],
+      "power": "mains, 240 W",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "v2.00: disturbance-observer controller cuts overshoot ~+8 C -> ~+1 C, tip auto-ID, USB telemetry app. Bench-tested on T245/C245 only. Mains device: do not open live."
+        }
+      ]
+    },
+    {
+      "id": "dev-nanovna-h4",
+      "name": "NanoVNA-H4 (hw 4.3_MS) / NanoVNA-H 2.8in",
+      "maker": "NanoVNA (hugen79 design, clones)",
+      "model": "NanoVNA-H4",
+      "revision": "hardware 4.3_MS tested",
+      "sector": "G",
+      "soc": "STM32 (NanoVNA-D base)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "not checked",
+      "interfaces": [
+        "USB",
+        "SMA ports"
+      ],
+      "bootloader": "DFU flashing",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "NanoVNA-D",
+        "DipStick DT-1.16",
+        "DipStick Lite"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "high",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "DipStick: handheld antenna-analyzer UI; 199/429 commits Claude-co-authored. Known issue #127: DT-1.16 over stock erases factory calibration."
+        }
+      ]
+    },
+    {
+      "id": "dev-ollee-watch",
+      "name": "Ollee Watch (Casio F-91W board swap)",
+      "maker": "Ollee",
+      "model": "Ollee Watch",
+      "revision": "not checked",
+      "sector": "A",
+      "soc": "STM32 low-power MCU (Stop 2 mode per README)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Bluetooth LE",
+      "interfaces": [],
+      "bootloader": "Browser flashing; ask Ollee for stock firmware first",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "ollee-mip firmware"
+      ],
+      "power": "coin cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "ollee-mip (128 stars in 6 days, all 13 commits Claude-co-authored): swaps segment LCD for JDI LPM009M360A colour MIP, new firmware, 31 faces, OTA."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-ps5",
+      "name": "Sony PlayStation 5 (Fat / Slim / Pro)",
+      "maker": "Sony",
+      "model": "PS5",
+      "revision": "System Software 10.00-13.60 for PSWloader",
+      "sector": "G",
+      "soc": "AMD Oberon (Viola on Pro), 8C/16T Zen 2",
+      "ram": "16 GB GDDR6",
+      "storage": "SSD + M.2 slot",
+      "connectivity": "Wi-Fi/BT, Ethernet",
+      "interfaces": [
+        "USB",
+        "M.2",
+        "HDMI 2.1"
+      ],
+      "bootloader": "Kernel exploits up to 13.60 public; 14.00-14.23 WebKit code exec only (research)",
+      "secure_boot": "Hypervisor bypass via payloads on supported firmware",
+      "alt_firmware": [
+        "PSWloader (Windows 11)",
+        "Linux loaders"
+      ],
+      "power": "mains ~200 W",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "PSWloader (393 stars) boots stock Windows 11 natively via custom UEFI payload on 10.00-13.60; anti-cheat games refuse its drivers. 14.x: code exec proven, kernel R/W not yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-mi-projector-pro2-eva",
+      "name": "Xiaomi Mi Smart Projector Pro 2 (MiProjM05, 'eva')",
+      "maker": "Xiaomi",
+      "model": "MiProjM05",
+      "revision": "kernel 4.9.113 build 2022-08-01",
+      "sector": "G",
+      "soc": "Amlogic (Mali-450 Utgard GPU)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi/BT",
+      "interfaces": [
+        "HDMI",
+        "USB"
+      ],
+      "bootloader": "locked; temporary root only",
+      "secure_boot": "not bypassed (nothing written to flash)",
+      "alt_firmware": [
+        "eva-root temporary root"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "eva-root: adb -> uid 0 via Mali-450 write-back unit (known Utgard flaw); one unit, addresses firmware-specific; wrong build panics kernel."
+        }
+      ]
     }
   ],
   "projects": [
@@ -11766,7 +12417,7 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 432,
+      "stars": 446,
       "last_commit": "2026-10-21",
       "archived": false,
       "momentum": "steady",
@@ -11775,7 +12426,7 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
@@ -11784,6 +12435,10 @@
         {
           "date": "2026-12-06",
           "text": "390 -> 432 stars, 86 forks. New firmwares this fortnight: tono, d-fiddy, cardbox, nyma, chordboy; FM13DS runs them on a 3DS."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Re-verified: 432 -> 446 stars, 91 forks; last push still 2026-10-21."
         }
       ]
     },
@@ -11926,8 +12581,8 @@
       "devices": [
         "dev-mvave-fm1"
       ],
-      "stars": 60,
-      "last_commit": "2026-11-21",
+      "stars": 94,
+      "last_commit": "2026-12-10",
       "archived": false,
       "momentum": "rising",
       "works": "Open recovery bootloader for FM-1 and SMK-37 Pro/Elite",
@@ -11935,11 +12590,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Adds key-combo download mode and MIDI reinstall."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Re-verified: 60 -> 94 stars, pushed 2026-12-10."
         }
       ]
     },
@@ -12128,8 +12787,8 @@
       "devices": [
         "dev-akai-mpc-sample"
       ],
-      "stars": 24,
-      "last_commit": "2026-11-19",
+      "stars": 44,
+      "last_commit": "2026-12-10",
       "archived": false,
       "momentum": "rising",
       "works": "Boot selector for MPC Sample custom OSes",
@@ -12137,11 +12796,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-11-16."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Re-verified: 24 -> 44 stars, pushed 2026-12-10 (was 2026-11-19). Still active."
         }
       ]
     },
@@ -17701,8 +18364,8 @@
       "devices": [
         "dev-baofeng-uv32"
       ],
-      "stars": 27,
-      "last_commit": "2026-12-05",
+      "stars": 53,
+      "last_commit": "2026-12-11",
       "archived": false,
       "momentum": "rising",
       "works": "From-scratch GPL firmware for UV-32, browser flasher",
@@ -17710,11 +18373,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-12-06",
           "text": "One-way install; firmware 8.4 fills 120/120 KB."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "27 -> 53 stars, 12 forks, pushed 2026-12-11; team released a DM-32 sibling firmware (wavex-dm32) on 2026-12-07."
         }
       ]
     },
@@ -17963,7 +18630,7 @@
       "name": "libdtusb",
       "url": "https://github.com/RetroBunn/libdtusb",
       "devices": [],
-      "stars": 4,
+      "stars": 5,
       "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
@@ -17972,11 +18639,15 @@
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-12-06",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-13",
       "notes": [
         {
           "date": "2026-12-06",
           "text": "31/31 commits Claude co-authored."
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Re-verified: 4 -> 5 stars, last push still 2026-12-05; no change."
         }
       ]
     },
@@ -20909,6 +21580,509 @@
           "text": "Created 2026-12-10, 7 stars/6 forks. Radar item for an open Tesla diagnostics stack."
         }
       ]
+    },
+    {
+      "id": "proj-github-celegans12-hy450-unchained",
+      "name": "HY450 Unchained",
+      "url": "https://github.com/Celegans12/hy450-unchained",
+      "devices": [
+        "dev-magcubic-hy450-h713"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Own U-Boot + Linux 6.18 + Android TV 17 installed on eMMC; malware audit; every codec faster than stock",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-12-02; build 3 installed 2026-12-12. 13/14 commits Claude Opus 5.5 co-authored. SELinux still permissive; Netflix L1 not possible."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-columna1-open-ms2130",
+      "name": "open-ms2130",
+      "url": "https://github.com/columna1/open-ms2130",
+      "devices": [
+        "dev-macrosilicon-ms2130-capture"
+      ],
+      "stars": 9,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "From-scratch 8051 firmware for MS2130 HDMI capture sticks",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "61 commits in 6 days, MIT. MS2131 variants untested."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-columna1-llmon",
+      "name": "llmon",
+      "url": "https://github.com/columna1/llmon",
+      "devices": [
+        "dev-macrosilicon-ms2130-capture"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Low-latency video-device preview/monitor with open-ms2130 stats",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Companion to open-ms2130."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jackmechem-open-stomp-firmware",
+      "name": "Open Stomp",
+      "url": "https://github.com/JackMechem/open-stomp-firmware",
+      "devices": [
+        "dev-soran-dual-stomp-lite-jme02"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Full replacement pedal firmware (NAM, IR, looper, USB audio)",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-12-11; tested on one unit of each pedal; Unicorn-emulated test suite."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jackmechem-open-stomp-manager",
+      "name": "Open Stomp Manager",
+      "url": "https://github.com/JackMechem/open-stomp-manager",
+      "devices": [
+        "dev-soran-dual-stomp-lite-jme02"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Desktop installer/editor for Open Stomp",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-10-21, Apache-2.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-m5-open-m5-open",
+      "name": "M5-Open",
+      "url": "https://github.com/M5-Open/M5-Open",
+      "devices": [
+        "dev-ankermake-m5"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local MQTT control of AnkerMake M5, root, protocol docs",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "2 commits; no firmware redistributed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bryantysinger-sub37-fw",
+      "name": "sub37-fw",
+      "url": "https://github.com/bryantysinger/sub37-fw",
+      "devices": [
+        "dev-moog-sub37"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Patched Moog Sub 37 1.2.0 firmware builder",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "6/52 commits Claude-co-authored; flashed and reverted on real unit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-joshuastorm-gm-storm1",
+      "name": "GM-STORM1",
+      "url": "https://github.com/JoshuaStorm/gm-storm1",
+      "devices": [
+        "dev-panasonic-lumix-gm1"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Simulator-only custom firmware for Lumix GM1",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "103 commits in 4 days; pre-hardware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jerryngm-tc002-dualboot",
+      "name": "TC002 Dualboot",
+      "url": "https://github.com/jerryngm/tc002-dualboot",
+      "devices": [
+        "dev-ulanzi-tc002-pixbar"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "rising",
+      "works": "USB dual-boot Linux on Ulanzi TC002",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "96 commits; desktop setup app; CI."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jevenshaw-nikon-z6-custom-wide-af",
+      "name": "Nikon Z6 custom wide-area AF patch",
+      "url": "https://github.com/JevenShaw/nikon-z6-custom-wide-af",
+      "devices": [
+        "dev-nikon-z6-gen1"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local patcher for Z6 C 3.80",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Single commit; no Nikon binaries shipped."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-uv32-wavex-wavex-dm32",
+      "name": "WaveX DM-32",
+      "url": "https://github.com/uv32-wavex/wavex-dm32",
+      "devices": [
+        "dev-baofeng-dm32"
+      ],
+      "stars": 37,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Custom firmware 1.4.1 for Baofeng DM-32",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-12-07; 9 forks; browser installer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andrewrasta-smk37",
+      "name": "SMK-37 Firmware Hub",
+      "url": "https://github.com/andrewrasta/smk37",
+      "devices": [
+        "dev-mvave-smk37-pro",
+        "dev-mvave-fm1"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "WebMIDI installer for 18 FM-1 firmwares ported to SMK-37",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-12-07."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lanternatv-lanterna",
+      "name": "Lanterna",
+      "url": "https://github.com/LanternaTV/lanterna",
+      "devices": [
+        "dev-xgimi-rs30-ultra-max-cn"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "No-root English launcher for China XGIMI RS 30 Ultra Max",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "4 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-burtonrasmussen-geeboon-tc22-custom-firmware",
+      "name": "Geeboon TC22 custom firmware",
+      "url": "https://github.com/burtonrasmussen/geeboon-tc22-custom-firmware",
+      "devices": [
+        "dev-geeboon-tc22"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-07",
+      "archived": false,
+      "momentum": "steady",
+      "works": "RE + C reconstruction + v2.00 firmware for TC22",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "63 commits since 2026-11-14; emulator-verified and hardware-flashed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hamradiodude-nanovna-dipstick",
+      "name": "NanoVNA DipStick",
+      "url": "https://github.com/HamRadioDude/NanoVNA-DipStick",
+      "devices": [
+        "dev-nanovna-h4"
+      ],
+      "stars": 486,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Antenna-analyzer firmware DT-1.16 for NanoVNA-H4/H",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "high",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Repo created 2026-12-06 (history from 2022 via NanoVNA-D); 199 Claude co-authored commits; feature freeze while calibration storage reworked."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lorah2262-ops-ollee-mip",
+      "name": "Ollee MIP",
+      "url": "https://github.com/lorah2262-ops/ollee-mip",
+      "devices": [
+        "dev-ollee-watch"
+      ],
+      "stars": 128,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Colour MIP screen mod + new firmware for Ollee Watch",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-12-07; requires soldering."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mr-native-pswloader",
+      "name": "PSWloader",
+      "url": "https://github.com/mr-Native/PSWloader",
+      "devices": [
+        "dev-sony-ps5"
+      ],
+      "stars": 393,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Native Windows 11 on PS5 via custom UEFI payload",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-11-20; FW 10.00-13.60 stable; needs Win 11 Pro/Enterprise/Education."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zigzagboi1-v14.00-v14.23-research",
+      "name": "PS5 14.00-14.23 jailbreak research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "devices": [
+        "dev-sony-ps5"
+      ],
+      "stars": 753,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Evidence-graded research; WebKit code exec on retail 14.00; no kernel R/W",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "1914 commits; a few Cursor/agent co-authored. Not a jailbreak."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kakulukian-eva-root",
+      "name": "eva-root",
+      "url": "https://github.com/Kakulukian/eva-root",
+      "devices": [
+        "dev-xiaomi-mi-projector-pro2-eva"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Temporary root on Xiaomi Mi Smart Projector Pro 2",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Built on lr-m/RIPMaliUtgard; one unit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ozemtec-txcz-projector-cleanup",
+      "name": "TXCZ projector cleanup",
+      "url": "https://github.com/Ozemtec/txcz-projector-cleanup",
+      "devices": [
+        "dev-txcz-hy300-rk3326"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "steady",
+      "works": "GreedyRat/itvbox removal on TXCZ RK3326 Android TV 12 projectors; generic check-any.sh",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "All 6 commits Claude-co-authored; ships AGENT_PLAYBOOK.md for agent-driven cleanup over ADB."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-maximilian-sh-hy350max-badbox-removal",
+      "name": "HY350 Max BADBOX removal",
+      "url": "https://github.com/maximilian-sh/hy350max-badbox-removal",
+      "devices": [],
+      "stars": 13,
+      "last_commit": "2026-11-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "BADBOX 2.0 removal recipe for Magcubic HY350 Max (H726, Android 14)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "notes": [
+        {
+          "date": "2026-12-13",
+          "text": "Created 2026-06-06."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -21359,6 +22533,27 @@
       "title": "Toss Front secure-coprocessor UART protocol notes (detection only)",
       "date": "2026-12-06",
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "disc-securityaffairs-greedyrat-tv-box-botnet",
+      "url": "https://securityaffairs.com/204483/malware/greedyrat-malware-uses-android-tv-boxes-for-proxy-fraud-and-cloud-phone-farms.html",
+      "title": "GreedyRat malware uses Android TV boxes for proxy fraud and cloud phone farms (XLab findings)",
+      "date": "2026-11",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "disc-github-nanovna-dipstick-issue127",
+      "url": "https://github.com/HamRadioDude/NanoVNA-DipStick/issues/127",
+      "title": "DipStick DT-1.16 over stock erases NanoVNA-H4 factory calibration",
+      "date": "2026-12",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "disc-github-hy450-residential-proxies",
+      "url": "https://github.com/Celegans12/hy450-unchained#about-those-residential-proxies",
+      "title": "HY450 Unchained: residential-proxy delivery path in stock StoreOS",
+      "date": "2026-12-12",
+      "first_seen": "2026-12-13"
     }
   ]
 }
