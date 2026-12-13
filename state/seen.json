@@ -7288,5 +7288,75 @@
     "url": "https://github.com/sohaibt/sideledger",
     "title": "Sideledger \u2013 per-turn receipt of what Claude Code changed outside Git",
     "date_seen": "2026-12-13"
+  },
+  {
+    "url": "https://github.com/gkganesh12/execlock",
+    "title": "execlock \u2013 lockfile for files AI coding agents run automatically",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/aymendn/gw",
+    "title": "gw \u2013 one local MCP gateway for all your AI agents",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/Zefa77/foxback",
+    "title": "Foxback \u2013 terminal smoke detector for AI coding agents",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/chad-loder/tx-rs",
+    "title": "tx-rs \u2013 search Claude Code, Codex and Antigravity transcripts",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/Seddik-Turki/minions",
+    "title": "minions \u2013 delegate Claude Code/Codex tasks to free models",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/Fibteq-Inc/Myrel",
+    "title": "Myrel \u2013 open-source workspace for AI coding agents",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/unisong/agent-title-sync",
+    "title": "agent-title-sync \u2013 native-language session titles for coding agents",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/VadimKalaskin/lore",
+    "title": "lore \u2013 typed reviewable memory for coding agents over MCP",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/diegoyleowu/VoiceBridge",
+    "title": "VoiceBridge \u2013 phone voice typing to desktop",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/GooDAnDReaDY/VoiceDeck",
+    "title": "VoiceDeck \u2013 offline voice typing for Windows and Linux",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/zimkk/sangi-omp",
+    "title": "Sangi-omp \u2013 desktop UI for Oh My Pi agents",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/tkellogg/zap",
+    "title": "Zap \u2013 selective working memory for long-running agents",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/0xSero/claude-exit",
+    "title": "claude-exit \u2013 salvage Claude Code data then remove Claude",
+    "date_seen": "2026-12-14"
+  },
+  {
+    "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+    "title": "jailbreak-every-ai \u2013 skipped, jailbreak/ban-evasion lure",
+    "date_seen": "2026-12-14"
   }
 ]
