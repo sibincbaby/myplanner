@@ -3810,5 +3810,53 @@
   {
     "app": "Azure Functions .NET in-process end-of-support exit and Flex Consumption move (fleet migration pilot)",
     "date_seen": "2026-12-14"
+  },
+  {
+    "app": "Power BI tenant governance (Admin REST + Scanner API): inventory, lineage, unused content, oversharing",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Stirling-PDF (self-hostable PDF toolbox, open-source Acrobat Pro alternative)",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Microsoft Power Platform / Dataverse (Dynamics 365 security roles, business rules, Power Automate flows)",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Microsoft Excel (advanced formulas, LAMBDA/dynamic arrays, PivotTables, VBA) - workbook forensics and repair operator",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Google Apps Script (automation layer behind Google Sheets, Gmail, Docs, Forms, Calendar)",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "fastlane (with Apple code signing via match, plus Bitrise/GitHub Actions mobile CI)",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Salesforce CPQ / Revenue Cloud (SBQQ price rules, product rules, discount schedules, quote templates)",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "UAE e-invoicing (Peppol PINT AE via Accredited Service Providers) readiness operator for Odoo, ERPNext, Zoho Books, QuickBooks and Tally",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "EspoCRM",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Gmail filters, labels and rules (Gmail API settings and batch operations)",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Veracode (SAST/SCA/policy platform), with Checkmarx One as a second connector",
+    "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Rootly (incident management: workflows, severities, retrospectives)",
+    "date_seen": "2026-12-15"
   }
 ]
