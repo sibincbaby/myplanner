@@ -1285,7 +1285,7 @@
       "name": "Icom IC-705 / IC-9700 transceivers",
       "maker": "Icom",
       "model": "IC-705, IC-9700",
-      "revision": "official files 705E140, 705J140, 9700E150",
+      "revision": "official files 705E141, 705J141, 9700E150",
       "sector": "G",
       "soc": "not checked",
       "ram": "not checked",
@@ -1312,11 +1312,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Transverter support, A/B bootloader, FT8/Q65 decoders. Licence rules on TX ranges are the user's responsibility."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Release 20261204v17 for IC-705 E/J on Icom fw 1.41 with A/B bootloader; APRS.APP v6 SD app (2026-12-05). 105 stars, up from 37."
         }
       ]
     },
@@ -1386,11 +1390,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "MousePods reads head-tracking data on Linux without an Apple device."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Mousepods v1.6.2, 627 stars (up from 558); 2026-12-11 merged AirPods Max (USB-C) RemoteHID catalog and standard AirPods sensor docs."
         }
       ]
     },
@@ -1426,11 +1434,15 @@
       "confidence": "high",
       "status": "recommended",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "TECHO5 v1.6.49 'in daily use'. Mainline 7.2.13 kernel build in nuno407/linux-amazon-echo."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "TECHO5 now v1.6.75 (1,107 stars, up from 810 on 2026-11-23); still 'in daily use'. Project family expanded to Echo Spot, Echo Input and Echo Dot 3rd/4th/5th gen; Lenovo Smart Clock (sparrow) board hooks added 2026-12-13."
         }
       ]
     },
@@ -1467,11 +1479,15 @@
       "confidence": "medium",
       "status": "recommended",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Newer than 2026-01 coverage that called it unsupported. Camera OV13855 13 MP working under TECHO5. Author: in daily use on two units."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "TECHO5 ATHENA README: 'in daily use on two units'; techo5-athena 30 stars, last push 2026-11-06."
         }
       ]
     },
@@ -10217,11 +10233,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-12-11",
           "text": "dotdot turns it into a Wi-Fi voice satellite for any OpenAI-compatible STT/LLM/TTS stack; on-device 'Hey Dot' wake word via sherpa-onnx. Installer not independently verified."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "bboe/firebreak 141 stars (pushed 2026-12-14); gamer-firebreak fork adds Dot 4th/5th gen and Echo 4th gen routes."
         }
       ]
     },
@@ -11123,6 +11143,558 @@
         {
           "date": "2026-12-13",
           "text": "eva-root: adb -> uid 0 via Mali-450 write-back unit (known Utgard flaw); one unit, addresses firmware-specific; wrong build panics kernel."
+        }
+      ]
+    },
+    {
+      "id": "dev-apple-ipodnano-7g",
+      "name": "Apple iPod nano (7th generation)",
+      "maker": "Apple",
+      "model": "iPod nano 7G",
+      "revision": "7th gen (2012/2015)",
+      "sector": "A",
+      "soc": "Samsung S5L8740-class ARM (not verified), PowerVR MBX Lite GPU",
+      "ram": "64 MB",
+      "storage": "16 GB",
+      "connectivity": "Bluetooth",
+      "interfaces": [
+        "Lightning (USB)"
+      ],
+      "bootloader": "Stock; custom software loads next to the iPod OS (method in nano7kit/iOSOniPodNano lineage, not re-derived here)",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "OSoniPodNano (Android 1.6-5.0, Sailfish 1.1.6, webOS 1.4.5, Linux shell, TinyTalk 2 LLM)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "OSoniPodNano created 2026-12-06, 66 stars, 29/29 commits co-authored by Claude Opus 5.5. Boot times timed by the author: Android 2.3 ~1 min 20 s, 5.0 ~10 min. PowerVR MBX Lite Linux driver. Hold Home 2 s to return to iPod OS."
+        }
+      ]
+    },
+    {
+      "id": "dev-apple-ipod-4g-mono",
+      "name": "Apple iPod 4th generation (mono)",
+      "maker": "Apple",
+      "model": "iPod (click wheel) 4G",
+      "revision": "mono screen, RetailOS 3.1.1",
+      "sector": "A",
+      "soc": "PortalPlayer PP5020 (not verified today)",
+      "ram": "32 MB (not verified)",
+      "storage": "HDD",
+      "connectivity": "none",
+      "interfaces": [
+        "30-pin"
+      ],
+      "bootloader": "Stock RetailOS patched by installer; backup taken first",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "RainbOS 4G (patched RetailOS 3.1.1 + add-on features)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "RainbOS 4G: EQ clipping fix, 1,024-chapter audiobooks, shuffle to 28,000 songs, WAV tail fix, safe-start and crash screen. 147 commits since 2026-11-30, installer is Mac-only."
+        }
+      ]
+    },
+    {
+      "id": "dev-blackberry-classic-sqc100",
+      "name": "BlackBerry Classic (Q20)",
+      "maker": "BlackBerry",
+      "model": "Classic",
+      "revision": "SQC100-1, BB10 10.3.3.3216",
+      "sector": "A",
+      "soc": "Qualcomm MSM8960 (Snapdragon S4 Plus), Adreno 225",
+      "ram": "2 GB",
+      "storage": "16 GB eMMC + microSD",
+      "connectivity": "Wi-Fi, BT, LTE (not used)",
+      "interfaces": [
+        "micro-USB",
+        "microSD"
+      ],
+      "bootloader": "Signed, eMMC boot areas permanently write-protected; BB10 must boot first, then a loader stops QNX and jumps to Linux 3.4",
+      "secure_boot": "enforced (bypassed at runtime, not broken)",
+      "alt_firmware": [
+        "bb2droid: LineageOS 19.1 (Android 12L) from microSD",
+        "giannoccarol/bb2droid fork: internal eMMC install, Android 11"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "bb2droid created 2026-12-06, 56 stars, 70/71 commits co-authored by Claude (Opus 5.5 and 'Mythos 5.2'). Works: handoff, display, GPU (own blob), keyboard/trackpad, Wi-Fi, vibration. Not working: audio, suspend, charging control. Only firmware 10.3.3.3216 supported."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-kindle-colorsoft-2026-julep",
+      "name": "Amazon Kindle Colorsoft (2026)",
+      "maker": "Amazon",
+      "model": "Kindle Colorsoft 2026",
+      "revision": "board julep, fw 5.20.3",
+      "sector": "A",
+      "soc": "MediaTek MT8512",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Locked; dm-verity on system partition",
+      "secure_boot": "dm-verity enforcing",
+      "alt_firmware": [
+        "KOReader via /var/local appreg boot hook (codeiscool772/kindle-colorsoft-2026)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Single-author claim (2 stars, 4 commits co-authored by Codebuff) of a reboot-persistent jailbreak: hook registered in /var/local/appreg.db, which dm-verity does not cover. Needs update to 5.20.3 (one-way) plus KindleModding cs2-5.20.3-jb book. Not independently confirmed."
+        }
+      ]
+    },
+    {
+      "id": "dev-apple-iphone6splus-n66",
+      "name": "Apple iPhone 6s Plus",
+      "maker": "Apple",
+      "model": "iPhone8,2",
+      "revision": "N66 (TSMC S8003 A9)",
+      "sector": "A",
+      "soc": "Apple A9",
+      "ram": "2 GB",
+      "storage": "16-128 GB",
+      "connectivity": "Wi-Fi, BT, LTE",
+      "interfaces": [
+        "Lightning"
+      ],
+      "bootloader": "checkm8 (BootROM) via palera1n + pongoOS; tethered",
+      "secure_boot": "bypassed per boot by BootROM exploit",
+      "alt_firmware": [
+        "LineageOS 24 (Android 17) on HoolockLinux 7.3-rc1 (snowcastle-android v1.0.0)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "snowcastle-android v1.0.0 2026-12-12: first bootable build. Touch and audio fail because vendor_dlkm modules mismatch the running kernel; workaround loads prebuilt modules. GPU libs lost on reboot. Tethered DFU boot every time."
+        }
+      ]
+    },
+    {
+      "id": "dev-remarkable-paperpro-move",
+      "name": "reMarkable Paper Pro Move",
+      "maker": "reMarkable",
+      "model": "Paper Pro Move",
+      "revision": "OS 3.29",
+      "sector": "A",
+      "soc": "not checked",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Developer mode (vendor-provided)",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "OpenMove launcher + 150 offline apps, llama.cpp/Qwen"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "OpenMove created 2026-12-06, 29 stars, 148 commits. Runs next to stock OS. Device not sold through Indian channels as far as checked (not checked)."
+        }
+      ]
+    },
+    {
+      "id": "dev-oneplus-10t-ovaltine",
+      "name": "OnePlus 10T",
+      "maker": "OnePlus",
+      "model": "10T",
+      "revision": "CPH2417 (North America), codename ovaltine",
+      "sector": "A",
+      "soc": "Qualcomm Snapdragon 8+ Gen 1 (SM8475)",
+      "ram": "8-16 GB",
+      "storage": "128-256 GB UFS",
+      "connectivity": "Wi-Fi, BT, 5G",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Unlockable (OEM unlock)",
+      "secure_boot": "can be disabled by unlocking",
+      "alt_firmware": [
+        "Weirdfish 8.2: mainline Linux 7.3-rc7 + Arch Linux ARM + Hyprland shell with AI agents"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Weirdfish: display 60-120 Hz, Adreno via freedreno/turnip (GL 4.6, Vulkan 1.4), Wi-Fi/BT work. Calls/data/SMS never tested with a SIM; emergency numbers blocked by design; agents get root via phone-sudo. One unit tested. India variant CPH2413 not tested."
+        }
+      ]
+    },
+    {
+      "id": "dev-ikko-mindone-mt6789",
+      "name": "iKKO MindOne",
+      "maker": "iKKO",
+      "model": "MindOne",
+      "revision": "MT6789 (Helio G99)",
+      "sector": "A",
+      "soc": "MediaTek MT6789, Mali-G57 MC2",
+      "ram": "not checked",
+      "storage": "UFS",
+      "connectivity": "Wi-Fi (MT6631), BT, LTE",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Unlocked (method not documented in the repo)",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "xnu-mindone: plain-arm64 XNU booting iOS 16.7 / iPadOS 18.7.12 SpringBoard (user-supplied Apple files)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Extraordinary claim, 3 stars, 2 commits: custom Metal driver for Mali-G57, CST66xx touch, Wi-Fi. No Apple binaries redistributed; legality of running Apple OS on non-Apple hardware is the user's problem. Not independently verified."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-redminote8pro-begonia",
+      "name": "Xiaomi Redmi Note 8 Pro",
+      "maker": "Xiaomi",
+      "model": "Redmi Note 8 Pro",
+      "revision": "begonia (MT6785)",
+      "sector": "A",
+      "soc": "MediaTek Helio G90T (MT6785), Mali-G76 MC4",
+      "ram": "6-8 GB",
+      "storage": "64-128 GB UFS",
+      "connectivity": "Wi-Fi, BT, LTE (not supported)",
+      "interfaces": [
+        "USB-C",
+        "microSD",
+        "3.5 mm"
+      ],
+      "bootloader": "Unlockable (Mi Unlock)",
+      "secure_boot": "disabled after unlock",
+      "alt_firmware": [
+        "Nura (postmarketOS) on mainline Linux 7.4, begonia-linux v0.1.3"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "begonia-linux: 173/173 commits co-authored by Claude Opus 5.5, created 2026-12-08. Works: display, Panfrost GPU, touch, Wi-Fi 2.4/5, BT A2DP, USB OTG/docks, microSD, UFS, audio incl. mics, sensors, s2idle, HW video decode (mpv VA-API). Not: calls/data, cameras, GPS, NFC, fingerprint, 9 V charging. Sold in India in large numbers (2019-2020), so used supply should be good; price not checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-jlinksz-zh960-mt6582",
+      "name": "Jlinksz ZH960 tablet",
+      "maker": "Jlinksz",
+      "model": "ZH960",
+      "revision": "MT6582, 800x1280",
+      "sector": "A",
+      "soc": "MediaTek MT6582 (4x Cortex-A7), Mali-400 MP2",
+      "ram": "1 GB",
+      "storage": "16 GB eMMC",
+      "connectivity": "Wi-Fi, BT (MT6627)",
+      "interfaces": [
+        "micro-USB"
+      ],
+      "bootloader": "Stock LK boots image from recovery slot; boot partition untouched",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "Nura/postmarketOS + Phosh on mainline Linux 7.4-rc5, Home Assistant kiosk mode"
+      ],
+      "power": "battery (charge limit for 24/7 use)",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "zh960-mainline-linux 2026-12-12: own KMS driver, lima GPU, audio, Wi-Fi/BT, charge-limit control, HA Core on-device. Not: cameras, USB host, headphones, HW video decode. Brand obscure; value is that MT6582 is in thousands of cheap 2014-2016 tablets/phones still in Indian e-waste."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echodot-5gen-cannoli",
+      "name": "Amazon Echo Dot (5th gen, 2022)",
+      "maker": "Amazon",
+      "model": "Echo Dot 5th gen",
+      "revision": "Cannoli, NS6575/build 8349",
+      "sector": "A",
+      "soc": "not checked",
+      "ram": "not checked",
+      "storage": "NAND (UBI)",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "test pads (USB soldered)"
+      ],
+      "bootloader": "Unlockable via gamer-firebreak 'unlock --device cannoli' over soldered USB",
+      "secure_boot": "bypassed by route",
+      "alt_firmware": [
+        "Rooted Fire OS + headless TWRP",
+        "TECHO5 Dot (HA voice satellite)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Route kept by Gamer92000 (fork of bboe/firebreak), not tested by firebreak's maintainer. Do not connect stock unit to Wi-Fi before unlocking. TECHO5 Dot reports it 'in daily use on several units' (README 2026-12-13). Echo Dot 4th gen (brownie) route declared too."
+        }
+      ]
+    },
+    {
+      "id": "dev-oneplus-6t-fajita",
+      "name": "OnePlus 6T",
+      "maker": "OnePlus",
+      "model": "6T",
+      "revision": "fajita",
+      "sector": "A",
+      "soc": "Qualcomm Snapdragon 845 (SDM845)",
+      "ram": "6-10 GB",
+      "storage": "128-256 GB UFS",
+      "connectivity": "Wi-Fi, BT, LTE",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Unlockable",
+      "secure_boot": "disabled after unlock",
+      "alt_firmware": [
+        "postmarketOS (pmaports) + befinitiv patch set"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "befinitiv/oneplus6t-postmarketos: 37/37 commits co-authored by Claude Opus 5.5 (2026-11-05 to 2026-12-13). Fixes BT headsets in calls, OIS, PDAF capture, storage hang, suspend leaks, libcamera AF tuning. One phone, not upstreamed."
+        }
+      ]
+    },
+    {
+      "id": "dev-airoha-tws-airreps",
+      "name": "AirPods replica earbuds (TigerBuilder/Airoha, Huilian, HR)",
+      "maker": "various (Shenzhen)",
+      "model": "AirReps",
+      "revision": "Airoha-based TigerBuilder builds; Huilian StarFun",
+      "sector": "A",
+      "soc": "Airoha (model varies)",
+      "ram": "n/a",
+      "storage": "n/a",
+      "connectivity": "Bluetooth",
+      "interfaces": [
+        "BT RFCOMM"
+      ],
+      "bootloader": "Vendor FOTA over Bluetooth",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "AirReps Studio community firmware builds (e.g. 'Ultra')"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "airreps-studio 2026-12-12: browser Web Serial flasher with SHA-256 checks, 10-band PEQ, ANC/gesture config. Huilian OTA marked experimental. Clone products: legal/IP grey area; tracked only for the Airoha FOTA tooling."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-galaxytabs6lite-2022-gta4xlve",
+      "name": "Samsung Galaxy Tab S6 Lite (2022) Wi-Fi",
+      "maker": "Samsung",
+      "model": "SM-P613",
+      "revision": "gta4xlve",
+      "sector": "A",
+      "soc": "Qualcomm Snapdragon 720G",
+      "ram": "4 GB",
+      "storage": "64-128 GB",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C",
+        "microSD"
+      ],
+      "bootloader": "OEM unlock (Knox trips)",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "postmarketOS port (untested)"
+      ],
+      "power": "battery",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "pmos-gta4xlve 2026-12-08: 20/20 commits Claude Sonnet 5.5 co-authored; README says 'Untested: first runs will need fixes'. Watching only."
         }
       ]
     }
@@ -12689,8 +13261,8 @@
       "devices": [
         "dev-apple-airpods-3"
       ],
-      "stars": 558,
-      "last_commit": "2026-11-17",
+      "stars": 627,
+      "last_commit": "2026-12-11",
       "archived": false,
       "momentum": "rising",
       "works": "Flatpak app: AirPods head tracking as Linux mouse / game tracker",
@@ -12698,11 +13270,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-11-04. Press reports say Claude Code was used; the README does not say."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "v1.6.2; AirPods Max USB-C product ID 0x201F named."
         }
       ]
     },
@@ -12815,8 +13391,8 @@
       "devices": [
         "dev-icom-ic705"
       ],
-      "stars": 37,
-      "last_commit": "2026-11-20",
+      "stars": 105,
+      "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
       "works": "Web patcher; MD5-checked output",
@@ -12824,11 +13400,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Release 20261119v14."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "20261204v17 for IC-705 fw 1.41; web patcher keeps latest release per radio."
         }
       ]
     },
@@ -12953,8 +13533,8 @@
         "dev-amazon-echoshow8-athena-2gen",
         "dev-skylight-calendar15-150cal"
       ],
-      "stars": 810,
-      "last_commit": "2026-11-23",
+      "stars": 1107,
+      "last_commit": "2026-12-13",
       "archived": false,
       "momentum": "rising",
       "works": "Alpine Linux HA voice satellite firmware for unlocked Echos",
@@ -12962,11 +13542,15 @@
       "score": 9,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-09-14; tag v1.6.49. Built on EchoLocal."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "v1.6.75; 1,107 stars, 197 forks; Lenovo Smart Clock (sparrow) hooks 2026-12-13."
         }
       ]
     },
@@ -12977,7 +13561,7 @@
       "devices": [
         "dev-amazon-echoshow8-athena-2gen"
       ],
-      "stars": 23,
+      "stars": 30,
       "last_commit": "2026-11-06",
       "archived": false,
       "momentum": "rising",
@@ -12986,7 +13570,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-23",
@@ -13049,7 +13633,7 @@
         "dev-amazon-echoshow8-athena-2gen"
       ],
       "stars": 1,
-      "last_commit": "2026-11-17",
+      "last_commit": "2026-12-13",
       "archived": false,
       "momentum": "rising",
       "works": "Kernel.org 7.2.13 builds for athena (MT8183) and cronos (MT8163)",
@@ -13057,7 +13641,7 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "notes": [
         {
           "date": "2026-11-23",
@@ -22083,6 +22667,595 @@
           "text": "Created 2026-06-06."
         }
       ]
+    },
+    {
+      "id": "proj-github-shimku-osonipodnano",
+      "name": "OSoniPodNano",
+      "url": "https://github.com/Shimku/OSoniPodNano",
+      "devices": [
+        "dev-apple-ipodnano-7g"
+      ],
+      "stars": 66,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android 1.6-5.0, Sailfish 1.1.6, webOS 1.4.5, Linux shell and TinyTalk 2 chatbot on iPod nano 7G",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Created 2026-12-06; 29/29 commits co-authored by Claude Opus 5.5. MIT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shimku-nano7kit",
+      "name": "nano7kit",
+      "url": "https://github.com/Shimku/nano7kit",
+      "devices": [
+        "dev-apple-ipodnano-7g"
+      ],
+      "stars": 12,
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Games/apps on the iPod nano 7G's own system",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Created 2026-11-03. Not deep-dived."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-meowingwhitey-bb2droid",
+      "name": "bb2droid",
+      "url": "https://github.com/meowingwhitey/bb2droid",
+      "devices": [
+        "dev-blackberry-classic-sqc100"
+      ],
+      "stars": 56,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "LineageOS 19.1 from microSD on BlackBerry Classic via BB10-to-Linux handoff",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Created 2026-12-06; 70/71 commits AI co-authored. README says all code and docs written with an LLM. Apache-2.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-giannoccarol-blackberry-classic-android",
+      "name": "Android on the BlackBerry Classic (earlier attempt)",
+      "url": "https://github.com/giannoccarol/blackberry-classic-android",
+      "devices": [
+        "dev-blackberry-classic-sqc100"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Research record; work moved to giannoccarol/bb2droid fork (eMMC install, Android 11)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "No longer developed by design."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-codeiscool772-kindle-colorsoft-2026",
+      "name": "Kindle Colorsoft 2026 jailbreak",
+      "url": "https://github.com/codeiscool772/kindle-colorsoft-2026",
+      "devices": [
+        "dev-amazon-kindle-colorsoft-2026-julep"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Claimed persistent root + KOReader on fw 5.20.3 via /var/local appreg hook",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "4 commits co-authored by Codebuff. Unconfirmed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nanoturtle1145-snowcastle-android",
+      "name": "snowcastle-android",
+      "url": "https://github.com/NanoTurtle1145/snowcastle-android",
+      "devices": [
+        "dev-apple-iphone6splus-n66"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "LineageOS 24 boots on iPhone 6s Plus (tethered); touch/audio need workaround",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "v1.0.0 2026-12-12. Builds on HoolockLinux."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-instantlymoist-openmove",
+      "name": "OpenMove",
+      "url": "https://github.com/InstantlyMoist/OpenMove",
+      "devices": [
+        "dev-remarkable-paperpro-move"
+      ],
+      "stars": 29,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Launcher and 150+ offline apps incl. llama.cpp on reMarkable Paper Pro Move",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "148 commits in 6 days."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-michaeljoiner-weirdfish",
+      "name": "Weirdfish",
+      "url": "https://github.com/michaeljoiner/Weirdfish",
+      "devices": [
+        "dev-oneplus-10t-ovaltine"
+      ],
+      "stars": 22,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Mainline Linux 7.3-rc7 + Arch ARM + Hyprland phone shell with optional AI agents on OnePlus 10T",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Release 8.2 developer preview; 1 commit Claude Sonnet 5.5 co-authored (history squashed, 4 commits)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iasnezhkov-xnu-mindone",
+      "name": "xnu-mindone",
+      "url": "https://github.com/iasnezhkov/xnu-mindone",
+      "devices": [
+        "dev-ikko-mindone-mt6789"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Claims iOS 16 / iPadOS 18 SpringBoard on MT6789 phone via plain-arm64 XNU",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "2 commits; extraordinary claim, no independent confirmation."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mediatek-larpers-connsys",
+      "name": "ACPI: Linux and DOOM on MediaTek CONNSYS",
+      "url": "https://github.com/mediatek-larpers/connsys",
+      "devices": [],
+      "stars": 5,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Linux (RV32IMA emulated) and DOOM ~20 fps on the MT6768 Wi-Fi/BT coprocessor (Andes N968A)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Tongue-in-cheek paper-style README with YouTube demo; AGPL-3.0. Shows the connectivity MCU is programmable from mainline."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-eyesblue-begonia-linux",
+      "name": "begonia-linux",
+      "url": "https://github.com/eyesblue/begonia-linux",
+      "devices": [
+        "dev-xiaomi-redminote8pro-begonia"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Nura (postmarketOS) on mainline Linux 7.4 for Redmi Note 8 Pro; most hardware except modem/cameras",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "173/173 commits co-authored by Claude Opus 5.5. v0.1.3."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dolbaras-zh960-mainline-linux",
+      "name": "ZH960 mainline Linux",
+      "url": "https://github.com/dolbaras/zh960-mainline-linux",
+      "devices": [
+        "dev-jlinksz-zh960-mt6582"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "steady",
+      "works": "MT6582 tablet on mainline 7.4-rc5 with own KMS/audio/connsys drivers and HA kiosk",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Single squashed commit co-authored by Claude Sonnet 5.5; README credits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-befinitiv-oneplus6t-postmarketos",
+      "name": "OnePlus 6T postmarketOS patches",
+      "url": "https://github.com/befinitiv/oneplus6t-postmarketos",
+      "devices": [
+        "dev-oneplus-6t-fajita"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Kernel/libcamera/calls fixes for pmOS on OnePlus 6T",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "37/37 commits Claude Opus 5.5 co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iamkavy47-pmos-gta4xlve",
+      "name": "pmOS port Galaxy Tab S6 Lite 2022",
+      "url": "https://github.com/IamKavy47/pmos-gta4xlve",
+      "devices": [
+        "dev-samsung-galaxytabs6lite-2022-gta4xlve"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Untested CI-built port",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "20/20 commits Claude Sonnet 5.5 co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rainbos-ipod-rainbos-4g",
+      "name": "RainbOS 4G",
+      "url": "https://github.com/rainbos-ipod/rainbos-4g",
+      "devices": [
+        "dev-apple-ipod-4g-mono"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Bug-fixed RetailOS 3.1.1 with modular add-on features for iPod 4G mono",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "GPL-3.0; 147 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-airpodsreplicas-airreps-studio",
+      "name": "AirReps Studio",
+      "url": "https://github.com/airpodsreplicas/airreps-studio",
+      "devices": [
+        "dev-airoha-tws-airreps"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Browser-based Airoha FOTA flasher, PEQ, ANC config for replica earbuds",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "MIT; created 2026-12-12."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gamer92000-gamer-firebreak",
+      "name": "gamer-firebreak",
+      "url": "https://github.com/Gamer92000/gamer-firebreak",
+      "devices": [
+        "dev-amazon-echodot-5gen-cannoli",
+        "dev-amazon-echodot-2gen-biscuit"
+      ],
+      "stars": null,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Adds Echo Dot 5th gen (cannoli), Echo 4th gen (laser) and Echo Dot 4th gen (brownie) routes to firebreak",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "374 commits since 2026-09-25: 234 Claude Opus 5.5, 125 Claude Opus 5, 1 Opus 4.6 co-authored. Stars not retrievable (search API refused the repo)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bboe-firebreak",
+      "name": "firebreak",
+      "url": "https://github.com/bboe/firebreak",
+      "devices": [
+        "dev-amazon-echodot-2gen-biscuit"
+      ],
+      "stars": 141,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "USB unlock/root/return-to-stock for Echo Dot 2nd/3rd gen and Echo 2nd gen",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "high",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Created 2026-10-06; on PyPI."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andreaperaltro-rabbit-r1-launcher",
+      "name": "Rabbit R1 pixel launcher",
+      "url": "https://github.com/andreaperaltro/rabbit-r1-launcher",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Launcher + mini-apps for Rabbit R1 running LineageOS",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "8/8 commits Claude Opus 5.5 co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iamzhangjinpeng-zdroid-kpw4",
+      "name": "zdroid-kpw4",
+      "url": "https://github.com/iamzhangjinpeng/zdroid-kpw4",
+      "devices": [
+        "dev-amazon-kindle-paperwhite-3-4"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Shell runtime + launcher for jailbroken Kindle PW4 with WeRead E-Ink",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "71 commits; Cursor and Grok Build co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-xyc0677-kindle-model-research",
+      "name": "Kindle all-model research",
+      "url": "https://github.com/xyc0677/kindle-model-research",
+      "devices": [],
+      "stars": 5,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Kernel feature/binder/zram survey across 407 Kindle firmware images PW2-PW7, KT2-KT7, Oasis",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "4 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-freand76-sonos-display",
+      "name": "Sonos Display",
+      "url": "https://github.com/freand76/sonos-display",
+      "devices": [
+        "dev-frameo-114k-a33"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "APK turning a cheap Android photo frame into a Sonos now-playing display",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Android 6.0+; MIT. Frame model not named in README excerpt; device link is by class only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-danstiner-inkdash",
+      "name": "inkDash",
+      "url": "https://github.com/danstiner/inkdash",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust ESP-IDF e-paper HA dashboard on Seeed reTerminal E1003; prototype was a Qt app on reMarkable 2",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "994 commits across all branches since 2026-11-30, 955 with a Claude co-author trailer (mostly Opus 5.5)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-namvunhatle-windowsphone-android",
+      "name": "WindowsPhone-Android",
+      "url": "https://github.com/namvunhatle/WindowsPhone-Android",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Research only (M0): plan to run Windows 10 Mobile userland on Android by syscall emulation; nothing runs",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "All commits Claude co-authored; inspired by iDroid."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wynnmod-lumen",
+      "name": "LUMEN (Panasonic LUMIX S5M2)",
+      "url": "https://github.com/wynnmod/lumen",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SD hot-loaded plugin runtime, firmware toolkit and QEMU emulator for LUMIX S5M2 V3.7; anti-brick not verified on hardware",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "notes": [
+        {
+          "date": "2026-12-14",
+          "text": "Sector G; created 2026-12-12."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -22554,6 +23727,13 @@
       "title": "HY450 Unchained: residential-proxy delivery path in stock StoreOS",
       "date": "2026-12-12",
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "disc-notebookcheck-ipod-nano-ios",
+      "url": "https://notebookcheck.net/Apple-s-14-year-old-iPod-nano-can-now-boot-ten-generations-of-iOS.1463228.0.html",
+      "title": "Apple's 14-year-old iPod nano can now boot ten generations of iOS (search summary only; page blocked)",
+      "date": "2026-11-30",
+      "first_seen": "2026-12-14"
     }
   ]
 }
