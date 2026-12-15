@@ -3858,5 +3858,53 @@
   {
     "app": "Rootly (incident management: workflows, severities, retrospectives)",
     "date_seen": "2026-12-15"
+  },
+  {
+    "app": "Excel + Google Sheets: in-sheet fuzzy dedupe and free-text standardization ('Fuzzy List Cleaner' for one messy column: Remove Duplicates, Text to Columns, Flash Fill, the dead Fuzzy Lookup add-in)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Prometheus Alertmanager (routing tree, inhibit rules, silences; also the kube-prometheus-stack AlertmanagerConfig CRD)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Google Sheets + Excel as a teacher gradebook ('Gradebook Operator'): weighted categories, drop-lowest, excused vs zero, late penalties, what-if grades, report-card merge",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "eazyBI (Jira/Confluence reporting app; also Private eazyBI)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "HubSpot Workflows (Automation v4 flows: enrollment triggers, branches, delays, custom-code actions)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Grafana Loki + Grafana Tempo (LogQL / TraceQL), with Jaeger and Honeycomb as second connectors",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Web performance toolchain: Lighthouse + Chrome DevTools Performance + WebPageTest + CrUX (Core Web Vitals)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Excel + Google Sheets as a Gantt, timeline and rota planner ('Plan Grid'): date-grid headers, WORKDAY and holiday logic, dependency formulas, conditional-format bars",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Meilisearch (self-hosted or Cloud) as store/site search for WooCommerce and custom storefronts",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Karbon (accounting practice management for CPA and bookkeeping firms)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Gravity Forms (WordPress lead-gen, quote and payment forms)",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "app": "PowerPoint (and Google Slides): audience and time-boxed variants of one master deck using Sections, Custom Shows and hidden slides ('Deck Cutter')",
+    "date_seen": "2026-12-16"
   }
 ]
