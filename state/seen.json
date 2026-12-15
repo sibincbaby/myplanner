@@ -7413,5 +7413,55 @@
     "url": "https://github.com/gnawbit/tabretake",
     "title": "TabRetake – re-record app demos from editable JSON using Playwright + FFmpeg",
     "date_seen": "2026-12-15"
+  },
+  {
+    "url": "https://github.com/withsay-ai/withsay",
+    "title": "withsay – checks agent claims against what happened",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/EschatiaLabs/localdive",
+    "title": "localdive – open source voice-driven computer use",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/amElnagdy/design-hillclimb",
+    "title": "design-hillclimb – model council scores UI screenshots",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/current/matter",
+    "title": "Matter – one workspace for every coding agent",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/grahamhelton/atel",
+    "title": "atel – project-local agent telemetry in SQLite",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Tibab222/cvMaker",
+    "title": "CV Maker – local-first job search app with Claude MCP",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/walidboulanouar/freefall",
+    "title": "freefall – open-source Skydive alternative",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/Joker-x-dev/DeftHand",
+    "title": "DeftHand – phone agent",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/openwaka/openwaka",
+    "title": "openwaka – open source AI employee",
+    "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "title": "a7s-builder – wish-driven agent-native builder",
+    "date_seen": "2026-12-16"
   }
 ]
