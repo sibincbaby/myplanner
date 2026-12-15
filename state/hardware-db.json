@@ -1145,11 +1145,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "QuestStack (released 2026-08) gives root and a bootloader unlock on the latest Quest 1 firmware. No alternative OS ships yet."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: quest-bootloader-unlocker 107 stars, last push 2026-11-20. No material change."
         }
       ]
     },
@@ -1182,11 +1186,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "darknight1050 added Quest 2 build 12018400103000000 on 2026-11-20. The QuestStack README lists Quest 2 as website-only on one build that requires sideloading that firmware. Brick risk."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: quest-bootloader-unlocker 107 stars, last push 2026-11-20. No material change."
         }
       ]
     },
@@ -1353,11 +1361,15 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Vendor control protocol documented with AI help (schlarpc, 2026-08). Open controllers now exist (open-360-link, Rust)."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: insta360-link-firmware-re 36 stars, no push since 2026-08-02. No material change."
         }
       ]
     },
@@ -11697,6 +11709,507 @@
           "text": "pmos-gta4xlve 2026-12-08: 20/20 commits Claude Sonnet 5.5 co-authored; README says 'Untested: first runs will need fixes'. Watching only."
         }
       ]
+    },
+    {
+      "id": "dev-ikea-kallsup",
+      "name": "IKEA KALLSUP Bluetooth speaker",
+      "maker": "IKEA",
+      "model": "KALLSUP",
+      "revision": "2026",
+      "sector": "B",
+      "soc": "stock BT SoC (replaced by ESP32-S3)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Bluetooth",
+      "interfaces": [],
+      "bootloader": "n/a (board replaced)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ikea_kallsup_voice_assistant (ESPHome)",
+        "Esparagus Solo C1 board"
+      ],
+      "power": "internal battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Cheapest IKEA speaker (EUR 4.99 per a German retailer, via search summary). Two routes: drop-in 4-layer ESP32-S3 PCB (uamphome, JLCPCB files) or Esparagus Solo C1 (Sonocotta); or hand-wired ESP32-S3 + MAX98357A + INMP441. Wake words Okay Nabu / Hey Kallsup."
+        }
+      ]
+    },
+    {
+      "id": "dev-ikea-alpstuga",
+      "name": "IKEA ALPSTUGA air quality sensor",
+      "maker": "IKEA",
+      "model": "ALPSTUGA",
+      "revision": "fw 1.0.26",
+      "sector": "B",
+      "soc": "Silicon Labs EFR32MG24 + Sensirion SEN63C",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Matter over Thread",
+      "interfaces": [
+        "I2C (sensor bus)"
+      ],
+      "bootloader": "debug-locked (per author)",
+      "secure_boot": "locked",
+      "alt_firmware": [
+        "alpstuga-esphome (ESP32-C3 co-processor on sensor I2C bus)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "MCU debug-locked so no firmware replacement; XIAO ESP32-C3 writes SEN6x temperature-offset slot 2, does CO2 FRC and fan cleaning, decodes IKEA's reads. Optional SEN66 swap adds VOC/NOx."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-smartspeakerpro-oh2p",
+      "name": "Xiaomi Smart Speaker Pro (OH2P)",
+      "maker": "Xiaomi",
+      "model": "OH2P",
+      "revision": "fw 1.62.2",
+      "sector": "B",
+      "soc": "Amlogic (exact part not stated in repo)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB-C (Amlogic USB burn mode)"
+      ],
+      "bootloader": "A/B slots flashable with Amlogic update tool over USB",
+      "secure_boot": "not blocking on 1.62.2 per author",
+      "alt_firmware": [
+        "Xiaomi-OH2P-Airplay2 patched slot (SSH, root, OTA off)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Patched squashfs on one A/B slot adds SSH/root and runs shairport-sync AirPlay 2 alongside Xiaoai. Only fw 1.62.2, one author, macOS host."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaofang-isc5-1gen",
+      "name": "XiaoFang 1st gen camera (iSC5)",
+      "maker": "Xiaomi ecosystem (Chuangmi)",
+      "model": "iSC5",
+      "revision": "fw <= 3.0.3.56",
+      "sector": "B",
+      "soc": "not stated in README (ARMv5 toolchain)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 2.4 GHz",
+      "interfaces": [
+        "microSD"
+      ],
+      "bootloader": "runs code from SD card on fw <= 3.0.3.56",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "xiaofang-free"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "SD-card firmware, nothing written to flash; RTSP with auth, motion to ntfy/HA, recording. XiaoFang 1S does not work. Old Linux, isolate on its own VLAN."
+        }
+      ]
+    },
+    {
+      "id": "dev-picooc-s3lite-esp8266",
+      "name": "Picooc S3 Lite Wi-Fi body-composition scale",
+      "maker": "Picooc",
+      "model": "S3 Lite",
+      "revision": "ESP8266EX revision",
+      "sector": "B",
+      "soc": "ESP8266EX (network) + Holtek BH67F weighing MCU",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 2.4 GHz",
+      "interfaces": [
+        "UART 9600 8N1 between MCUs",
+        "serial flash"
+      ],
+      "bootloader": "ESP8266 flashable with esptool",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "LibreS3Lite"
+      ],
+      "power": "4x AAA",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Replaces ESP8266 firmware only; weighing MCU stays stock. MQTT/HA discovery, local 50 kHz BIA calc. Single author (steanlab)."
+        }
+      ]
+    },
+    {
+      "id": "dev-marstek-b2500-v2-hmj2",
+      "name": "Marstek / Hame B2500 balcony battery (V2, HMJ-2)",
+      "maker": "Hame (Marstek, BluePalm, BE COOL)",
+      "model": "B2500",
+      "revision": "V2 HMJ-2",
+      "sector": "B",
+      "soc": "main Cortex-M MCU + Quectel FC41D Wi-Fi/BLE module",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [
+        "UART (module socket)"
+      ],
+      "bootloader": "n/a (module swapped)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "B2500-ESP41D (ESP32-C3 impersonating FC41D)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "ESP32 answers the MCU's Quectel AT commands and emulates the cloud's HTTP+MQTT. V1 (HMB) untested; smart-meter fields unverified."
+        }
+      ]
+    },
+    {
+      "id": "dev-govee-h7131",
+      "name": "Govee H7131 smart space heater",
+      "maker": "Govee",
+      "model": "H7131",
+      "revision": "fw 1.00.29",
+      "sector": "B",
+      "soc": "Realtek RTL8720CF",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "dual-slot OTA1/OTA2; accepts patched OTA",
+      "secure_boot": "no signature block on 1.00.29 per project",
+      "alt_firmware": [
+        "Librevee patched stock 1.00.30",
+        "Librevee full ESPHome"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Wireless liberation via Govee's own OTA; rollback to 1.00.29 is wireless. Heater = mains + fire risk; leave safety cutoffs on."
+        }
+      ]
+    },
+    {
+      "id": "dev-withings-sleep-wsm02",
+      "name": "Withings Sleep / Sleep Analyzer mat (WSM02)",
+      "maker": "Withings",
+      "model": "WSM02",
+      "revision": "model 63, bootloader 6",
+      "sector": "B",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "accepts custom firmware via BLE onboarding (per project)",
+      "secure_boot": "not stated",
+      "alt_firmware": [
+        "OpenThings custom fw v103-v105"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "OpenThings flashes patched firmware over BLE with no USB, then syncs to a local HTTPS endpoint in HA; live 5-10 Hz pressure telemetry. One developer (nphil)."
+        }
+      ]
+    },
+    {
+      "id": "dev-ikea-liljebagge-e2497",
+      "name": "IKEA LILJEBAGGE E2497 radiator thermostat",
+      "maker": "IKEA",
+      "model": "LILJEBAGGE E2497",
+      "revision": "2026",
+      "sector": "B",
+      "soc": "Silicon Labs (per README; exact part on board photos)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Matter over Thread",
+      "interfaces": [
+        "SWD test pads",
+        "UART test pads (hypothesis)"
+      ],
+      "bootloader": "not yet tested",
+      "secure_boot": "unknown",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Teardown only (2026-12-13): pads measured at 3.3 V; no SWD/UART connection or dump attempted yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-daikin-bry88ab151k",
+      "name": "Daikin BRY88AB151K home air quality monitor",
+      "maker": "Daikin",
+      "model": "BRY88AB151K",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP32-WROOM + CM1106 NDIR CO2 + PM2105 + SGP30 + HDC1080",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [
+        "UART pads (optional wired flash)"
+      ],
+      "bootloader": "stock OTA reachable via hidden Wi-Fi (pin-hole)",
+      "secure_boot": "not stated",
+      "alt_firmware": [
+        "esphome-daikin-bry88ab151k (closed-source prebuilt binaries)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Wireless first flash without opening the case. Firmware is prebuilt only, no source: trust risk."
+        }
+      ]
+    },
+    {
+      "id": "dev-switcher-touch-s204",
+      "name": "Switcher Touch V4 water-heater switch (S204)",
+      "maker": "Switcher",
+      "model": "S204",
+      "revision": "S204-MB-V1.1 / S204-PB-V1.2",
+      "sector": "B",
+      "soc": "ESP8266 + Nuvoton N76E003",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART0 38400 8N1"
+      ],
+      "bootloader": "ESP8266 serial-flashable",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "esphome-switcher-touch"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Mains, high-current: bench-only flashing at 3.3 V. Israeli-market device; not seen in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-kasa-hs103-v5",
+      "name": "TP-Link Kasa HS103 smart plug (US 5.6 / hw 5.0)",
+      "maker": "TP-Link",
+      "model": "HS103",
+      "revision": "US/5.6 hw 5.0, fw 1.0.13",
+      "sector": "B",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 2.4 GHz",
+      "interfaces": [],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "join-kasa (setup CLI, legacy XOR port 9999)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Offline provisioning when the Kasa app fails; legacy XOR protocol only."
+        }
+      ]
+    },
+    {
+      "id": "dev-caddx-networx-nx8",
+      "name": "Caddx / Interlogix NetworX NX-4/6/8 and Hills Reliance alarm panels",
+      "maker": "Caddx / Interlogix / GE / Hills",
+      "model": "NX-4/NX-6/NX-8, Reliance R8/R12/R128",
+      "revision": "",
+      "sector": "B",
+      "soc": "panel MCU (stock)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "wired keypad bus",
+      "interfaces": [
+        "keypad bus"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "esphome-networx"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "ESP32 joins keypad bus; HA sensors become panel zones via panel's wireless receiver path; zone programming from YAML."
+        }
+      ]
     }
   ],
   "projects": [
@@ -12961,7 +13474,7 @@
         "dev-meta-quest1",
         "dev-meta-quest2"
       ],
-      "stars": 110,
+      "stars": 107,
       "last_commit": "2026-11-20",
       "archived": false,
       "momentum": "steady",
@@ -12970,7 +13483,7 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
@@ -12979,6 +13492,10 @@
         {
           "date": "2026-12-09",
           "text": "Re-verified: 110 stars, last commit 2026-11-20."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: 107 stars, last push 2026-11-20."
         }
       ]
     },
@@ -13289,7 +13806,7 @@
       "devices": [
         "dev-insta360-link"
       ],
-      "stars": 34,
+      "stars": 36,
       "last_commit": "2026-08-02",
       "archived": false,
       "momentum": "stalled",
@@ -13298,11 +13815,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "One of five AI-assisted peripheral RE repos (also Cam Link 4K, Shure MV7, Key Light Mini, ASUS PG42UQ)."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: 36 stars, no push since 2026-08-02."
         }
       ]
     },
@@ -13311,7 +13832,7 @@
       "name": "re-shell",
       "url": "https://github.com/schlarpc/re-shell",
       "devices": [],
-      "stars": 541,
+      "stars": 553,
       "last_commit": "2026-08-29",
       "archived": false,
       "momentum": "steady",
@@ -13320,11 +13841,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Tooling used for the peripheral RE series."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: 553 stars (was 541), no push since 2026-08-29."
         }
       ]
     },
@@ -13417,20 +13942,24 @@
       "name": "hisense-vidaa-clean-home",
       "url": "https://github.com/nineodernein/hisense-vidaa-clean-home",
       "devices": [],
-      "stars": 34,
+      "stars": 45,
       "last_commit": "2026-11-18",
       "archived": false,
-      "momentum": "rising",
+      "momentum": "steady",
       "works": "Custom VIDAA home dock; native install needs root access",
       "ai_assisted": true,
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Built for coding agents (Codex). One reference unit plus 2 owner reports."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: 45 stars (was 34); no push since 2026-11-18."
         }
       ]
     },
@@ -13441,7 +13970,7 @@
       "devices": [
         "dev-nintendo-switch2"
       ],
-      "stars": 54,
+      "stars": 60,
       "last_commit": "2026-11-16",
       "archived": false,
       "momentum": "rising",
@@ -13450,11 +13979,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "notes": [
         {
           "date": "2026-11-22",
           "text": "Created 2026-11-03."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Re-verified: 60 stars, last push 2026-11-16."
         }
       ]
     },
@@ -23256,6 +23789,428 @@
           "text": "Sector G; created 2026-12-12."
         }
       ]
+    },
+    {
+      "id": "proj-github-uamphome-ikea-kallsup-voice-assistant",
+      "name": "ikea_kallsup_voice_assistant",
+      "url": "https://github.com/uamphome/ikea_kallsup_voice_assistant",
+      "devices": [
+        "dev-ikea-kallsup"
+      ],
+      "stars": 99,
+      "last_commit": "2026-12-08",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Speaker-only, raw-mic and AEC/AFE builds; PCB via JLCPCB.",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Speaker-only, raw-mic and AEC/AFE builds; PCB via JLCPCB."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tuct-alpstuga-esphome",
+      "name": "alpstuga-esphome",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "devices": [
+        "dev-ikea-alpstuga"
+      ],
+      "stars": 76,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Offset, CO2 FRC, ASC, fan clean, SEN66 swap; tested on author's unit.",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Offset, CO2 FRC, ASC, fan clean, SEN66 swap; tested on author's unit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zhkagoo-xiaomi-oh2p-airplay2",
+      "name": "Xiaomi-OH2P-Airplay2",
+      "url": "https://github.com/ZhKagoo/Xiaomi-OH2P-Airplay2",
+      "devices": [
+        "dev-xiaomi-smartspeakerpro-oh2p"
+      ],
+      "stars": 16,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "AirPlay 2 <1 s latency, Xiaoai kept; fw 1.62.2 only.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "AirPlay 2 <1 s latency, Xiaoai kept; fw 1.62.2 only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-erisfernandes-xiaofang-free",
+      "name": "xiaofang-free",
+      "url": "https://github.com/erisfernandes/xiaofang-free",
+      "devices": [
+        "dev-xiaofang-isc5-1gen"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SD-card firmware with RTSP, web UI, motion, recording.",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "SD-card firmware with RTSP, web UI, motion, recording."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-libres3lite",
+      "name": "LibreS3Lite",
+      "url": "https://github.com/steanlab/LibreS3Lite",
+      "devices": [
+        "dev-picooc-s3lite-esp8266"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP8266 firmware + local BIA stack.",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "ESP8266 firmware + local BIA stack."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dielee-b2500-esp41d",
+      "name": "B2500-ESP41D",
+      "url": "https://github.com/Dielee/B2500-ESP41D",
+      "devices": [
+        "dev-marstek-b2500-v2-hmj2"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Works on author's HMJ-2; hm2mqtt-compatible entity IDs.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Works on author's HMJ-2; hm2mqtt-compatible entity IDs."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nphil-librevee",
+      "name": "Librevee",
+      "url": "https://github.com/nphil/librevee",
+      "devices": [
+        "dev-govee-h7131"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Patched stock or ESPHome on H7131; LAN API for H6072/H60B0 lamps.",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Patched stock or ESPHome on H7131; LAN API for H6072/H60B0 lamps."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nphil-openthings",
+      "name": "OpenThings",
+      "url": "https://github.com/nphil/openthings",
+      "devices": [
+        "dev-withings-sleep-wsm02"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "BLE flashing of custom fw v105, local HTTPS sync; WSM02 verified.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "BLE flashing of custom fw v105, local HTTPS sync; WSM02 verified."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tbhworld-blankclean",
+      "name": "BlankClean",
+      "url": "https://github.com/tbhworld/BlankClean",
+      "devices": [],
+      "stars": 27,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Desktop client (Tauri/Rust) for Xiaomi MIoT vacuums; local miIO beta.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Desktop client (Tauri/Rust) for Xiaomi MIoT vacuums; local miIO beta."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-justanotherpu-dreame-mower-local-ha",
+      "name": "dreame-mower-local-ha",
+      "url": "https://github.com/JustAnotherPU/dreame-mower-local-ha",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Cloud stand-in add-on for stock Dreame/MOVA mowers; needs a vendor-rooted TLS chain the repo does not provide.",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Cloud stand-in add-on for stock Dreame/MOVA mowers; needs a vendor-rooted TLS chain the repo does not provide."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-r0b1nh00d-l00t3r-liljebagge-e2497",
+      "name": "liljebagge-e2497",
+      "url": "https://github.com/R0b1nH00d-L00t3r/liljebagge-e2497",
+      "devices": [
+        "dev-ikea-liljebagge-e2497"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Teardown and pad measurements only.",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Teardown and pad measurements only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-maiksprenger-mideai",
+      "name": "mideai",
+      "url": "https://github.com/maiksprenger/mideai",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Alpha; runs on author's 3 aircons; 400+ tests; 159/200 commits AI co-authored.",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Alpha; runs on author's 3 aircons; 400+ tests; 159/200 commits AI co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-elvin-li-esphome-daikin-bry88ab151k",
+      "name": "esphome-daikin-bry88ab151k",
+      "url": "https://github.com/elvin-li/esphome-daikin-bry88ab151k",
+      "devices": [
+        "dev-daikin-bry88ab151k"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v3.4.0 prebuilt binaries only, no source.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "v3.4.0 prebuilt binaries only, no source."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-defts-thermorossi-rs485",
+      "name": "thermorossi-rs485",
+      "url": "https://github.com/defts/thermorossi-rs485",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux bridge tried on a stove; ESP32 path only simulated.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Linux bridge tried on a stove; ESP32 path only simulated."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-daweizhangau-esphome-networx",
+      "name": "esphome-networx",
+      "url": "https://github.com/daweizhangau/esphome-networx",
+      "devices": [
+        "dev-caddx-networx-nx8"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "4/4 commits Claude co-authored.",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "4/4 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-orbin-esphome-switcher-touch",
+      "name": "esphome-switcher-touch",
+      "url": "https://github.com/OrBin/esphome-switcher-touch",
+      "devices": [
+        "dev-switcher-touch-s204"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ESPHome on ESP8266; N76E003 stays stock.",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "ESPHome on ESP8266; N76E003 stays stock."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rjchicago-join-kasa",
+      "name": "join-kasa",
+      "url": "https://github.com/rjchicago/join-kasa",
+      "devices": [
+        "dev-tplink-kasa-hs103-v5"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "One verified HS103 recovery.",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "medium",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "One verified HS103 recovery."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thomaswitt-ha-thread-rssi",
+      "name": "ha-thread-rssi",
+      "url": "https://github.com/thomaswitt/ha-thread-rssi",
+      "devices": [],
+      "stars": 15,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Thread RSSI/LQI diagnostics in HA.",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "notes": [
+        {
+          "date": "2026-12-15",
+          "text": "Thread RSSI/LQI diagnostics in HA."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -23734,6 +24689,20 @@
       "title": "Apple's 14-year-old iPod nano can now boot ten generations of iOS (search summary only; page blocked)",
       "date": "2026-11-30",
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "disc-hacommunity-kallsup-esphome-media-player",
+      "url": "https://community.home-assistant.io/t/converting-new-5-ikea-kallsup-speaker-into-a-esphome-media-player/1000870",
+      "title": "Converting new 5€ IKEA KALLSUP speaker into a esphome media player",
+      "date": "2026",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "disc-hacommunity-alpstuga-esphome-temperature-fix",
+      "url": "https://community.home-assistant.io/t/ikea-alpstruga-esphome-and-temperature-fix/1039341",
+      "title": "IKEA ALPSTUGA ESPHome and temperature fix",
+      "date": "2026-12",
+      "first_seen": "2026-12-15"
     }
   ]
 }
