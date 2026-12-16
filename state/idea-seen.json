@@ -3906,5 +3906,53 @@
   {
     "app": "PowerPoint (and Google Slides): audience and time-boxed variants of one master deck using Sections, Custom Shows and hidden slides ('Deck Cutter')",
     "date_seen": "2026-12-16"
+  },
+  {
+    "app": "Git history rewriting and repository surgery (git rebase, reflog, git-filter-repo, BFG, git subtree/submodules, Git LFS migrate)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "FET (Free Evolutionary Timetabling) + Excel/Google Sheets as the data front-end",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "NetBox (IPAM + DCIM source of truth for network and infrastructure; NetBox Labs / community)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Hightouch (reverse ETL and customer-data activation; Census as a possible second connector)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Linux performance toolchain (sar/iostat/pidstat, perf, bpftrace/BCC eBPF tools, flamegraphs, Pyroscope/Parca continuous profiling)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Sharetribe (marketplace platform: Sharetribe Console, CLI and Integration API; MIT-licensed web-template front end)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "QuantLib (Python bindings) + ORE (Open Source Risk Engine) for rates/derivatives valuation",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Unicommerce Uniware (order & warehouse management for Indian D2C brands and marketplace sellers)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Oracle Database performance and administration (AWR/ASH/ADDM, SQL Tuning Advisor, SQL Plan Management, Enterprise Manager)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "TIBCO Spotfire (Analyst + Spotfire Server Automation Services), Cloud Software Group",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Windows Search (AQS / SystemIndex) + Everything (voidtools) + macOS Spotlight, as one desktop file-finding operator",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "app": "TOPdesk (ITSM / service management, strong in NL, DE, UK, Nordics, higher-ed and public sector)",
+    "date_seen": "2026-12-17"
   }
 ]
