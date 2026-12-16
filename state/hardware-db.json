@@ -3041,11 +3041,15 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-16",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Tool flashes bootloaders without opening the case; system firmware must be sourced separately. ISP-owned units: check ownership."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "OpenONU (created 2026-12-10) packages 16 AN758x profiles on Linux 7.4-rc6; aggregation, no new hardware test reports."
         }
       ]
     },
@@ -9451,11 +9455,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-16",
       "notes": [
         {
           "date": "2026-12-09",
           "text": "China-telecom ONTs; prebuilt mirror by luxinxin0378-create."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "OpenONU folds lyq1996/crysister RTL9617C work into 10 Linux 7.4-rc6 profiles; also 15 ZTE ZX279133/132 ONUs ported 2026-12-15 (untested)."
         }
       ]
     },
@@ -12210,6 +12218,673 @@
           "text": "ESP32 joins keypad bus; HA sensors become panel zones via panel's wireless receiver path; zone programming from YAML."
         }
       ]
+    },
+    {
+      "id": "dev-vsol-hg325ax30",
+      "name": "VSOL HG325AX30 GPON router ONU (Wi-Fi 6, 2.5GbE, FXS)",
+      "maker": "VSOL",
+      "model": "HG325AX30",
+      "revision": "",
+      "sector": "C",
+      "soc": "Realtek RTL9607DQ Taurus (4x Cortex-A55)",
+      "ram": "512 MiB DDR3",
+      "storage": "128 MiB SPI NAND",
+      "connectivity": "GPON, 3x GbE + 1x 2.5GbE, Wi-Fi 6 (RTL8192XB + RTL8852CE)",
+      "interfaces": [
+        "UART 115200",
+        "USB 3.0",
+        "FXS"
+      ],
+      "bootloader": "Replaced by TF-A v2.14 BL2/BL31 + U-Boot 2026.10; only mask-ROM BL1 closed; two FIP slots",
+      "secure_boot": "not a blocker per port docs",
+      "alt_firmware": [
+        "openwrt-rtkpon (OpenWrt, Linux 6.18, userspace OMCI)"
+      ],
+      "power": "12 V DC",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "OpenWrt port in daily use by its author; GPON tested on an Airtel Fiber OLT (O5 about 32 s), hardware NAT at plan speed, HE160 about 650/740 Mbit/s. One developer, one unit; install removes stock firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-vsol-v2802rh",
+      "name": "VSOL V2802RH bridge GPON ONU",
+      "maker": "VSOL",
+      "model": "V2802RH",
+      "revision": "",
+      "sector": "C",
+      "soc": "Realtek RTL9601D (MIPS RLX, big-endian)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "GPON + Ethernet",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "vendor",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "openwrt-rtkpon (realtek-luna/taroko target)"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Bridge ONU supported by openwrt-rtkpon with vendor-derived drivers; author plans a rewrite."
+        }
+      ]
+    },
+    {
+      "id": "dev-airtel-aot5121gx",
+      "name": "Airtel Xstream Fiber ONT AOT5121GX (amayaOS)",
+      "maker": "Airtel (OEM not stated)",
+      "model": "AOT5121GX",
+      "revision": "",
+      "sector": "C",
+      "soc": "EcoNet/Airoha EN7523 (board econet,en7523)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "GPON (PPPoE on pon.100), Wi-Fi",
+      "interfaces": [],
+      "bootloader": "vendor",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "stock amayaOS (OpenWrt 21.02.1) with LuCI ACLs restored"
+      ],
+      "power": "DC",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "amayaos-luci-unlock: vendor password RPC used from the reset-password LuCI session to set a root password and start Dropbear, then the ACL generator is patched to restore hidden LuCI pages. Tested on one unit, screenshots dated 2026-12-12."
+        }
+      ]
+    },
+    {
+      "id": "dev-jio-jmsb200a",
+      "name": "Jio Set-Top Box JMSB200A",
+      "maker": "Reliance Jio",
+      "model": "JMSB200A",
+      "revision": "board ohm",
+      "sector": "C",
+      "soc": "Amlogic SC2 (S905X4-class, 4x Cortex-A55), Mali-G31",
+      "ram": "about 2 GB",
+      "storage": "32 GB eMMC",
+      "connectivity": "10/100 Ethernet; SDIO Wi-Fi has no Linux driver",
+      "interfaces": [
+        "HDMI",
+        "2x USB (one xHCI)"
+      ],
+      "bootloader": "vendor U-Boot encrypted and stripped; booted via one-shot adb reboot update env chain",
+      "secure_boot": "needs Android security patch level up to May 2024 for the known root exploit",
+      "alt_firmware": [
+        "mainline Linux 6.18 (devmfc meson64) + Debian/Armbian userspace"
+      ],
+      "power": "DC",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "JMSB200A-ARMBIAN: verified on one unit 2026-11-06 to 2026-12-02; boots from eMMC cache partition or USB; wired-only; returns to Android after each session."
+        }
+      ]
+    },
+    {
+      "id": "dev-google-meet-series-one-endeavour",
+      "name": "Google Meet Series One room kit compute (Chromebox ENDEAVOUR)",
+      "maker": "Google / Quanta",
+      "model": "Meet Series One compute system",
+      "revision": "ENDEAVOUR-HMDJ",
+      "sector": "C",
+      "soc": "Intel Core i7-8550U + 2x Coral Edge TPU (M.2 dual)",
+      "ram": "4 GB",
+      "storage": "128 GB SATA SSD",
+      "connectivity": "5x GbE (1 Realtek + 4 Intel I350 with PoE)",
+      "interfaces": [
+        "HDMI out x2 (CEC via CH7322)",
+        "USB"
+      ],
+      "bootloader": "MrChromebox UEFI 2609.3 after write-protect is disabled by bridging a split pad (a washer, not a screw)",
+      "secure_boot": "ChromeOS verified boot until WP removed",
+      "alt_firmware": [
+        "Debian 13.8 with Huddly camera, audio bar and both Edge TPUs working"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "meet-series-one-endeavour: Debian on one unit; both Edge TPUs at 3.38 ms/image (296 img/s). Audio bar fixed at 192.168.16.2 and only boots on the 100 W PoE port."
+        }
+      ]
+    },
+    {
+      "id": "dev-sophos-sg230-r2",
+      "name": "Sophos SG230 Rev 2 firewall appliance",
+      "maker": "Sophos",
+      "model": "SG230",
+      "revision": "Rev 2 (Kconfig also SG210 r3/XG210 r3/XG230 r2, untested)",
+      "sector": "C",
+      "soc": "Intel Skylake socket (tested Pentium G4400, Core i7-6700T)",
+      "ram": "2x DDR4 SO-DIMM",
+      "storage": "SATA",
+      "connectivity": "6x I211, 2x I210 SFP, Flexiport 4x 10G X710",
+      "interfaces": [
+        "serial on front micro-USB (FTDI)",
+        "HDMI",
+        "front LCD"
+      ],
+      "bootloader": "coreboot 26.09 + edk2; first install needs an external SPI programmer (16 MiB chip, BIOS region only)",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "sg230-coreboot"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Working: HDMI, SATA, USB, serial, LCD, internal reflash, setup menu. Fan profiles and ASPM/C-state options not verified on hardware."
+        }
+      ]
+    },
+    {
+      "id": "dev-qnap-ts877",
+      "name": "QNAP TS-877 (and other x86 TS-x77 models)",
+      "maker": "QNAP",
+      "model": "TS-877",
+      "revision": "",
+      "sector": "C",
+      "soc": "AMD Ryzen (AMI Aptio UEFI)",
+      "ram": "not verified",
+      "storage": "8 bays + M.2",
+      "connectivity": "10GbE (model-dependent)",
+      "interfaces": [
+        "USB boot module"
+      ],
+      "bootloader": "UEFI has no AHCI driver, so it cannot boot from internal SATA",
+      "secure_boot": "Secure Boot must be off (or self-signed)",
+      "alt_firmware": [
+        "boot-bridge (rEFInd + EDK2 AHCI drivers) to boot OpenMediaVault 8 from internal disks"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Tested on one TS-877 only; NVMe driver tested on a TS-x53D QM2 card."
+        }
+      ]
+    },
+    {
+      "id": "dev-yottamaster-dm1",
+      "name": "Yottamaster DM1 single-bay NAS (Weline M7X6 firmware)",
+      "maker": "Yottamaster",
+      "model": "DM1",
+      "revision": "fw 1.0.21.1-1097",
+      "sector": "C",
+      "soc": "Realtek RTD1319 (4x Cortex-A55)",
+      "ram": "1 GB DDR4",
+      "storage": "8 GB eMMC",
+      "connectivity": "GbE (r8168)",
+      "interfaces": [
+        "UART pads (needs series resistors)"
+      ],
+      "bootloader": "U-Boot 2015.07 Realtek SDK",
+      "secure_boot": "BL31 + TEEOS secure boot (not bypassed)",
+      "alt_firmware": [
+        "persistent root via vendor backup_recovery tarball"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "yottamaster-dm1-root: persistent root SSH without breaking the signature chain; DM2 likely identical (untested)."
+        }
+      ]
+    },
+    {
+      "id": "dev-wd-mypassport-wireless-ssd",
+      "name": "WD My Passport Wireless SSD (KORRA)",
+      "maker": "Western Digital",
+      "model": "My Passport Wireless SSD",
+      "revision": "board KORRA",
+      "sector": "C",
+      "soc": "Realtek RTD1195PN (2x Cortex-A7) + STM32F0 power MCU",
+      "ram": "512 MiB",
+      "storage": "internal SATA SSD (swapped to 8 TB in tests)",
+      "connectivity": "dual-band Wi-Fi, USB 3.0",
+      "interfaces": [
+        "SD slot",
+        "USB-A"
+      ],
+      "bootloader": "not verified",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "KorraOS v1.0.13 (Buildroot, A/B OTA)"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "KorraOS: author reports live verification with an 8 TB Samsung 870 QVO, 10/10 cold power cycles, custom STM32F0 charge-limit firmware. One developer."
+        }
+      ]
+    },
+    {
+      "id": "dev-hfr-h734g",
+      "name": "HFR H734G / H734GP router",
+      "maker": "HFR, Inc.",
+      "model": "H734G / H734GP",
+      "revision": "",
+      "sector": "C",
+      "soc": "Realtek RTL8954E",
+      "ram": "not verified",
+      "storage": "128 MB NAND",
+      "connectivity": "Ethernet, Wi-Fi",
+      "interfaces": [
+        "UART JUART0 57600"
+      ],
+      "bootloader": "Realtek dual-bank bootloader",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "web-UI-flashable stock mod (language menu unlock)"
+      ],
+      "power": "DC",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Full NAND dump over UART+TFTP and MPM firmware format reverse-engineered; only a stock-firmware mod so far."
+        }
+      ]
+    },
+    {
+      "id": "dev-askey-rtf8225vw",
+      "name": "Askey RTF8225VW (Vivo Box Fibra Wi-Fi 6) GPON ONT",
+      "maker": "Askey",
+      "model": "RTF8225VW",
+      "revision": "",
+      "sector": "C",
+      "soc": "Airoha/EcoNet EN7529 (die EN7523)",
+      "ram": "512 MB DDR3",
+      "storage": "256 MB SPI-NAND",
+      "connectivity": "GPON, 4x GbE, Wi-Fi 6 (2x MT7915)",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "zloader/tcboot (U-Boot 2014.04)",
+      "secure_boot": "enabled: unsigned image rejected (SECURE_INVAILD)",
+      "alt_firmware": [
+        "root + backup only; OpenWrt port blocked"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Research repo: root and backup work; secure boot blocks unsigned OpenWrt; next step needs UART."
+        }
+      ]
+    },
+    {
+      "id": "dev-softbank-air5-ckb01",
+      "name": "SoftBank Air Terminal 5 (OPPO CKB01)",
+      "maker": "OPPO / SoftBank",
+      "model": "CKB01",
+      "revision": "",
+      "sector": "C",
+      "soc": "Qualcomm IPQ8072A + SDX55 modem",
+      "ram": "512 MiB",
+      "storage": "16 MiB SPI NOR",
+      "connectivity": "2x GbE, Wi-Fi 6 (ath11k), 5G",
+      "interfaces": [
+        "USB 3.0",
+        "UART"
+      ],
+      "bootloader": "stock U-Boot; first boot needs UART to load an initramfs from USB",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "OpenWrt initramfs, persisted on the SDX55 modem's flash"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Main flash untouched; modem boot volume and data area are rewritten. Japan-only hardware."
+        }
+      ]
+    },
+    {
+      "id": "dev-jdcloud-re-cs-03",
+      "name": "JDCloud Houyi AX3000 (RE-CS-03)",
+      "maker": "JDCloud",
+      "model": "RE-CS-03",
+      "revision": "",
+      "sector": "C",
+      "soc": "Qualcomm (NSS build; SoC not verified today)",
+      "ram": "not verified",
+      "storage": "eMMC",
+      "connectivity": "Wi-Fi 6, Ethernet",
+      "interfaces": [],
+      "bootloader": "U-Boot written from a root shell",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "OpenWrt NSS (Linux 6.18.66)"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "No-disassembly route: shell injection in the stock set_port_forward API (fw 4.3.1.r4318, 4.5.3.r4532/r4546)."
+        }
+      ]
+    },
+    {
+      "id": "dev-mercusys-mr47be-v2",
+      "name": "Mercusys MR47BE v2 Wi-Fi 7 router",
+      "maker": "Mercusys",
+      "model": "MR47BE",
+      "revision": "v2",
+      "sector": "C",
+      "soc": "Qualcomm IPQ5322/IPQ5332 + QCN6274, QCA8386 switch",
+      "ram": "not verified",
+      "storage": "NAND (A/B slots)",
+      "connectivity": "Wi-Fi 7 tri-band with MLO, 4x 2.5GbE",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "stock; installer uses the vendor web API, no UART",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "OpenWrt (Linux 6.18.67, qualcommbe/ipq53xx)"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Wi-Fi 2.4/5/6 GHz, MLO and 2.5GbE DSA reported working; open issues: 2.4 GHz IRQ, Q6 radio crash recovery takes down the MLO group. Rev v2 only."
+        }
+      ]
+    },
+    {
+      "id": "dev-netgear-readynas-rn102",
+      "name": "NETGEAR ReadyNAS 102 (RN102)",
+      "maker": "NETGEAR",
+      "model": "RN102",
+      "revision": "",
+      "sector": "C",
+      "soc": "Marvell Armada 370 88F6710 (1.2 GHz)",
+      "ram": "512 MiB DDR3",
+      "storage": "128 MiB NAND + 2 SATA bays",
+      "connectivity": "1x GbE",
+      "interfaces": [
+        "UART 115200",
+        "2x USB 3.0",
+        "eSATA"
+      ],
+      "bootloader": "stock U-Boot unchanged; serial console required",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "OpenWrt mvebu (upstream commit eaf102806d, 2026-12-05)"
+      ],
+      "power": "12 V / 5 A",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Official OpenWrt device support; commit carries a Claude co-author trailer."
+        }
+      ]
+    },
+    {
+      "id": "dev-zyxel-xgs1930-28",
+      "name": "Zyxel XGS1930-28 managed switch",
+      "maker": "Zyxel",
+      "model": "XGS1930-28",
+      "revision": "(also -28HP)",
+      "sector": "C",
+      "soc": "Realtek switch SoC (realtek target, RTL8218D PHYs)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "24x GbE + 10G uplinks",
+      "interfaces": [],
+      "bootloader": "stock",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "OpenWrt realtek target (commit 60c7bca644, 2026-12-04)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Upstream OpenWrt support; commits carry Claude co-author trailers."
+        }
+      ]
+    },
+    {
+      "id": "dev-google-pixelbook-eve",
+      "name": "Google Pixelbook 2017 (eve)",
+      "maker": "Google",
+      "model": "Pixelbook",
+      "revision": "eve",
+      "sector": "C",
+      "soc": "Intel Kaby Lake (Core i5/i7-7Y)",
+      "ram": "8-16 GB",
+      "storage": "NVMe",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "MrChromebox RW_LEGACY or UEFI Full ROM",
+      "secure_boot": "WP must be disabled for Full ROM",
+      "alt_firmware": [
+        "Ubuntu 24.04 / Zorin 18 with pixelbook-afterlife fixes"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Fixes for speakers, mic, brightness, keyboard light and top row; headphone jack not fixable, webcam stays 720p."
+        }
+      ]
     }
   ],
   "projects": [
@@ -12582,8 +13257,8 @@
       "name": "kaiaai/LDS",
       "url": "https://github.com/kaiaai/LDS",
       "devices": [],
-      "stars": 238,
-      "last_commit": "2026-08-25",
+      "stars": 240,
+      "last_commit": "2026-12-14",
       "archived": false,
       "momentum": "steady",
       "works": "Arduino/ROS 2 drivers for low-cost LDS lidars incl. vacuum units",
@@ -12591,7 +13266,7 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-16",
       "notes": [
         {
           "date": "2026-11-19",
@@ -12600,6 +13275,10 @@
         {
           "date": "2026-11-23",
           "text": "Re-verified: 238 stars, last push 2026-08-25. No change."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Re-verified: 240 stars (was 238), pushed 2026-12-14."
         }
       ]
     },
@@ -12608,8 +13287,8 @@
       "name": "Pybricks",
       "url": "https://github.com/pybricks/pybricks-micropython",
       "devices": [],
-      "stars": 354,
-      "last_commit": "2026-11-22",
+      "stars": 358,
+      "last_commit": "2026-12-13",
       "archived": false,
       "momentum": "steady",
       "works": "Production for SPIKE/Inventor hubs",
@@ -12617,7 +13296,7 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-16",
       "notes": [
         {
           "date": "2026-11-19",
@@ -12626,6 +13305,10 @@
         {
           "date": "2026-11-23",
           "text": "Re-verified: 354 stars, last push 2026-11-22 (routine). No material change."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Re-verified: 358 stars (was 354), pushed 2026-12-13."
         }
       ]
     },
@@ -12634,16 +13317,16 @@
       "name": "dorita980",
       "url": "https://github.com/koalazak/dorita980",
       "devices": [],
-      "stars": 1211,
+      "stars": 1218,
       "last_commit": "2026-02-27",
       "archived": false,
-      "momentum": "steady",
+      "momentum": "stalled",
       "works": "Local LAN control for Roomba i/j-series",
       "ai_assisted": false,
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-16",
       "notes": [
         {
           "date": "2026-11-19",
@@ -12652,6 +13335,10 @@
         {
           "date": "2026-11-23",
           "text": "Re-verified: 1211 stars, last push 2026-02-27. No change."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Re-verified: 1218 stars (was 1211), last push still 2026-02-27; momentum now stalled."
         }
       ]
     },
@@ -24211,6 +24898,461 @@
           "text": "Thread RSSI/LQI diagnostics in HA."
         }
       ]
+    },
+    {
+      "id": "proj-github-alilostinthedark-openwrt-rtkpon",
+      "name": "openwrt-rtkpon",
+      "url": "https://github.com/AliLostInTheDark/openwrt-rtkpon",
+      "devices": [
+        "dev-vsol-hg325ax30",
+        "dev-vsol-v2802rh"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt + Linux 6.18 for Realtek xPON ONUs with userspace OMCI, open TF-A/U-Boot chain; daily use on Airtel Fiber.",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "125 commits by the port author since 2026-12-05, none with AI trailers. The 58 Claude-trailered commits since June are upstream OpenWrt commits carried in the tree."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-openonu-openonu",
+      "name": "OpenONU",
+      "url": "https://github.com/OpenONU/OpenONU",
+      "devices": [
+        "dev-airoha-an758x-onts",
+        "dev-realtek-rtl9617c-onts"
+      ],
+      "stars": 47,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Aggregated OpenWrt (Linux 7.4-rc6) build for 16 AN758x + 10 RTL9617C profiles, plus 15 ZTE ZX279133/132 ONUs ported 2026-12-15. No hardware test reports found.",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Created 2026-12-10 (initial commit 2026-12-13); 30 forks; repackages pbs05/ponwrt, lyq1996 and crysister work; README is marketing-heavy."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dotpmm-amayaos-luci-unlock",
+      "name": "amayaos-luci-unlock",
+      "url": "https://github.com/dotpmm/amayaos-luci-unlock",
+      "devices": [
+        "dev-airtel-aot5121gx"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Root SSH + full LuCI on Airtel AOT5121GX stock firmware.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "6 commits, Python bootstrap + ACL patch scripts."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-err429-jmsb200a-armbian",
+      "name": "JMSB200A-ARMBIAN",
+      "url": "https://github.com/err429/JMSB200A-ARMBIAN",
+      "devices": [
+        "dev-jio-jmsb200a"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Mainline Linux + Debian on Jio JMSB200A, eMMC or USB root, wired only.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Single commit, 30 files; GUIDE.md has the steps."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ats-235-meet-series-one-endeavour",
+      "name": "meet-series-one-endeavour",
+      "url": "https://github.com/ats-235/meet-series-one-endeavour",
+      "devices": [
+        "dev-google-meet-series-one-endeavour"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Debian on Meet Series One compute with camera RTSP, audio bar and dual Edge TPU inference.",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "16 commits 2026-12-09 to 2026-12-11; detailed part-number index."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dosperado74-sg230-coreboot",
+      "name": "sg230-coreboot",
+      "url": "https://github.com/Dosperado74/sg230-coreboot",
+      "devices": [
+        "dev-sophos-sg230-r2"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "rising",
+      "works": "coreboot 26.09 + edk2 for Sophos SG230 r2 with HDMI and setup menu.",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "5 of 11 commits Claude Opus 5.5 co-authored; builds on ulyssedu45/sg230."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nader-eloshaiker-boot-bridge",
+      "name": "boot-bridge",
+      "url": "https://github.com/nader-eloshaiker/boot-bridge",
+      "devices": [
+        "dev-qnap-ts877"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "steady",
+      "works": "USB rEFInd + EDK2 AHCI/NVMe drivers so x86 QNAPs boot Linux from internal disks.",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "All 9 commits Claude Opus 5.5 co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rameno-hash-yottamaster-dm1-root",
+      "name": "yottamaster-dm1-root",
+      "url": "https://github.com/rameno-hash/yottamaster-dm1-root",
+      "devices": [
+        "dev-yottamaster-dm1"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Persistent root SSH on Yottamaster DM1 via vendor restore hook.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "2 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ruslan-k-wd-my-passport-wireless-ssd-korraos",
+      "name": "KorraOS",
+      "url": "https://github.com/ruslan-k/wd-my-passport-wireless-ssd-korraos",
+      "devices": [
+        "dev-wd-mypassport-wireless-ssd"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Buildroot firmware with SMB3, WebDAV, Syncthing, A/B OTA for WD My Passport Wireless SSD.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "155 commits since 2026-12-11; v1.0.13; no AI trailers found."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shitodcy-hfr-h734g-firmware-research",
+      "name": "HFR-H734G-Firmware-Research",
+      "url": "https://github.com/shitodcy/HFR-H734G-Firmware-Research",
+      "devices": [
+        "dev-hfr-h734g"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "NAND dump and MPM format RE; web-UI-flashable mod.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "4 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-robsonrocki-openwrt-rtf8225vw",
+      "name": "openwrt-rtf8225vw",
+      "url": "https://github.com/robsonrocki/openwrt-rtf8225vw",
+      "devices": [
+        "dev-askey-rtf8225vw"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Root/backup; OpenWrt blocked by secure boot.",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Single commit, Claude Opus 4.8 co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-askbox-net-openwrt-softbank-air-terminal5",
+      "name": "OpenWrt-Softbank-Air-Terminal5",
+      "url": "https://github.com/askbox-net/OpenWrt-Softbank-Air-Terminal5",
+      "devices": [
+        "dev-softbank-air5-ckb01"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "OpenWrt initramfs persisted on the SDX55 modem.",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Both commits Claude Opus 5.5 co-authored; repo holds only the guide."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-depertan-houyi-re-cs-03-openwrt",
+      "name": "houyi-re-cs-03-openwrt",
+      "url": "https://github.com/DeperTan/houyi-re-cs-03-openwrt",
+      "devices": [
+        "dev-jdcloud-re-cs-03"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-09",
+      "archived": false,
+      "momentum": "steady",
+      "works": "OpenWrt NSS + no-disassembly flash route.",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "11 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lycoriswave-openwrt-mr47be-v2",
+      "name": "openwrt-mr47be-v2",
+      "url": "https://github.com/LycorisWave/openwrt-mr47be-v2",
+      "devices": [
+        "dev-mercusys-mr47be-v2"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt Wi-Fi 7 MLO port with UART-less installer.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "5 commits; KNOWN-ISSUES.md lists open radio bugs."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-brennoo-rtl51",
+      "name": "rtl51",
+      "url": "https://github.com/brennoo/rtl51",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Pure-Go emulator of Realtek RTL837x/RTL8367C switch 8051 firmware: boots unmodified SPI dumps with web UI and pcap.",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "64 commits since 2026-11-28; targets HRUI/Horaco/TP-Link Easy Smart class switches."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jainprateek0603-rollover",
+      "name": "Rollover",
+      "url": "https://github.com/jainprateek0603/Rollover",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Scans firmware images/ELFs for 2036/2038 time32 risks without source.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "116 commits; on crates.io."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-marufagul-jiospidown",
+      "name": "jiospidown",
+      "url": "https://github.com/marufagul/jiospidown",
+      "devices": [
+        "dev-jio-jidu6j11-ax6000"
+      ],
+      "stars": 32,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "On-router telemetry dashboard for JioRouter AX6000 on OpenWrt 25.12.",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Same author as known unlock-jio-router."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-msieur-gab-pixelbook-afterlife",
+      "name": "pixelbook-afterlife",
+      "url": "https://github.com/msieur-gab/pixelbook-afterlife",
+      "devices": [
+        "dev-google-pixelbook-eve"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Linux hardware fixes for the 2017 Pixelbook.",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "4 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-openwrt-openwrt",
+      "name": "OpenWrt (upstream)",
+      "url": "https://github.com/openwrt/openwrt",
+      "devices": [
+        "dev-netgear-readynas-rn102",
+        "dev-zyxel-xgs1930-28"
+      ],
+      "stars": 29679,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Upstream; tracked here for AI-co-authored device-support commits.",
+      "ai_assisted": true,
+      "score": 9,
+      "confidence": "high",
+      "first_seen": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "notes": [
+        {
+          "date": "2026-12-16",
+          "text": "Device-support commits with Claude co-author trailers: ReadyNAS 102 (eaf102806d, 2026-12-05), Zyxel XGS1930-28 (60c7bca644, 2026-12-04), Zyxel WAX300H, Doodle Labs RM2-450, ath79 reworks."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -24703,6 +25845,13 @@
       "title": "IKEA ALPSTUGA ESPHome and temperature fix",
       "date": "2026-12",
       "first_seen": "2026-12-15"
+    },
+    {
+      "id": "disc-openwrtforum-ai-agent-for-development",
+      "url": "https://forum.openwrt.org/t/ai-agent-for-development/254846",
+      "title": "AI agent for development (OpenWrt forum)",
+      "date": "2026 (search summary; forum blocked)",
+      "first_seen": "2026-12-16"
     }
   ]
 }
