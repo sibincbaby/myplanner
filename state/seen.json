@@ -7463,5 +7463,55 @@
     "url": "https://github.com/A7s-AI/a7s-builder",
     "title": "a7s-builder – wish-driven agent-native builder",
     "date_seen": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/icodehq/icode-dive",
+    "title": "iCode Dive - open-source voice-first computer-use harness (Skydive alternative)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/nk-batman21/afar",
+    "title": "Afar - Claude Code on your phone, Claude in your real Chrome",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/kpizzy812/orbit-agent-orchestrator",
+    "title": "Orbit Agent Orchestrator - drive Claude Code, Codex and Gemini CLI from Telegram",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/0xnuu/herdr-web",
+    "title": "herdr-web - mobile-first web workspace for CLI coding agents",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/yazinsai/localgpt",
+    "title": "localGPT - ChatGPT-style iOS/Android app for your own LLM server",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/devaineias/firefly-financial-ai",
+    "title": "Firefly Financial AI - local LLM analyst and receipt scanner for Firefly III (MCP)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "title": "Nubank MCP server for AI agents (Pix, balance, transactions)",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/huizhi-ai/Auto-Agent-Monitor",
+    "title": "Auto Agent Monitor - local dashboard, CLI and MCP server for AI coding-agent token usage and ROI",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/fbinba3955/FlyTodo",
+    "title": "FlyTodo - self-hosted multimodal (image and audio) todo and event notebook",
+    "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/abrarnasirjaffari/RicoAgent",
+    "title": "RicoAgent - open-source AI agent for personal and startup finance",
+    "date_seen": "2026-12-17"
   }
 ]
