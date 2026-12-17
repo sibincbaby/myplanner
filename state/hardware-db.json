@@ -12885,6 +12885,367 @@
           "text": "Fixes for speakers, mic, brightness, keyboard light and top row; headphone jack not fixable, webcam stays 720p."
         }
       ]
+    },
+    {
+      "id": "dev-roborock-q7b-s031apro",
+      "name": "Roborock Q7B",
+      "maker": "Roborock",
+      "model": "Q7B",
+      "revision": "S031APRO",
+      "sector": "D",
+      "soc": "(roborock.vacuum.sc01, armv7l)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART (factory svc)",
+        "SSH after root"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "stock+root (debug_mode)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "Software-only root on fw 03.01.70 (kernel 4.9.84): factory-mode cmd 0xF7 yields root pw; service.upload_record_by_url = arbitrary read; voice-pack ZIP path traversal writes /userdata/debug_mode to enable SSH/adb at boot. One unit. r4iju/roborock-q7b."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-dji-o4-lite-za530",
+      "name": "DJI O4 Lite air unit",
+      "maker": "DJI",
+      "model": "O4 Lite",
+      "revision": "ZA530",
+      "sector": "D",
+      "soc": "Android ARM",
+      "ram": "",
+      "storage": "64 MiB vendor partition",
+      "connectivity": "",
+      "interfaces": [
+        "USB (DUML)",
+        "ADB"
+      ],
+      "bootloader": "",
+      "secure_boot": "SELinux enforcing; /system dm-verity sealed",
+      "alt_firmware": [
+        "persistent root ADB via /vendor"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "openO4: persistent uid-0 ADB into unsealed /vendor, fw v01.00.0400, one unit, recovery-first. DUML channel reused from DJI N3 (zv300). No full-boot-brick recovery on this platform."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-dji-goggles2-zv900",
+      "name": "DJI Goggles 2",
+      "maker": "DJI",
+      "model": "Goggles 2",
+      "revision": "ZV900",
+      "sector": "D",
+      "soc": "Android ARM",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB",
+        "ADB (rooted)"
+      ],
+      "bootloader": "",
+      "secure_boot": "SELinux enforcing (confined even at uid0)",
+      "alt_firmware": [
+        "root ADB on V01.14"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "acquisition_priority": "low",
+      "score": 8,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "OpenG2: root V01.05 (GxVRX), write marker via Wi-Fi-name service, run official update to V01.14 keeping root ADB. One unit, done once. Shell confined: no USB-mode/gadget access. Doom runs on GRAPH0 panel from userspace. wtfos never supported Goggles 2."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-razor-hovertrax-brights-lks32mc088",
+      "name": "Razor Hovertrax Brights motor board",
+      "maker": "Razor/Linko",
+      "model": "Hovertrax Brights ctrl board",
+      "revision": "TD20073-V1.0",
+      "sector": "D",
+      "soc": "Linko LKS32MC088C6T8",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "SWD (P1 header)",
+        "UART link"
+      ],
+      "bootloader": "",
+      "secure_boot": "none (SWD open)",
+      "alt_firmware": [
+        "open FOC firmware"
+      ],
+      "power": "24V",
+      "evidence": "experimental",
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "Split master/slave boards, one per wheel. Open FOC firmware: closed-loop speed +/-1rpm@60-120rpm, d-axis current loop, 90-count signed odometry. SWD flashing works. silvervest/lks32-hoverboard, for mowtonomous DIY mower. Phase F3/6."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-generic-hoverboard-hubmotor-65in",
+      "name": "Hoverboard 6.5in hub motor (salvaged)",
+      "maker": "generic",
+      "model": "6.5in hub motor",
+      "revision": "",
+      "sector": "D",
+      "soc": "(RioRand ZS-X11H ctrl + ESP32-S3)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi (setup page)",
+      "interfaces": [
+        "USB serial",
+        "iBUS",
+        "optical encoder"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "hoverboard-motor-node fw"
+      ],
+      "power": "36-54V",
+      "evidence": "experimental",
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "Closed-loop bolt-on wheel: printed 82-slot drum, 2 optical sensors (328 counts/turn), ESP32-S3 + RioRand ZS-X11H, ~$40/wheel. One breadboard prototype; PCB unassembled; documented self-start-at-duty-0 failure on loose ground. WhitneyDesignLabs/hoverboard-motor-node."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-chovery-cl1-mw20230509",
+      "name": "Chovery CL-1 window-cleaning robot",
+      "maker": "Chovery",
+      "model": "CL-1",
+      "revision": "MW20230509",
+      "sector": "D",
+      "soc": "(ref unit; clone uses ESP32-S3-WROOM-1-N8R2)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/BLE (clone)",
+      "interfaces": [
+        "IR edge sensors",
+        "Hall encoders",
+        "IR remote"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "open clone (archived)"
+      ],
+      "power": "24V 80W",
+      "evidence": "experimental",
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "Reverse-engineered as reference for an open 3D-printable clone (KardalHaist WCR). Twin rotating microfiber pads + centrifugal vacuum. Clone PCB = ESP32-S3 + 2x DRV8874. Project archived: finished robot could not hold suction. RE/schematics/BOM open; suction seal is the unsolved problem."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-irobot-roomba-552",
+      "name": "iRobot Roomba 552",
+      "maker": "iRobot",
+      "model": "Roomba 552",
+      "revision": "500/600-series",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "OI serial (7-pin)"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ROS base via OI protocol"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "noyzzz/roomba-552-robotics-stack: printable 2-level deck replacing the 500/600 top cover (reuses 4 snap clips, no drilling) for Pi5 + RealSense D415 + RPLIDAR C1. Dead-battery Roomba becomes a differential-drive SLAM base over the long-known OI serial protocol."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-amazon-echo-plus-2gen-mt8167b",
+      "name": "Amazon Echo Plus 2nd gen",
+      "maker": "Amazon",
+      "model": "Echo Plus",
+      "revision": "2nd gen",
+      "sector": "A",
+      "soc": "MediaTek MT8167B (quad A35)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Zigbee hub",
+      "interfaces": [
+        "UART",
+        "short-range IR sensor"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "LineageOS WIP (Linux 4.4 kernel tree)"
+      ],
+      "power": "mains",
+      "evidence": "theoretical",
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "TRusselo/echo-plus-2-lineageos-kernel (created 2026-12-17): early Linux 4.4 kernel tree toward a LineageOS port. Capable quad-A35 SoC + Zigbee hub + short-range sensor; cheap post-cloud. Not yet booting; validate UART shell first. Cross-sector find during robotics run."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-ubtech-cruzr-b",
+      "name": "UBTECH Cruzr (B)",
+      "maker": "UBTECH",
+      "model": "Cruzr B",
+      "revision": "",
+      "sector": "D",
+      "soc": "(two internal computers over Ethernet)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet (internal)",
+      "interfaces": [
+        "Android head",
+        "AX12 remote"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "community apps (Stormy)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "low",
+      "status": "watching",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "AntLangbridge/Stormy: Cruzr service robot turned into an autonomous library assistant (UniSC). Android apps for head + AX12 remote, laptop drive script; local-LLM voice stack (Ollama+Whisper+Orpheus) in sibling CruzrAI repo. Early, AI-co-authored."
+        }
+      ],
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
     }
   ],
   "projects": [
@@ -14683,7 +15044,7 @@
       "name": "CleanYourTV",
       "url": "https://github.com/Gathin23/cleanyourtv",
       "devices": [],
-      "stars": 60390,
+      "stars": 65152,
       "last_commit": "2026-11-22",
       "archived": false,
       "momentum": "rising",
@@ -14692,11 +15053,15 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-17",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-17; v3.6.0; 7,931 forks. Fire TV debloat only; no Tizen/webOS/Roku/VIDAA."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Re-verified: 60390->65152 stars, no new commits."
         }
       ]
     },
@@ -14705,8 +15070,8 @@
       "name": "Tellyscope",
       "url": "https://github.com/man15h/tellyscope",
       "devices": [],
-      "stars": 2208,
-      "last_commit": "2026-11-21",
+      "stars": 2803,
+      "last_commit": "2026-12-16",
       "archived": false,
       "momentum": "rising",
       "works": "Phone app: debloat/install/files on Android TV over ADB, no root",
@@ -14714,11 +15079,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-17",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-22; protected-package list; Play closed testing."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Re-verified: 2208->2803 stars, last commit 2026-12-16."
         }
       ]
     },
@@ -14803,8 +15172,8 @@
       "name": "TECHO5 Dot",
       "url": "https://github.com/HuskerMinion/techo5-dot",
       "devices": [],
-      "stars": 300,
-      "last_commit": "2026-11-22",
+      "stars": 398,
+      "last_commit": "2026-12-17",
       "archived": false,
       "momentum": "rising",
       "works": "Echo Dot 2nd/3rd gen, Echo 2nd gen, Echo Input as HA satellites",
@@ -14812,11 +15181,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-17",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-09-16."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Re-verified: 300->398 stars, last commit 2026-12-17."
         }
       ]
     },
@@ -14877,7 +15250,7 @@
         "dev-generic-pf1007l-a33",
         "dev-skylight-calendar15-150cal"
       ],
-      "stars": 1828,
+      "stars": 1991,
       "last_commit": "2026-11-16",
       "archived": false,
       "momentum": "rising",
@@ -14886,11 +15259,15 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-17",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-08; 70+ community builds; documents AiMOR vendor remote root shell."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Re-verified: 1828->1991 stars, no new commits."
         }
       ]
     },
@@ -25353,6 +25730,269 @@
           "text": "Device-support commits with Claude co-author trailers: ReadyNAS 102 (eaf102806d, 2026-12-05), Zyxel XGS1930-28 (60c7bca644, 2026-12-04), Zyxel WAX300H, Doodle Labs RM2-450, ath79 reworks."
         }
       ]
+    },
+    {
+      "id": "proj-github-r4iju-roborock-q7b",
+      "name": "roborock-q7b",
+      "url": "https://github.com/r4iju/roborock-q7b",
+      "devices": [
+        "dev-roborock-q7b-s031apro"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "new",
+      "works": "root SSH + local control on fw 03.01.70 (one unit)",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "MIT. Ships CLAUDE.md/AGENTS.md (agent-assisted) but no Co-Authored-By trailers. Software-only root via factory pw + arbitrary read + voice-pack ZIP traversal."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-oxyp1e-openo4",
+      "name": "openO4",
+      "url": "https://github.com/oxyp1e/openO4",
+      "devices": [
+        "dev-dji-o4-lite-za530"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "new",
+      "works": "persistent root ADB verified live on one unit; fail-closed elsewhere",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "MIT. Recovery-first: mandatory verified vendor.img backup, readback hash-verify before reboot. DUML channel reused from DJI N3. Linux host only. 28 orchestration tests."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-unrealityworks-openg2",
+      "name": "OpenG2",
+      "url": "https://github.com/unRealityWorks/OpenG2",
+      "devices": [
+        "dev-dji-goggles2-zv900"
+      ],
+      "stars": 16,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "rising",
+      "works": "root ADB on Goggles 2 V01.14 (one unit); Doom on panel works",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "MIT, 3 forks. 5 commits Co-Authored-By Claude Opus 4.8. Fills the gap wtfos left (never supported Goggles 2). SELinux-confined shell; read partitions + dji.* services only. doom/ userspace demo."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-jpgneves-dreame-local",
+      "name": "Dreame Local for Home Assistant",
+      "url": "https://github.com/jpgneves/dreame_root",
+      "devices": [
+        "dev-mova-v50",
+        "dev-dreame-l40ultra-r2492"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "new",
+      "works": "full LAN cloud-replacement on stock firmware (no root); ~150 entities, camera, Map Studio",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "MIT, 21 commits. Robot talks to HA over TLS as if it were the Dreame cloud + DNS override. Requires user-supplied TLS chain to the Dreame root CA (self-signed rejected); repo does NOT include certs or extraction method = the real barrier. P2P camera 864x480@15fps, Map Vault backups. Distinct from MOVA Local / dreame-mower-local-ha."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-silvervest-lks32-hoverboard",
+      "name": "lks32-hoverboard",
+      "url": "https://github.com/silvervest/lks32-hoverboard",
+      "devices": [
+        "dev-razor-hovertrax-brights-lks32mc088"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "new",
+      "works": "closed-loop speed + odometry on the hub motor; SWD flashing works; Phase F3/6",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "8/8 commits Co-Authored-By Claude Opus 5.5. RE of Linko LKS32MC088 (Razor Hovertrax Brights). For mowtonomous DIY mower. Next: VESC-subset UART host interface."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-whitneydesignlabs-hoverboard-motor-node",
+      "name": "hoverboard-motor-node",
+      "url": "https://github.com/WhitneyDesignLabs/hoverboard-motor-node",
+      "devices": [
+        "dev-generic-hoverboard-hubmotor-65in"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-10",
+      "archived": false,
+      "momentum": "new",
+      "works": "one breadboard prototype ran at 38.5V/53V; PCB unassembled; fw v2 sim-only",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "MIT. 7/7 commits Co-Authored-By Claude Opus 5.5. Salvaged 6.5in hub motor -> closed-loop wheel, ~$40. Honest status + documented self-start-at-duty-0 failure."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-kardalhaist-wcr",
+      "name": "Open-Source Window Cleaning Robot (WCR)",
+      "url": "https://github.com/KardalHaist/Open_Source-Window_Cleaning-Robot-WCR",
+      "devices": [
+        "dev-chovery-cl1-mw20230509"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": true,
+      "momentum": "dead",
+      "works": "built to assembled PCB + chassis; archived: could not hold suction",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "MIT, 4 commits Co-Authored-By Claude Opus 5.5. RE of Chovery CL-1 as reference. Clone PCB ESP32-S3 + 2x DRV8874. Open RE/schematics/BOM; suction seal unsolved = a self-contained thing to validate."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-noyzzz-roomba-552-stack",
+      "name": "roomba-552-robotics-stack",
+      "url": "https://github.com/noyzzz/roomba-552-robotics-stack",
+      "devices": [
+        "dev-irobot-roomba-552"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "new",
+      "works": "printable deck (STLs) for Pi5+D415+RPLIDAR C1 on a Roomba 552, no drilling",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "1 commit Co-Authored-By Claude Opus 5.5. Reuses the original top-cover snap clips. Turns a dead-battery Roomba into a differential-drive SLAM base over the OI serial protocol."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-trusselo-echo-plus-2-kernel",
+      "name": "echo-plus-2-lineageos-kernel",
+      "url": "https://github.com/TRusselo/echo-plus-2-lineageos-kernel",
+      "devices": [
+        "dev-amazon-echo-plus-2gen-mt8167b"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "new",
+      "works": "early Linux 4.4 kernel tree; not yet booting",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "12 commits with AI co-author trailers. Toward a LineageOS port of the Echo Plus 2nd gen (MT8167B). Validate UART shell first. Cross-sector find."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-antlangbridge-stormy",
+      "name": "Stormy (UBTECH Cruzr)",
+      "url": "https://github.com/AntLangbridge/Stormy",
+      "devices": [
+        "dev-ubtech-cruzr-b"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "new",
+      "works": "robot-side Android apps + drive script; AI voice stack in sibling repo; early",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "4/5 commits Co-Authored-By Claude Opus 5.5. Cruzr -> autonomous library assistant (UniSC Moreton Bay). CruzrAI sibling: Ollama+Whisper+Orpheus TTS."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-dustintodd123-clawbot-vcr",
+      "name": "ClawBot VCR Mode",
+      "url": "https://github.com/dustintodd123/clawbot-vcr-mode",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "new",
+      "works": "replacement firmware for HackMakeMod ClawBot: record/save/loop-play",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "notes": [
+        {
+          "date": "2026-12-17",
+          "text": "2/2 commits Co-Authored-By Claude Opus 5.5. Keeps stock knob controls, adds a D-pad recorder with animated screens. Community mod, not HackMakeMod-supported."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_verified": "2026-12-17"
     }
   ],
   "discussions": [
