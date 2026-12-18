@@ -3954,5 +3954,53 @@
   {
     "app": "TOPdesk (ITSM / service management, strong in NL, DE, UK, Nordics, higher-ed and public sector)",
     "date_seen": "2026-12-17"
+  },
+  {
+    "app": "Playwright (test runner, Trace Viewer, blob/HTML reports) driving CI end-to-end suites on GitHub Actions or GitLab CI: test-reliability operator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Contentful (headless CMS), with Directus and Sanity as sibling connectors: staging-first content-model and bulk-content operator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Microsoft Word (with Google Docs as a second connector): Thesis / Dissertation Format Compliance Operator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Microsoft Excel / Google Sheets workbooks as business-critical models: Spreadsheet-to-Code Extractor ('Sheet2Code')",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "JVM runtime diagnostics: JDK Flight Recorder + JDK Mission Control + Eclipse MAT, plus Spring Boot Actuator and async-profiler",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Workato (enterprise iPaaS / recipe automation): Recipe Doctor and Governor",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Discourse (open-source forum/community platform, also used as an internal knowledge forum or support community): Community Admin Operator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "DefectDojo (OWASP open-source vulnerability management and AppSec orchestration hub): AppSec triage operator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Trino (open-source distributed SQL engine; Starburst as the commercial distribution): query doctor and catalog wizard",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Microsoft Word + Excel + PowerPoint (and Google Docs/Sheets/Slides) output pipeline: 'Pack Builder' for board packs, bid submissions and data-room bundles",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "Attio (modern API-first CRM): Data Model Architect and Migrator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "app": "restic / Kopia (open-source encrypted deduplicating backup tools; Kopia adds a server UI and REST API): backup-assurance operator",
+    "date_seen": "2026-12-18"
   }
 ]
