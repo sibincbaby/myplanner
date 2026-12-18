@@ -7513,5 +7513,60 @@
     "url": "https://github.com/abrarnasirjaffari/RicoAgent",
     "title": "RicoAgent - open-source AI agent for personal and startup finance",
     "date_seen": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/kendrekaran/glide",
+    "title": "Glide - open-source voice/text Mac computer-use agent",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/Jingran96/jr-agent",
+    "title": "jr-agent - local work journal where coding agents claim todos",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/carbongotfound/altitude",
+    "title": "Altitude - local-first computer-use assistant for macOS",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/d-kavinraja/openbridge",
+    "title": "OpenBridge - run OpenCode models inside Claude Code",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/ParsonByte/dsh-damping",
+    "title": "DamPing - DeepSeek Harness UI plugin",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/MuhammadShahzeb123/Unlimited-Astra",
+    "title": "Workspace Bridge MCP (Unlimited-Astra)",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/deonmenezes/hinge-skillAll",
+    "title": "Hinge writing skill for Claude Code and Codex",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/xzx34/PaperDraw",
+    "title": "PaperDraw - agent harness for research figures",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/ZeeMaicee/project-blueprint",
+    "title": "Project Blueprint - SKILL.md project doc generator",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/gjazali/prison",
+    "title": "Prison - per-project micro-VMs for AI coding tools",
+    "date_seen": "2026-12-18"
+  },
+  {
+    "url": "https://github.com/arden-hq/arden",
+    "title": "Arden - local-first personal agent for Mac",
+    "date_seen": "2026-12-18"
   }
 ]
