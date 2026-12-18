@@ -1535,11 +1535,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-18",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "No microphone. Check firmware string before buying."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Re-verified via linked projects (TECHO5 active, v1.6.82; photo-frame-dashboard quiet since 2026-11-16)."
         }
       ]
     },
@@ -1576,11 +1580,15 @@
       "confidence": "high",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-18",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "SECURITY: stock app com.efercro.os.aimor gives vendor server a root shell over unencrypted TCP (photo-frame-dashboard/docs/aimor-remote-root-shell.md)."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Re-verified via linked projects (TECHO5 active, v1.6.82; photo-frame-dashboard quiet since 2026-11-16)."
         }
       ]
     },
@@ -13246,6 +13254,367 @@
       },
       "first_seen": "2026-12-17",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "dev-hanshow-stellar-213-tlsr8359",
+      "name": "Hanshow Stellar 2.13-inch ESL (Pro-213R-N / M3N@ / MFN@, TLSR8359)",
+      "maker": "Hanshow",
+      "model": "Stellar Pro-213R-N-E4LW / Stellar-M3N-E31HA / Stellar-MFN@-E31A",
+      "revision": "HS_EL5102_1M_62_04, HS_EL5102_1FM_60_00",
+      "sector": "E",
+      "soc": "Telink TLSR8359",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Telink 2.4 GHz (Zigbee with ZBee213), NFC FM11NT083V",
+      "interfaces": [
+        "SWS/wired pads",
+        "NFC"
+      ],
+      "bootloader": "Wired first flash via RP2040; factory dump readable",
+      "secure_boot": "none reported",
+      "alt_firmware": [
+        "ZBee213 (Zigbee 3.0, Z2M/ZHA, OTA)"
+      ],
+      "power": "coin cells",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "ZBee213 v0.5.0: four builds by panel controller (JD79656, SSD1680, UC8151/UC8252, MFN SSD1680 212x104); flasher takes dual-verified 512 KiB backup and blocks mismatches. Distinct from MSP430-based HS_EL5102-0_V2-4."
+        }
+      ]
+    },
+    {
+      "id": "dev-vusion-gl340-gu440-cc2510",
+      "name": "VUSION 4.2 GL340 / 2.6 GU440 BWR ESL (CC2510)",
+      "maker": "SES-imagotag / VusionGroup",
+      "model": "GL340 (4.2) / GU440 (2.6)",
+      "revision": "",
+      "sector": "E",
+      "soc": "TI CC2510F32 (8051, 32 KB)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "proprietary radio; NFC via NXP NT3H2111",
+      "interfaces": [
+        "CC debug pads (edge)",
+        "NFC",
+        "I2C to NTAG"
+      ],
+      "bootloader": "Debug lock cleared by chip erase (stock firmware lost)",
+      "secure_boot": "debug lock",
+      "alt_firmware": [
+        "ReVusion (NFC text/images/OTA)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "viteo/ReVusion-CC2510: phone-updated over NFC after one wired unlock; PM3 sleep with NFC/flash/panel unpowered; 2 KB bootloader with CRC-checked OTA."
+        }
+      ]
+    },
+    {
+      "id": "dev-solum-newtoncoreplus-el042r8w4c",
+      "name": "SOLUM Newton Core+ EL042R8W4C 4.2-inch BWRY ESL",
+      "maker": "SOLUM",
+      "model": "Newton Core+ EL042R8W4C",
+      "revision": "",
+      "sector": "E",
+      "soc": "host MCU unknown; NFC bridge 3ALogics TNB132M",
+      "ram": "",
+      "storage": "",
+      "connectivity": "NFC-F (FeliCa, Type 3 Tag)",
+      "interfaces": [
+        "NFC-F",
+        "I2C (TNB132M to host)"
+      ],
+      "bootloader": "not investigated",
+      "secure_boot": "unknown",
+      "alt_firmware": [
+        "SolumNFC (read-only research)"
+      ],
+      "power": "battery",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "SolumNFC v0.1.0 reads IDm/NDEF/EEPROM from a Pixel 9; Fast Bridge Mode image path not yet activated; no display update."
+        }
+      ]
+    },
+    {
+      "id": "dev-sunmi-v1s",
+      "name": "Sunmi V1s handheld Android POS",
+      "maker": "Sunmi",
+      "model": "V1s",
+      "revision": "Ver 1, Ver 2 (Samsung FN62BB memory table)",
+      "sector": "E",
+      "soc": "MediaTek (exact part not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/4G (not verified)",
+      "interfaces": [
+        "thermal printer",
+        "USB"
+      ],
+      "bootloader": "Flashed via LumioFlasher (bundles mtkclient)",
+      "secure_boot": "signed Lumio packages only (tool side)",
+      "alt_firmware": [
+        "Lumio HA panel ROM v0.5.5 (closed source)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Lumio turns V1s into a Home Assistant panel; flasher 0.21.3 (2026-12-12); flasher and ROM source private."
+        }
+      ]
+    },
+    {
+      "id": "dev-sunmi-p1-4g",
+      "name": "Sunmi P1 (4G) Android POS",
+      "maker": "Sunmi",
+      "model": "P1 4G",
+      "revision": "Ver 1 (Ver 2 detected, no ROM)",
+      "sector": "E",
+      "soc": "MediaTek (exact part not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "4G, Wi-Fi (not verified)",
+      "interfaces": [
+        "thermal printer",
+        "USB"
+      ],
+      "bootloader": "Automatic seccfg bootloader unlock by LumioFlasher; original seccfg kept",
+      "secure_boot": "MTK seccfg",
+      "alt_firmware": [
+        "Lumio HA panel ROM v0.5.5-p1-e1 (v0.5.3-p1-e1 hardware-tested)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Full backup needs ~8 GB. P1 Ver 2 unsupported."
+        }
+      ]
+    },
+    {
+      "id": "dev-usr-w610",
+      "name": "USR-W610 serial-to-Wi-Fi/Ethernet converter",
+      "maker": "USR IOT",
+      "model": "USR-W610",
+      "revision": "stock fw 7.03T",
+      "sector": "E",
+      "soc": "MIPS32 LE eCos, likely MT7628 family (inferred)",
+      "ram": "",
+      "storage": "2 MB SPI",
+      "connectivity": "Wi-Fi, Ethernet",
+      "interfaces": [
+        "RS232/RS485 data UART",
+        "SPI flash GD25Q16 (2 MB)",
+        "telnet"
+      ],
+      "bootloader": "No serial console found; flash rewritten over SPI with ESP32",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "Rebus_W610 patched firmware (on-device Modbus polling, WPA3-SAE)"
+      ],
+      "power": "DC 5-36V (not verified)",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Single board: ~100 Modbus req/s from device, WPA3+PMF. Reply decoding not done. Only fwA region written."
+        }
+      ]
+    },
+    {
+      "id": "dev-honeywell-eda51",
+      "name": "Honeywell EDA51 enterprise handheld",
+      "maker": "Honeywell",
+      "model": "EDA51",
+      "revision": "build 212.01.00.0031 (Android 8.1)",
+      "sector": "E",
+      "soc": "not verified (aboot partitions suggest Qualcomm)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi (not verified)",
+      "interfaces": [
+        "USB",
+        "2D imager"
+      ],
+      "bootloader": "OEM unlock + fastboot unlock worked on this build",
+      "secure_boot": "AVB1-signed boot, header v0",
+      "alt_firmware": [
+        "Magisk 31.1 root (stock)"
+      ],
+      "power": "swappable battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "loki-swarm guide 2026-12-14: app-patched boot_a works; manual magiskboot cpio failed; build-specific."
+        }
+      ]
+    },
+    {
+      "id": "dev-matica-xid8300-xid8100",
+      "name": "Matica XID8300 / XID8100 retransfer card printer",
+      "maker": "Matica Technologies",
+      "model": "XID8300 / XID8100",
+      "revision": "",
+      "sector": "E",
+      "soc": "not investigated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet (TCP 50710), USB (SCSI)",
+      "interfaces": [
+        "Ethernet",
+        "USB"
+      ],
+      "bootloader": "n/a (host driver project)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "xid8300-linux CUPS driver"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Protocol recovered by Claude Code + REA from Windows driver; printed cards on an XID8100; many options untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-grassvalley-encore-pmb",
+      "name": "Grass Valley Encore router control system (PMB panels)",
+      "maker": "Grass Valley",
+      "model": "Encore / PMB",
+      "revision": "",
+      "sector": "E",
+      "soc": "not investigated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet (CPL over UDP)",
+      "interfaces": [
+        "Ethernet"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "GVG_Encore_PMB virtual web panels"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Virtual panels sign on as native PMB; protocol from pcaps; simulator included. Claude-co-authored."
+        }
+      ]
     }
   ],
   "projects": [
@@ -15122,8 +15491,8 @@
         "dev-amazon-echoshow8-athena-2gen",
         "dev-skylight-calendar15-150cal"
       ],
-      "stars": 1107,
-      "last_commit": "2026-12-13",
+      "stars": 1191,
+      "last_commit": "2026-12-18",
       "archived": false,
       "momentum": "rising",
       "works": "Alpine Linux HA voice satellite firmware for unlocked Echos",
@@ -15131,7 +15500,7 @@
       "score": 9,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-18",
       "notes": [
         {
           "date": "2026-11-23",
@@ -15140,6 +15509,10 @@
         {
           "date": "2026-12-14",
           "text": "v1.6.75; 1,107 stars, 197 forks; Lenovo Smart Clock (sparrow) hooks 2026-12-13."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "release v1.6.82 2026-12-17; 259 commits since 2026-12-13 (IPv6-only network support); 206 forks."
         }
       ]
     },
@@ -15250,7 +15623,7 @@
         "dev-generic-pf1007l-a33",
         "dev-skylight-calendar15-150cal"
       ],
-      "stars": 1991,
+      "stars": 1998,
       "last_commit": "2026-11-16",
       "archived": false,
       "momentum": "rising",
@@ -15259,7 +15632,7 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-18",
       "notes": [
         {
           "date": "2026-11-23",
@@ -15268,6 +15641,10 @@
         {
           "date": "2026-12-17",
           "text": "Re-verified: 1828->1991 stars, no new commits."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "No push since 2026-11-16; 423 forks."
         }
       ]
     },
@@ -17721,8 +18098,8 @@
       "devices": [
         "dev-hanshow-nebular-154"
       ],
-      "stars": 2,
-      "last_commit": "2026-11-30",
+      "stars": 12,
+      "last_commit": "2026-12-18",
       "archived": false,
       "momentum": "rising",
       "works": "Zigbee 3.0 end-device firmware; build verified, live pairing untested",
@@ -17730,11 +18107,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-18",
       "notes": [
         {
           "date": "2026-12-01",
           "text": "Created 2026-11-26."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Still pushed; sibling ZBee213 released."
         }
       ]
     },
@@ -23210,8 +23591,8 @@
       "devices": [
         "dev-hanshow-nebular-pro-437q-n"
       ],
-      "stars": 1,
-      "last_commit": "2026-12-05",
+      "stars": 5,
+      "last_commit": "2026-12-15",
       "archived": false,
       "momentum": "rising",
       "works": "Zigbee 3.0 firmware for Nebular Pro 437Q-N with Z2M converter, HA blueprints, OTA feed; RP2040 SWire flasher with dual backup",
@@ -23219,8 +23600,13 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11",
-      "notes": []
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Re-verified."
+        }
+      ]
     },
     {
       "id": "proj-github-steanlab-zbee420",
@@ -23231,7 +23617,7 @@
         "dev-hanshow-stellar-pro-420rn-d5lw"
       ],
       "stars": 0,
-      "last_commit": "2026-12-11",
+      "last_commit": "2026-12-12",
       "archived": false,
       "momentum": "rising",
       "works": "Zigbee 3.0 end-device firmware for 4.2-inch Stellar tags; reed switch on XL-3N",
@@ -23239,8 +23625,13 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-12-11",
-      "last_verified": "2026-12-11",
-      "notes": []
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Re-verified."
+        }
+      ]
     },
     {
       "id": "proj-github-the-chri-hanshow-eink-esl-msp430-esp32-spybiwire",
@@ -25993,6 +26384,400 @@
       ],
       "first_seen": "2026-12-17",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "proj-github-steanlab-zbee213",
+      "name": "ZBee213",
+      "url": "https://github.com/steanlab/ZBee213",
+      "devices": [
+        "dev-hanshow-stellar-213-tlsr8359"
+      ],
+      "stars": 40,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Zigbee 3.0 end device firmware for 2.13-inch Hanshow Stellar TLSR8359 tags",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Created 2026-12-12, 65 commits, tags v0.3.0-v0.5.0; Z2M+ZHA converters; OTA index."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-viteo-revusion-cc2510",
+      "name": "ReVusion",
+      "url": "https://github.com/viteo/ReVusion-CC2510",
+      "devices": [
+        "dev-vusion-gl340-gu440-cc2510"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "new",
+      "works": "open NFC-updated firmware for CC2510 Vusion ESLs",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Unlicense; 34 commits squashed (2026-10-26..2026-12-15)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mbzadegan-solumnfc",
+      "name": "SolumNFC",
+      "url": "https://github.com/mbzadegan/SolumNFC",
+      "devices": [
+        "dev-solum-newtoncoreplus-el042r8w4c"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "new",
+      "works": "Android NFC-F research app; reads tag memory, no display update",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "v0.1.0 APK 2026-12-11."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-felix-nguyen05-lumio-flasher",
+      "name": "LumioFlasher",
+      "url": "https://github.com/Felix-Nguyen05/lumio-flasher",
+      "devices": [
+        "dev-sunmi-v1s",
+        "dev-sunmi-p1-4g"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "new",
+      "works": "Windows flasher for signed Lumio HA-panel ROMs on Sunmi V1s/P1",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Source private; bundles mtkclient (GPL-3.0); unsigned exe with SHA-256."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-felix-nguyen05-lumio-ha",
+      "name": "lumio-ha",
+      "url": "https://github.com/Felix-Nguyen05/lumio-ha",
+      "devices": [
+        "dev-sunmi-v1s",
+        "dev-sunmi-p1-4g"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "new",
+      "works": "HACS integration for Lumio panels",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Created 2026-11-20."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nonstopble-rebus-w610",
+      "name": "Rebus_W610",
+      "url": "https://github.com/NonStopBle/Rebus_W610",
+      "devices": [
+        "dev-usr-w610"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "new",
+      "works": "binary-patched stock firmware: on-device Modbus polling + WPA3",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Created 2026-12-14; 19 commits; firmware_skill.md hand-off guide; single board."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-loki-swarm-honeywell-eda51-root",
+      "name": "Honeywell EDA51 unlock/root guide",
+      "url": "https://github.com/loki-swarm/Honeywell-EDA51-Unlock-Root-Guide-Android-8.1-Build-212.01.00.0031-",
+      "devices": [
+        "dev-honeywell-eda51"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "new",
+      "works": "bootloader unlock + Magisk root on build 212.01.00.0031",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Guide only, build-specific."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shirozo-xid8300-linux",
+      "name": "xid8300-linux",
+      "url": "https://github.com/Shirozo/xid8300-linux",
+      "devices": [
+        "dev-matica-xid8300-xid8100"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "steady",
+      "works": "CUPS driver (TCP + USB) for Matica card printers",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "8/12 commits Claude; REA used on vendor Windows driver; USB backend added 2026-12-14."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sendust-gvg-encore-pmb",
+      "name": "GVG Encore PMB virtual panel",
+      "url": "https://github.com/sendust/GVG_Encore_PMB",
+      "devices": [
+        "dev-grassvalley-encore-pmb"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "new",
+      "works": "web virtual PMB panels via reversed CPL/UDP",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "2/2 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-counter-torque-brother-scan-bridge",
+      "name": "brother-scan-bridge",
+      "url": "https://github.com/CounterTorque/brother-scan-bridge",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "new",
+      "works": "eSCL/AirScan bridge for Brother proprietary scan protocol (port 54921)",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "4/4 commits Claude; one unit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-friedkiwi-snusnu",
+      "name": "snusnu",
+      "url": "https://github.com/friedkiwi/snusnu",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SNA router/gateway with IBM 5494 printer controller for IBM i",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "260/1154 commits Claude Opus 5.5; created 2026-11-01."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tobiasklmr-spotify-dashboard",
+      "name": "Spotify dashboard for Sunmi Flex 3",
+      "url": "https://github.com/tobiasklmr/spotify-dashboard",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "new",
+      "works": "PWA turning a Sunmi Flex 3 kiosk into a Spotify display; drives CH9101 status light",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "16 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-guuslieben-conbee-ii-openepaperlink",
+      "name": "PaperLink / ConBee",
+      "url": "https://github.com/GuusLieben/conbee-ii-openepaperlink",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "new",
+      "works": "OpenEPaperLink AP on ConBee II with Phoscon RCP firmware",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "ChatGPT-generated, not reviewed; tested with ST-GR26080/ST-GR22080 on OEPL v0028."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-morluto-rea",
+      "name": "REA (Reverse Engineer Anything)",
+      "url": "https://github.com/morluto/rea",
+      "devices": [],
+      "stars": 503012,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "MCP/CLI orchestrating Ghidra/IDA/JADX for coding agents",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Search API reports 503,012 stars / 120,414 forks (unverified organic-ness)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aishihzong-awesome-rea",
+      "name": "Awesome REA",
+      "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything",
+      "devices": [],
+      "stars": 1319,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "curated AI reverse-engineering cases incl. hardware/drivers section",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Useful source list for AI-assisted hardware cases."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-emirmrkaljevic-usb-rea",
+      "name": "usb-rea",
+      "url": "https://github.com/emirmrkaljevic/usb-rea",
+      "devices": [],
+      "stars": 603,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "USB pcap -> inferred protocol -> Linux userspace driver (MCP)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Not related to morluto/rea."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pablodiazjorge-rea-lab",
+      "name": "rea-lab",
+      "url": "https://github.com/pablodiazjorge/rea-lab",
+      "devices": [],
+      "stars": 23,
+      "last_commit": "2026-10-26",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "preregistered studies on REA effectiveness (482 runs)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "notes": [
+        {
+          "date": "2026-12-18",
+          "text": "Found REA ~2x time/cost, no significant success gain."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -26492,6 +27277,13 @@
       "title": "AI agent for development (OpenWrt forum)",
       "date": "2026 (search summary; forum blocked)",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "disc-github-atc-tlsr-paper-issue-40",
+      "url": "https://github.com/atc1441/ATC_TLSR_Paper/issues/40",
+      "title": "ATC_TLSR_Paper issue #40 (2.13-inch Hanshow flashing; cited by ZBee213)",
+      "date": "older (not dated today)",
+      "first_seen": "2026-12-18"
     }
   ]
 }
