@@ -690,7 +690,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-11-21",
@@ -703,6 +703,10 @@
         {
           "date": "2026-12-12",
           "text": "NDG: RAM-only, no-vendor-files add-on pack tested on Hyundai Inster (sw 260128) — reversible alternative to the NEMESIS root."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "New: SBRIGATI boot-speed scripts for Gen5W_L (IONIQ 6 EU), VM-tested only."
         }
       ]
     },
@@ -898,7 +902,9 @@
       ],
       "bootloader": "Root via script-parser path traversal + core_pattern (local only)",
       "secure_boot": "n/a",
-      "alt_firmware": [],
+      "alt_firmware": [
+        "ClioPlay v5.2.0 (SD-card nav/BT app)"
+      ],
       "power": "",
       "evidence": "proven",
       "india_price": {
@@ -911,11 +917,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-11-21",
           "text": "Rasmus Moorats, blog 2026-11-02. Clock menu was hidden without the map SD card. Linux 2.6.28.10."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Re-verified: ClioPlay v5.2.0 (pushed 2026-12-18, 11 stars) gives offline OSM nav + BT music on non-LIVE units; andronedev RE docs (13 stars)."
         }
       ]
     },
@@ -1623,11 +1633,15 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Worked on one unit (ahilles107/frameo-114k-root)."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Re-verified: frameo-114k-root unchanged (1 star, last push 2026-10-12)."
         }
       ]
     },
@@ -1649,7 +1663,8 @@
       "bootloader": "Locked (AVB); Linux boots from USB without unlock per xiaomibox-ubuntu",
       "secure_boot": "AVB locked",
       "alt_firmware": [
-        "Ubuntu 26.10 kernel 6.18.59 from USB (PoC)"
+        "Ubuntu 26.10 kernel 6.18.59 from USB (PoC)",
+        "Armbian 26.11 trixie (6.18.67-ophub) server/LXQt builds"
       ],
       "power": "",
       "evidence": "experimental",
@@ -1663,11 +1678,15 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "No HDMI audio; Wi-Fi firmware bug mitigated; single developer."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "New: Armbian 26.11 builds (kernel 6.18.67-ophub, 2026-12-12) by sergej19882906 report HDMI audio working (previous PoC had none)."
         }
       ]
     },
@@ -6362,7 +6381,8 @@
       "bootloader": "not verified",
       "secure_boot": "not verified",
       "alt_firmware": [
-        "BMW-NBT-Native-Android-Auto (closed installer)"
+        "BMW-NBT-Native-Android-Auto (closed installer)",
+        "NBT CarPlay installer (kdrcoding/max-screen-nbt)"
       ],
       "power": "vehicle supply",
       "evidence": "experimental",
@@ -6376,7 +6396,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-12-05",
@@ -6385,6 +6405,10 @@
         {
           "date": "2026-12-12",
           "text": "nbt-id4-carplay: wired CarPlay on NBT non-EVO ID4 via Carlinkit; 12/12 commits Claude Sonnet."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "New: kdrcoding/max-screen-nbt free Windows installer (145 stars in 3 days) opens SSH via HU Tool USB file and installs CarPlay/AA."
         }
       ]
     },
@@ -6636,7 +6660,8 @@
       "bootloader": "MIB2 Toolbox",
       "secure_boot": "not verified",
       "alt_firmware": [
-        "audi-tt-8s-altscreen"
+        "audi-tt-8s-altscreen",
+        "Audi_WiFi_SmartPhone_AltScreen v5.8 (closed source)"
       ],
       "power": "vehicle supply",
       "evidence": "experimental",
@@ -6650,7 +6675,7 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-12-05",
@@ -6659,6 +6684,10 @@
         {
           "date": "2026-12-12",
           "text": "mhi2-wireless-carplay adds dongle-free wireless CarPlay on MHI2 fw MU1161."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "New: congobg AltScreen v5.8 adds wireless CarPlay/AA and VC second screen on MHI2/MHI2Q/MHS2 (closed source)."
         }
       ]
     },
@@ -10327,7 +10356,9 @@
       "bootloader": "locked vendor BSP",
       "secure_boot": "n/a (kernel 3.10)",
       "alt_firmware": [
-        "root via open-my-nac USB usbserial overflow"
+        "root via open-my-nac USB usbserial overflow",
+        "psa-nac-toolbox (wireless/fullscreen AA, tried on 42.01.72.32)",
+        "NAC Wave 4 WHD fullscreen CarPlay/AA v0.3.16"
       ],
       "power": "",
       "evidence": "experimental",
@@ -10341,11 +10372,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-12",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-12-12",
           "text": "ESP32-S3 fake PL2303 descriptor overflows usbserial driver -> root shell on :31337, then SSH over the board's Wi-Fi. Two geometries auto-selected (3.10.53-rt56 slot25 / 3.10.17-rt12 slot17); Wave1 TBC. One shot per boot. Builds on jcmfernandes/psa-nac-usbserial-overflow."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "New: psa-nac-toolbox (wireless/fullscreen AA, cluster turns) and NAC Wave 4 WHD fullscreen CarPlay/AA installer v0.3.16."
         }
       ]
     },
@@ -13615,6 +13650,499 @@
           "text": "Virtual panels sign on as native PMB; protocol from pcaps; simulator included. Claude-co-authored."
         }
       ]
+    },
+    {
+      "id": "dev-bmw-cic-professional",
+      "name": "BMW CIC Professional (HIGH) head unit (E/F-series, iDrive 3)",
+      "maker": "BMW",
+      "model": "CIC Professional / HU_CIC",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated in sources",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB (glovebox), MOST",
+      "interfaces": [
+        "USB",
+        "K-CAN",
+        "MOST"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "cic_cpl native CarPlay installer 2026.12.15 (USB, needs coding REMOTE_HMI=aktiv)"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Community CarPlay on CIC Professional (not Business/MID); requires an MFi certificate/identity the user supplies; USB hangs and wireless audio dropouts reported on 12.15."
+        }
+      ]
+    },
+    {
+      "id": "dev-audi-mhs2-mib2",
+      "name": "Audi MMI MHS2 head unit (MIB2, QNX 6.5)",
+      "maker": "Audi (Harman/nVidia MIB2)",
+      "model": "MHS2",
+      "revision": "",
+      "sector": "F",
+      "soc": "NVIDIA Tegra (MIB2 nVidia variant)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "greenrows GEM page (telnet toggle, drive log, backup)",
+        "Audi_WiFi_SmartPhone_AltScreen v5.8"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Engineering-menu extensions installed from SD; also covered by congobg altscreen pack (MHI2/MHI2Q/MHS2)."
+        }
+      ]
+    },
+    {
+      "id": "dev-mercedes-mbux-ntg6-hu6",
+      "name": "Mercedes-Benz MBUX NTG6 / HU6 head unit",
+      "maker": "Mercedes-Benz",
+      "model": "NTG6 / HU6",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [],
+      "power": "vehicle 12 V",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Fullscreen CarPlay/AA on NTG6 is an open question; time4cs repo collects evidence, no verified procedure as of 2026-12-17."
+        }
+      ]
+    },
+    {
+      "id": "dev-viofo-a329s",
+      "name": "VIOFO A329S dash cam",
+      "maker": "VIOFO",
+      "model": "A329S",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Dashcam Firmware (closed-source community firmware, Google Drive backup)"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Community firmware announced 2026-12-17/18; source not published; claims bootloader never modified and stock firmware restorable from SD."
+        }
+      ]
+    },
+    {
+      "id": "dev-smartbox-hw501-v821",
+      "name": "SmartBox HW501 wireless CarPlay/Android Auto adapter",
+      "maker": "white-label (SmartBox)",
+      "model": "HW501",
+      "revision": "",
+      "sector": "F",
+      "soc": "Allwinner V821 (RISC-V RV32)",
+      "ram": "",
+      "storage": "16 MiB SPI NOR",
+      "connectivity": "Wi-Fi AP, Bluetooth, USB",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "none (no verified boot)",
+      "alt_firmware": [
+        "none; security assessment only"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Unauth root command injection via /getlogs from the adapter's Wi-Fi AP (dynamically confirmed); unsigned OTA; root adbd; Linux 5.4.220 Tina 5.0; 16 MiB SPI NOR."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-z1-ly2807-v851s",
+      "name": "Model Z1 wireless CarPlay dongle (FCC 2A7G5-Z1, project ly2807)",
+      "maker": "generic",
+      "model": "Z1",
+      "revision": "",
+      "sector": "F",
+      "soc": "Allwinner V851s (Cortex-A7)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth, USB",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "mazda-carplay-dongle 1.0.0 (custom customer partition)"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Custom firmware built from stock image; recovery/bootloader never written by update; Realtek RTL8733BS; MFi chip on I2C."
+        }
+      ]
+    },
+    {
+      "id": "dev-shunxinda-9520-ac8227l",
+      "name": "Generic 9520 Android head unit (AutoChips AC8227L, 'shunxinda')",
+      "maker": "generic (customer code shunxinda)",
+      "model": "9520",
+      "revision": "",
+      "sector": "F",
+      "soc": "AutoChips AC8227L (4x A7, MT8127 family), Mali-450",
+      "ram": "1 GB",
+      "storage": "64 GB eMMC",
+      "connectivity": "",
+      "interfaces": [
+        "UART (MCU)",
+        "USB"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "none yet; research"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Real 1 GB RAM (meminfo faked to 4 GB), Android 8.1 reporting 10, kernel 3.18.79 faked as 4.14, test-keys user build; MCU on /dev/ttyMT2/3."
+        }
+      ]
+    },
+    {
+      "id": "dev-saab-93-icm2",
+      "name": "Saab 9-3 (9440, 2003-2012) ICM2 infotainment control module",
+      "maker": "Saab/GM",
+      "model": "ICM2 / ICM67",
+      "revision": "",
+      "sector": "F",
+      "soc": "OEM unknown; replacement is ESP32-S3 + 2x ESP32-C6",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "GMLAN CAN",
+        "I-bus",
+        "P-bus"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ICM67 open replacement (ESP32-S3 + dual ESP32-C6)"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Replacement build with GMLAN tools, Tech 2/CANdi emulation; passive listen-only default."
+        }
+      ]
+    },
+    {
+      "id": "dev-bmw-e90-ccc",
+      "name": "BMW E90 CCC (Car Communication Computer)",
+      "maker": "BMW",
+      "model": "CCC",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "K-CAN",
+        "MOST",
+        "LVDS"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [],
+      "power": "vehicle 12 V",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Restoration research; case-study unit shows 'No LVDS signal'; no mod yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-luchang-smart451-wince6",
+      "name": "Luchang aftermarket head unit for Smart Fortwo 451 (Windows CE 6.0)",
+      "maker": "Shenzhen Luchang (路畅)",
+      "model": "Smart 451 fit",
+      "revision": "",
+      "sector": "F",
+      "soc": "ARMV4I-class (exact SoC not stated)",
+      "ram": "",
+      "storage": "TF card",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Smart451-OS native Win32/GDI HMI alongside OEM shell"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Native CarPlay ruled out (needs MFi hardware); app-layer modernization validated on the real car."
+        }
+      ]
+    },
+    {
+      "id": "dev-alpine-a110-myspin",
+      "name": "Alpine A110 (gen 1) head unit with Bosch mySPIN",
+      "maker": "Alpine/Renault (Bosch mySPIN)",
+      "model": "A110 MMI",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "openspin probe (Android, GPL-3.0)"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Original mySPIN app left the stores; openspin probe gets image on screen and touch back over USB in one car."
+        }
+      ]
+    },
+    {
+      "id": "dev-royalenfield-tripper-k1g",
+      "name": "Royal Enfield Tripper Dash K1G (Guerrilla 450 / Himalayan 450 / Bear 650)",
+      "maker": "Royal Enfield",
+      "model": "Tripper Dash K1G",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "40NM40BHP (GRR450 Dash) iOS app streams H.264 nav to the stock dash"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "526x300 H.264 TFT; Wi-Fi control plane UDP 2000/2002 with RSA-1024 + AES-256 handshake; baseline dash fw 11.63. India-made motorcycle."
+        }
+      ]
+    },
+    {
+      "id": "dev-tata-nexon-bs6-7in-harman",
+      "name": "Tata Nexon BS6 facelift 7-inch infotainment (Harman, 2020-2023)",
+      "maker": "Tata Motors / Harman",
+      "model": "Nexon 7-inch",
+      "revision": "",
+      "sector": "F",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Official R15.40 update mirrored (unmodified)"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-19"
+      },
+      "acquisition_priority": "none",
+      "score": 2,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Only a mirror of Tata's official update; no unlock or mod. Useful as a firmware artifact for analysis."
+        }
+      ]
     }
   ],
   "projects": [
@@ -15465,8 +15993,8 @@
       "name": "CleanTV",
       "url": "https://github.com/JohnWayneeee/cleantv",
       "devices": [],
-      "stars": 53,
-      "last_commit": "2026-11-06",
+      "stars": 61,
+      "last_commit": "2026-12-08",
       "archived": false,
       "momentum": "steady",
       "works": "Claude Code skill: TV debloat + picture/sound calibration",
@@ -15474,11 +16002,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-24."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Re-verified: 61 stars (was 53), pushed 2026-12-08."
         }
       ]
     },
@@ -15664,11 +16196,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-19",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "One unit."
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Re-verified: no change."
         }
       ]
     },
@@ -26778,6 +27314,625 @@
           "text": "Found REA ~2x time/cost, no significant success gain."
         }
       ]
+    },
+    {
+      "id": "proj-github-dommett-bmw-cic-carplay",
+      "name": "BMW CIC native CarPlay guide",
+      "url": "https://github.com/dommett/bmw-cic-carplay",
+      "devices": [
+        "dev-bmw-cic-professional"
+      ],
+      "stars": 103,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Community guide; points at wdijahah/bmw-cic-mmi cic_cpl 2026.12.15 installer",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Created 2026-12-14, 103 stars in 4 days; Copilot co-authored commits; installer needs user-supplied MFi certificate/identity."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wdijahah-bmw-cic-mmi",
+      "name": "bmw-cic-mmi (cic_cpl CarPlay installer)",
+      "url": "https://github.com/wdijahah/bmw-cic-mmi",
+      "devices": [
+        "dev-bmw-cic-professional"
+      ],
+      "stars": null,
+      "last_commit": null,
+      "archived": false,
+      "momentum": "rising",
+      "works": "Release 2026.12.15 per dommett guide; repo reachable via git ls-remote, search API did not return it",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Not inspected directly; metadata not available."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kdrcoding-max-screen-nbt",
+      "name": "NBT CarPlay (free Windows installer)",
+      "url": "https://github.com/kdrcoding/max-screen-nbt",
+      "devices": [
+        "dev-bmw-nbt-hu-nbt",
+        "dev-bmw-nbt-evo-id5-id6",
+        "dev-bmw-entrynav2-entryevo"
+      ],
+      "stars": 145,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "One-click SSH open (HU Tool file) + CarPlay/AA install over ENET",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Created 2026-12-16, 145 stars, GPL-3.0; bundles HU Tool NBT-SSH file with author's permission."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-morcibacsi-psa-nac-toolbox",
+      "name": "PSA NAC Toolbox",
+      "url": "https://github.com/morcibacsi/psa-nac-toolbox",
+      "devices": [
+        "dev-psa-stellantis-nac-imx6"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wireless AA, full-screen AA, AA turns on cluster; tried on fw 42.01.72.32",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "321 commits since 2026-11-14; 290 Claude co-authored; ships CLAUDE.md for agents."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-afu1986-nac-carplay-androidauto-fullscreen",
+      "name": "NAC Wave 4 WHD fullscreen CarPlay/AA",
+      "url": "https://github.com/afu1986/NAC-Carplay-AndroidAuto-fullscreen",
+      "devices": [
+        "dev-psa-stellantis-nac-imx6"
+      ],
+      "stars": 43,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Tested on 42.03.31.32, 44.06.44.22, 44.07.33.32 (1920x720 WHD)",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "v0.3.16; SSH installer with fingerprinted profiles."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-congobg-audi_wifi_smartphone_altscreen",
+      "name": "Audi Wi-Fi SmartPhone AltScreen",
+      "url": "https://github.com/congobg/Audi_WiFi_SmartPhone_AltScreen",
+      "devices": [
+        "dev-audi-mhi2-mu1462",
+        "dev-audi-mhs2-mib2"
+      ],
+      "stars": 11,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wireless CarPlay/AA + second screen on virtual cockpit; RAM-only symlink hooks",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "v5.8; source not published (anti-reseller)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-yurasmetanka-greenrows",
+      "name": "greenrows (Audi MHS2 GEM page)",
+      "url": "https://github.com/yurasmetanka/greenrows",
+      "devices": [
+        "dev-audi-mhs2-mib2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Tested on a fake-unit test suite; no emulator for the GEM",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "All 9 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-time4cs-mercedes-ntg6-hu6-research",
+      "name": "MBUX NTG6/HU6 fullscreen research",
+      "url": "https://github.com/time4cs/mercedes-ntg6-hu6-research",
+      "devices": [
+        "dev-mercedes-mbux-ntg6-hu6"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Evidence collection only",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Status: open question."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dashcam-firmware-feedback",
+      "name": "Dashcam Firmware (VIOFO A329S) feedback",
+      "url": "https://github.com/dashcam-firmware/feedback",
+      "devices": [
+        "dev-viofo-a329s"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Firmware closed; issue tracker only",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Website dashcam-firmware.github.io created 2026-12-17."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-stefanicla-smartbox-hw501-security-research",
+      "name": "SmartBox HW501 security assessment",
+      "url": "https://github.com/stefanicla/smartbox-hw501-security-research",
+      "devices": [
+        "dev-smartbox-hw501-v821"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "12 findings; root command injection confirmed live",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Claude Code CLI 2.1.337 orchestrating deepseek-v4.1-flash; no vendor contact."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-erhunyilman-mazda-carplay-dongle",
+      "name": "Mazda CarPlay dongle firmware",
+      "url": "https://github.com/ErhunYilman/mazda-carplay-dongle",
+      "devices": [
+        "dev-generic-z1-ly2807-v851s"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "1.0.0 rebrands splash; custom programs planned",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "13/13 commits Claude co-authored; README says the repo contains stock firmware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jackhric-headunit-ac8227l",
+      "name": "AC8227L head unit research",
+      "url": "https://github.com/jackhric/headunit-ac8227l",
+      "devices": [
+        "dev-shunxinda-9520-ac8227l"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Docs + probe scripts; full eMMC backup method",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Claude Code session trailer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jbsanderson92-icm67",
+      "name": "Saab 9-3 ICM67 replacement platform",
+      "url": "https://github.com/jbsanderson92/ICM67",
+      "devices": [
+        "dev-saab-93-icm2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Author-reported on car",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "README mentions AI credits funding; no ROMs bundled."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jcallinan-bmw-e90-ccc-research",
+      "name": "BMW E90 CCC research",
+      "url": "https://github.com/jcallinan/bmw-e90-ccc-research",
+      "devices": [
+        "dev-bmw-e90-ccc"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-13",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Diagnostics only",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "17 Claude co-authored commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-toy-chang-smart451-os",
+      "name": "Smart451-OS",
+      "url": "https://github.com/Toy-Chang/Smart451-OS",
+      "devices": [
+        "dev-luchang-smart451-wince6"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Validated on real car (author)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "CeGCC 9.3.0 ARMV4I cross-compile."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-localpaperai-sbrigati",
+      "name": "S.B.R.I.G.A.T.I. Gen5W_L boot speedup",
+      "url": "https://github.com/LocalPaperAI/SBRIGATI",
+      "devices": [
+        "dev-hyundai-kia-gen5w-s5w-m"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-11",
+      "archived": false,
+      "momentum": "steady",
+      "works": "VM only (QEMU with IONIQ 6 EU rootfs); not tested in a car",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Claims 2.2x faster boot in VM."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-stevelea-xpengaa",
+      "name": "XpengAA (XpengUSB fork)",
+      "url": "https://github.com/stevelea/XpengAA",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "XpengUSB archiver proven in car; AA proxy integration not working yet",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Radxa Cubie A5E presents as XPENG dashcam USB drive; OBD BLE->MQTT ~300 entities."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-corentingc-openspin",
+      "name": "openspin (Bosch mySPIN)",
+      "url": "https://github.com/CorentinGC/openspin",
+      "devices": [
+        "dev-alpine-a110-myspin"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Probe works in one Alpine A110",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "10/10 Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-daveeedev-obd2-mcp",
+      "name": "OBD2-MCP",
+      "url": "https://github.com/DaveeeDev/OBD2-MCP",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Read-only MCP server for J2534/SocketCAN",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Writes/flashing blocked by design."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-adwaiyrandale-grr450-dash",
+      "name": "40NM40BHP (GRR450 Dash)",
+      "url": "https://github.com/adwaiyrandale/grr450-dash",
+      "devices": [
+        "dev-royalenfield-tripper-k1g"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Author-built iOS app; baseline dash fw 11.63",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Protocol: UDP 2000/2002, RSA-1024+AES-256 auth, RTP H.264."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-prakharprasad-tata-nexon-bs6-infotainment-firmware",
+      "name": "Tata Nexon BS6 R15.40 firmware mirror",
+      "url": "https://github.com/prakharprasad/tata-nexon-bs6-infotainment-firmware",
+      "devices": [
+        "dev-tata-nexon-bs6-7in-harman"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-12",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Official file mirror",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Unmodified OEM file."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pxwel-dev-clioplay",
+      "name": "ClioPlay",
+      "url": "https://github.com/pxwel-dev/ClioPlay",
+      "devices": [
+        "dev-renault-carminat-tomtom-live"
+      ],
+      "stars": 11,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v5.2.0 offline OSM navigation + BT music on non-LIVE Carminat TomTom",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "266 commits since 2026-10-23; SD-card install; Bluetooth updates via ClioPlay Link."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andronedev-carminat-tomtom-live-re",
+      "name": "Carminat TomTom LIVE reverse engineering",
+      "url": "https://github.com/andronedev/carminat-tomtom-live-re",
+      "devices": [
+        "dev-renault-carminat-tomtom-live"
+      ],
+      "stars": 13,
+      "last_commit": "2026-11-03",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Docs; Samsung S5P6440, NAND locked, SD side modifiable",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Links the nns.ee 2026-11-02 write-up."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sergej19882906-xiaomi-tv-box-s-2nd-gen-jaws",
+      "name": "Armbian for Xiaomi TV Box S 2nd Gen (jaws)",
+      "url": "https://github.com/sergej19882906/Xiaomi-TV-Box-S-2nd-Gen-jaws",
+      "devices": [
+        "dev-xiaomi-tvboxs-mdz28aa-2gen"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Armbian 26.11 trixie, kernel 6.18.67-ophub; HDMI + HDMI audio + IR work; Panfrost GPU via DTB patch",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Built in GitHub Actions; boot on real device listed as requiring hardware confirmation."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-furilabs-headunit-server",
+      "name": "FuriOS headunit-server",
+      "url": "https://github.com/FuriLabs/headunit-server",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Daemon + applets (maps, telephony, motion) for using a FuriOS phone as a head unit; no README",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Created 2026-12-12 by FuriLabs (FLX1 phone maker)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-victorpenguinextol-audi-mmi-customization-tool",
+      "name": "audi-mmi-customization-tool (SUSPECTED LURE)",
+      "url": "https://github.com/VictorPenguinExtol/audi-mmi-customization-tool",
+      "devices": [],
+      "stars": 69,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "dead",
+      "works": "Do not run: 69 stars / 0 forks, random commit messages, no real README",
+      "ai_assisted": false,
+      "score": 0,
+      "confidence": "low",
+      "first_seen": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "notes": [
+        {
+          "date": "2026-12-19",
+          "text": "Pattern matches star-boosted fake-tool repos; not downloaded or executed."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -27284,6 +28439,13 @@
       "title": "ATC_TLSR_Paper issue #40 (2.13-inch Hanshow flashing; cited by ZBee213)",
       "date": "older (not dated today)",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "disc-nns-ee-renault-hack",
+      "url": "https://blog.nns.ee/2026/11/02/renault-hack/",
+      "title": "Renault Carminat TomTom LIVE hack write-up (linked from andronedev RE repo)",
+      "date": "2026-11-02",
+      "first_seen": "2026-12-19"
     }
   ]
 }

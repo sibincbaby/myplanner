@@ -1,6 +1,6 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-18_
+_Updated 2026-12-19_
 
 | Device | SoC | What it unlocks | India price | Priority | Last verified |
 |---|---|---|---|---|---|
@@ -22,10 +22,11 @@ _Updated 2026-12-18_
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 2026-11-26 |
 | Google Meet Series One room kit compute (Chromebox ENDEAVOUR) | Intel Core i7-8550U + 2x Coral Edge TPU (M.2 dual) | Debian 13.8 with Huddly camera, audio bar and both Edge TPUs working | not checked | medium | 2026-12-16 |
 | Mersive Solstice Pod Gen3 (SP8096) | Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530 | Stock Android 7.1.1 debloated to Android TV box (erikb-lab), LineageOS 22.2 / Android 15 on Linux 4.4.302, Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture, OpenPod local collaboration/signage suite, One-KVM PoE+ IP-KVM on mainline 6.12.22 (birwin88) | not checked | medium | 2026-12-11 |
-| PSA/Stellantis NAC head unit | NXP i.MX6 | root via open-my-nac USB usbserial overflow | not checked | medium | 2026-12-12 |
+| PSA/Stellantis NAC head unit | NXP i.MX6 | root via open-my-nac USB usbserial overflow, psa-nac-toolbox (wireless/fullscreen AA, tried on 42.01.72.32), NAC Wave 4 WHD fullscreen CarPlay/AA v0.3.16 | not checked | medium | 2026-12-19 |
 | Roborock Q7B | (roborock.vacuum.sc01, armv7l) | stock+root (debug_mode) | not checked | medium | 2026-12-17 |
 | 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 2026-12-05 |
 | Amazon Echo Dot (5th gen, 2022) | not checked | Rooted Fire OS + headless TWRP, TECHO5 Dot (HA voice satellite) | not checked | medium | 2026-12-14 |
+| BMW CIC Professional (HIGH) head unit (E/F-series, iDrive 3) | not stated in sources | cic_cpl native CarPlay installer 2026.12.15 (USB, needs coding REMOTE_HMI=aktiv) | not checked | medium | 2026-12-19 |
 | Creality Nebula Pad / K1 mainboard (Ingenic X2000E) | Ingenic X2000E (XBurst2, MIPS32r5) | nocry (rescue/backup/firmware install), nocry-vm (QEMU machine model), NebulaOS / SimpleAF (third-party, not verified today) | not checked | medium | 2026-11-29 |
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO), T100-LiDAR (sdcnm, gandizm), mid360-agras-tools | not checked | medium | 2026-12-03 |
 | DJI Goggles N3 | not verified (Verisilicon vc8000e/vc8000d codec blocks) | N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods), OpenDJI (ADB root, Sparrow2 SDR, analog RX) | not checked | medium | 2026-12-10 |
@@ -91,7 +92,7 @@ _Updated 2026-12-18_
 | Wyze Cam v3 (and v4 / T41) | Ingenic T31 (v3); Ingenic T41 with NNA (v4) | Thingino; thingino-ai detectors | not checked | medium | 2026-11-24 |
 | Xiaomi Mi 9 (cepheus) | Qualcomm Snapdragon 855 + WCN3990 Wi-Fi | mi9-wifi-fpv (KernelSU + kernel module) | not checked | medium | 2026-12-10 |
 | Xiaomi Smart Speaker Pro (OH2P) | Amlogic (exact part not stated in repo) | Xiaomi-OH2P-Airplay2 patched slot (SSH, root, OTA off) | not checked | medium | 2026-12-15 |
-| Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC) | not checked | medium | 2026-11-23 |
+| Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC), Armbian 26.11 trixie (6.18.67-ophub) server/LXQt builds | not checked | medium | 2026-12-19 |
 | ZOYI ZT706S handheld oscilloscope multimeter | STM32H7 family (shared OpenOSC build; exact part not verified) | OpenOSC (users run it; many features untested by author) | not checked | medium | 2026-12-06 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 2026-11-26 |
 | Hanshow Stellar-L3N ESL | Telink TLSR8359 | stellar-prog (pogo fixture + web flasher) | not checked | medium | 2026-12-01 |
