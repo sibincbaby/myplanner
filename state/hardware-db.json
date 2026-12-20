@@ -1009,7 +1009,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-22",
@@ -1026,6 +1026,10 @@
         {
           "date": "2026-12-13",
           "text": "FM-1 firmware ecosystem spreads to M-Vave SMK-37 Pro/Elite/MKE-P37 (18 ports via SMK-37 Firmware Hub); fm1_open 446 stars/91 forks."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "95 new GitHub repos matching FM-1/M-VAVE created 2026-12-14..20 (search API), incl. loaders, emulators, a firmware-review service and ports to sibling SMC-PAD Pocket and SMK-37 Pro."
         }
       ]
     },
@@ -1196,7 +1200,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-22",
@@ -1205,6 +1209,10 @@
         {
           "date": "2026-12-15",
           "text": "Re-verified: quest-bootloader-unlocker 107 stars, last push 2026-11-20. No material change."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "tiramisu (2026-12-17) claims runtime kernel root on Quest 2 too; unverified."
         }
       ]
     },
@@ -1723,7 +1731,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-23",
@@ -1732,6 +1740,10 @@
         {
           "date": "2026-12-07",
           "text": "New: cable-free Wi-Fi jailbreak documented on PW3 fw 5.16.2.1.1 (bariskayhan93, 2026-11-30); Verso Rust reader lists PW3 as untested, PW4 reported working."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Inkwell added OTA updates with a beta channel and v1.7.0 PW4 edition (2026-12-19); PW4 final-image boot test still pending."
         }
       ]
     },
@@ -14143,6 +14155,666 @@
           "text": "Only a mirror of Tata's official update; no unlock or mod. Useful as a firmware artifact for analysis."
         }
       ]
+    },
+    {
+      "id": "dev-sony-ilce7rm5-a7rv",
+      "name": "Sony A7R V (ILCE-7RM5) mirrorless camera",
+      "maker": "Sony",
+      "model": "ILCE-7RM5",
+      "revision": "stock firmware 4.00 as base image",
+      "sector": "G",
+      "soc": "Sony BIONZ XR (not verified today)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT, USB-C",
+      "interfaces": [
+        "USB-C",
+        "SD/CFexpress card"
+      ],
+      "bootloader": "Community firmware builds installed via a per-device first-install step and card update",
+      "secure_boot": "signed updates; community tooling uses a published research key",
+      "alt_firmware": [
+        "a7r5-rea 4.40 builds",
+        "A7R5 Studio (dacong-a7r5)",
+        "A7R5 Toolbox 0.8.11 (Windows)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Community custom-firmware toolchain (a7r5-rea, Apache-2.0, 37 stars) adds A7CR-derived AI subject detection, LA-EA5 video AF, custom aspect ratios and 24 filter slots. Only one stock-4.00 first install on hardware is reported for the Windows toolbox; brick risk if interrupted."
+        }
+      ]
+    },
+    {
+      "id": "dev-meta-quest3-eureka",
+      "name": "Meta Quest 3 / Quest 3S",
+      "maker": "Meta",
+      "model": "Quest 3 (eureka) / Quest 3S (panther)",
+      "revision": "kernel 5.10.252 builds before the 2026-12-07 OTA",
+      "sector": "G",
+      "soc": "Snapdragon XR2 Gen 2",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 6E, BT",
+      "interfaces": [
+        "USB-C (ADB)"
+      ],
+      "bootloader": "locked",
+      "secure_boot": "verified boot on",
+      "alt_firmware": [
+        "runtime root (tiramisu, Lantern) - no persistent root"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Two runtime (non-persistent) root projects appeared in December 2026. Lantern README says Meta patched it in builds shipped 2026-12-07; both refuse unknown kernels. Root clears on reboot; holding back OTAs required. Not independently verified."
+        }
+      ]
+    },
+    {
+      "id": "dev-coocaa-p9-mt5862",
+      "name": "Coocaa P9 projector",
+      "maker": "Coocaa (Skyworth)",
+      "model": "P9",
+      "revision": "Android 9 Coocaa OS, kernel 4.9.118",
+      "sector": "G",
+      "soc": "MediaTek MT5862 (4x Cortex-A53, 32-bit userland)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, network ADB",
+      "interfaces": [
+        "network ADB 5555"
+      ],
+      "bootloader": "not unlocked; no flashing needed for temporary root",
+      "secure_boot": "dev-keys build, SELinux permissive",
+      "alt_firmware": [
+        "temporary root (coocaa-p9-root)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Temporary root documented on one firmware via a debuggable system app and a vendor root daemon shipped in the firmware; derived from Skyworth-RootPoC. Other Coocaa/Skyworth models unverified."
+        }
+      ]
+    },
+    {
+      "id": "dev-magcubic-hy6300-h726",
+      "name": "Magcubic HY6300 projector (Allwinner H726)",
+      "maker": "Magcubic",
+      "model": "HY6300",
+      "revision": "retail unit audited 2026-12-19",
+      "sector": "G",
+      "soc": "Allwinner H726",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [],
+      "bootloader": "not covered",
+      "secure_boot": "not covered",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Offline forensic audit found vendor silent-install/update chains (Zeasn/WhaleTV, hanychx app store) running as system on a retail unit. Treat stock firmware as untrusted; a reason to prefer the H713 Linux/AOSP replacement routes on sibling models."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-bdps3200",
+      "name": "Sony BDP-S3200 Blu-ray player",
+      "maker": "Sony",
+      "model": "BDP-S3200",
+      "revision": "official update M19R0181 as base",
+      "sector": "G",
+      "soc": "MediaTek (model not stated)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet, Wi-Fi",
+      "interfaces": [
+        "USB",
+        "HDMI"
+      ],
+      "bootloader": "stock updater accepts the rebuilt package",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "Lockness01 CFW V10 (Homebrew Launcher, DOOM)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Windows builder (12 stars) rebuilds an official update into CFW with a homebrew launcher reached from the Internet Browser entry. Closed release exe with source folder; brick risk."
+        }
+      ]
+    },
+    {
+      "id": "dev-ck865ble-kitchenscale",
+      "name": "CK865BLE kitchen scale",
+      "maker": "generic",
+      "model": "CK865BLE",
+      "revision": "",
+      "sector": "G",
+      "soc": "Onmicro HS6621CG (Cortex-M4F 64 MHz)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD (assumed, not verified)"
+      ],
+      "bootloader": "stock firmware still boots; one 4 KB sector replaced and restorable",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "atc1441 scale firmware with DOOM"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "atc1441 (2026-12-15) replaces the app while keeping full scale function: tare, history, battery curve, 30 uA sleep; DOOM optional. --restore returns stock. Shows cheap BLE scales are colour-screen Cortex-M4 dev boards."
+        }
+      ]
+    },
+    {
+      "id": "dev-numworks-n0120",
+      "name": "NumWorks N0120 calculator",
+      "maker": "NumWorks",
+      "model": "N0120",
+      "revision": "Epsilon below 26.4.2",
+      "sector": "G",
+      "soc": "STM32H725",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB-C (DFU)"
+      ],
+      "bootloader": "owner-reachable DFU after Librehax",
+      "secure_boot": "RDP level 1 (regressed to 0 by exploit)",
+      "alt_firmware": [
+        "alternative bootloaders/firmware after DFU"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Librehax (GPL-3.0, 2026-12-15) gets owners back to ROM DFU on firmware before Epsilon 26.4.2; patched since. Upgrade-avoid if you want third-party firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-8bitdo-micro",
+      "name": "8BitDo Micro controller",
+      "maker": "8BitDo",
+      "model": "Micro",
+      "revision": "",
+      "sector": "G",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "vendor bootloader untouched; L+R update mode",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "MicroMod (MIT)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "MicroMod (2026-12-13) layers macropad, BT mouse, macros and a KOReader page-turner plugin on stock firmware, installed from a browser; original firmware one click away."
+        }
+      ]
+    },
+    {
+      "id": "dev-gopro-hero-2014-chdha301",
+      "name": "GoPro HERO (2014, CHDHA-301)",
+      "maker": "GoPro",
+      "model": "CHDHA-301 'Bolinas'",
+      "revision": "firmware HD3.20.01.09",
+      "sector": "G",
+      "soc": "Ambarella A7LS",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB mini",
+        "microSD"
+      ],
+      "bootloader": "untouched; RAM-only patches via autoexec script",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "GoPro-HERO-2014-Webcam (UVC 1080p30)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Becomes a 1080p30 MJPEG UVC webcam on Windows with live ISP control; nothing flashed. One author, created 2026-12-18."
+        }
+      ]
+    },
+    {
+      "id": "dev-itel-it5031-sc6531e",
+      "name": "itel IT5031 keypad phone",
+      "maker": "itel",
+      "model": "IT5031",
+      "revision": "",
+      "sector": "G",
+      "soc": "Spreadtrum SC6531E",
+      "ram": "",
+      "storage": "",
+      "connectivity": "GSM, USB",
+      "interfaces": [
+        "USB (boot ROM download mode)"
+      ],
+      "bootloader": "boot ROM download mode, RAM-load payload",
+      "secure_boot": "n/a",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Static analysis of two flash dumps: the 'PC Camera' menu is orphaned, no UVC code exists; a RAM-loaded UVC payload is built but has never run on the device. Relevant to India: SC6531E phones are ubiquitous and near-free."
+        }
+      ]
+    },
+    {
+      "id": "dev-yuimer-kptpro-ac792n",
+      "name": "Yuimer KPT Pro multi-effects pedal",
+      "maker": "Yuimer",
+      "model": "KPT Pro",
+      "revision": "firmware V17",
+      "sector": "G",
+      "soc": "JieLi AC792N (WL83 family)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, BLE MIDI",
+      "interfaces": [
+        "USB",
+        "ST7789 display",
+        "I2S"
+      ],
+      "bootloader": "bootloader recovery mode documented",
+      "secure_boot": "firmware scrambled by vendor tool (decoded)",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Portuguese RE write-up (2026-12-18) decodes the firmware, pin map, display, audio path and preset format. No replacement firmware yet; same JieLi family as the M-VAVE FM-1 boom."
+        }
+      ]
+    },
+    {
+      "id": "dev-sonicake-pocketmaster",
+      "name": "Sonicake Pocket Master guitar pedal",
+      "maker": "Sonicake",
+      "model": "Pocket Master",
+      "revision": "stock 1.3.3",
+      "sector": "G",
+      "soc": "not stated in README excerpt",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "flash_boot preserved; both side buttons at power-on enter update mode",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "pmaudio (GPL-3.0)",
+        "community Pocket Master CFW 1.5.1"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "pmaudio turns it into a 2x2 class-compliant USB interface, USB-MIDI controller and on-pedal NAM amp; tested on one pedal only, guitar mono."
+        }
+      ]
+    },
+    {
+      "id": "dev-dji-power-1000v2",
+      "name": "DJI Power 1000 V2 power station",
+      "maker": "DJI",
+      "model": "Power 1000 V2",
+      "revision": "",
+      "sector": "G",
+      "soc": "n/a",
+      "ram": "",
+      "storage": "",
+      "connectivity": "SDC port (UART DUML)",
+      "interfaces": [
+        "SDC 4 signal pins"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "SDC accessory port carries DJI DUML over UART 115200 with an undocumented command set; decoder + Wireshark dissector published. Power pins at 32-58 V up to 42 A: read-only sniffing only."
+        }
+      ]
+    },
+    {
+      "id": "dev-epson-v850pro-gtx980",
+      "name": "Epson Perfection V850 Pro / V800 / V700 / V750 film scanners",
+      "maker": "Epson",
+      "model": "GT-X980 (V850 Pro)",
+      "revision": "USB 04b8:0151, 04b8:012c",
+      "sector": "G",
+      "soc": "n/a",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "plenka (Rust, LGPL-2.1)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "plenka scans film with infrared dust removal without SANE or Epson's driver; tested V850 Pro and (user) V700. 171/171 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-canon-canoscan-8000f",
+      "name": "Canon CanoScan 8000F film scanner",
+      "maker": "Canon",
+      "model": "CanoScan 8000F",
+      "revision": "USB 04a9:220f",
+      "sector": "G",
+      "soc": "n/a",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "canoscan8000f (native macOS libusb driver)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Unsupported by SANE/VueScan; new native driver verified byte-for-byte against replayed Canon driver sessions, IR dust removal working. 30/30 commits Claude co-authored; needs Canon's original library once."
+        }
+      ]
+    },
+    {
+      "id": "dev-eego-reader-a4",
+      "name": "EEGO Reader A4 e-reader",
+      "maker": "EEGO",
+      "model": "Reader A4",
+      "revision": "",
+      "sector": "G",
+      "soc": "ESP32 family (CrossPoint target; exact chip not verified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "web flasher via crosspointreader.com",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "CrossPoint",
+        "CrossPoint Bookshelf"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Now a CrossPoint target with touch; Bookshelf build (2026-12-16) adds shelf UI. Same open firmware family as Xteink X4."
+        }
+      ]
+    },
+    {
+      "id": "dev-pantum-p2500",
+      "name": "Pantum P2500 laser printer",
+      "maker": "Pantum",
+      "model": "P2500",
+      "revision": "",
+      "sector": "G",
+      "soc": "n/a",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "pantum-mobile-print: Android app prints over USB OTG from a reverse-engineered protocol, no driver. One author."
+        }
+      ]
     }
   ],
   "projects": [
@@ -16105,7 +16777,7 @@
       "devices": [
         "dev-amazon-echoshow5-cronos-2gen"
       ],
-      "stars": 199,
+      "stars": 216,
       "last_commit": "2026-09-11",
       "archived": false,
       "momentum": "steady",
@@ -16114,11 +16786,15 @@
       "score": 7,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Base unlock for most Echos and Fire tablets."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Re-verified: 216 stars (was 199), no push since 2026-09-11."
         }
       ]
     },
@@ -16218,17 +16894,21 @@
       "stars": 1,
       "last_commit": "2026-11-03",
       "archived": false,
-      "momentum": "steady",
+      "momentum": "stalled",
       "works": "Ubuntu 26.10 USB boot on locked S905X4 box; runs Claude Code",
       "ai_assisted": true,
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-11-02; overnight stability run pending."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Re-verified: 1 star, no push since 2026-11-03."
         }
       ]
     },
@@ -16239,7 +16919,7 @@
       "devices": [
         "dev-amazon-kindle-paperwhite-3-4"
       ],
-      "stars": 20,
+      "stars": 21,
       "last_commit": "2026-10-08",
       "archived": false,
       "momentum": "stalled",
@@ -16248,11 +16928,15 @@
       "score": 7,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Patched in 5.19.6 per README."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Re-verified: 21 stars, no push since 2026-10-08."
         }
       ]
     },
@@ -16263,8 +16947,8 @@
       "devices": [
         "dev-amazon-kindle-paperwhite-3-4"
       ],
-      "stars": 37,
-      "last_commit": "2026-11-19",
+      "stars": 49,
+      "last_commit": "2026-12-19",
       "archived": false,
       "momentum": "rising",
       "works": "Alpine userspace on PW3/PW4 with offline LLM, Doom, terminal",
@@ -16272,11 +16956,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-20",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Hackaday feature 2026-11-06 (per README)."
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Re-verified: 49 stars (was 37), OTA beta update and PW4 v1.7.0 on 2026-12-19."
         }
       ]
     },
@@ -27931,6 +28619,632 @@
         {
           "date": "2026-12-19",
           "text": "Pattern matches star-boosted fake-tool repos; not downloaded or executed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aestate-a7r5-toolbox",
+      "name": "A7R5-Toolbox",
+      "url": "https://github.com/Aestate/A7R5-Toolbox",
+      "devices": [
+        "dev-sony-ilce7rm5-a7rv"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Windows builder; one first install reported, 0.8.11 not retested",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "PolyForm Noncommercial; wraps a7r5-rea and A7R5 Studio."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-liwenru88-a7r5-rea",
+      "name": "a7r5-rea",
+      "url": "https://github.com/Liwenru88/a7r5-rea",
+      "devices": [
+        "dev-sony-ilce7rm5-a7rv"
+      ],
+      "stars": 37,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "4.40 claims full on-camera acceptance (author)",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "macOS Apple Silicon only; includes QEMU, SSH, fastboot tooling and an AI-agent prompt doc."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dacongjiang-dacong-a7r5",
+      "name": "dacong-a7r5",
+      "url": "https://github.com/DaCongJiang/dacong-a7r5",
+      "devices": [
+        "dev-sony-ilce7rm5-a7rv"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "first-install engine used by the toolbox",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "GPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-justbytee-tiramisu",
+      "name": "tiramisu",
+      "url": "https://github.com/justbytee/tiramisu",
+      "devices": [
+        "dev-meta-quest3-eureka",
+        "dev-meta-quest2"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "claims runtime root on Quest 3/3S/2/Pro on listed OTAs; unverified",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "README says UI slightly improved with AI. No licence."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mlsplays-rootbeer-lantern",
+      "name": "ROOTBEER-Lantern",
+      "url": "https://github.com/mlsplays/ROOTBEER-Lantern",
+      "devices": [
+        "dev-meta-quest3-eureka"
+      ],
+      "stars": 16,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "runtime root on specific kernels; patched in 2026-12-07 builds",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Upsells a paid successor; treat with caution."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-calvinprior-portfolio-projects-quest3-lantern-magisk-root",
+      "name": "Quest3-Lantern-Magisk-Root",
+      "url": "https://github.com/calvinprior-portfolio-projects/Quest3-Lantern-Magisk-Root",
+      "devices": [
+        "dev-meta-quest3-eureka"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Windows wrapper for Lantern on one build",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Not a new exploit; blocks OTAs."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tianhuoliuhun-coocaa-p9-root",
+      "name": "coocaa-p9-root",
+      "url": "https://github.com/tianhuoliuhun/coocaa-p9-root",
+      "devices": [
+        "dev-coocaa-p9-mt5862"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "temporary root on one firmware",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Ships AGENTS.md and AI-PROMPTS.md so coding agents can drive it."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-inftyve-skyworth-rootpoc",
+      "name": "Skyworth-RootPoC",
+      "url": "https://github.com/InfTyve/Skyworth-RootPoC",
+      "devices": [
+        "dev-coocaa-p9-mt5862"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "JDWP client reused by coocaa-p9-root",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Skyworth TV root PoC."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-realdaveblanch-magcubic-hy6300-projector-security-audit",
+      "name": "magcubic-hy6300-projector-security-audit",
+      "url": "https://github.com/realdaveblanch/magcubic-hy6300-projector-security-audit",
+      "devices": [
+        "dev-magcubic-hy6300-h726"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "audit paper",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Separates verified facts from BADBOX 2.0 claims."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lockness0911-sony-bdp-s3200-cfw-builder",
+      "name": "Sony-BDP-S3200-CFW-Builder",
+      "url": "https://github.com/Lockness0911/Sony-BDP-S3200-CFW-Builder",
+      "devices": [
+        "dev-sony-bdps3200"
+      ],
+      "stars": 12,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "rising",
+      "works": "builder 1.0.0",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-atc1441-kitchenscale_ck865ble_doom_firmware",
+      "name": "KitchenScale_CK865BLE_DOOM_Firmware",
+      "url": "https://github.com/atc1441/KitchenScale_CK865BLE_DOOM_Firmware",
+      "devices": [
+        "dev-ck865ble-kitchenscale"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes, with restore",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "GPL-2.0; video companion."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-librecalc-org-librehax",
+      "name": "Librehax",
+      "url": "https://github.com/LibreCalc-org/Librehax",
+      "devices": [
+        "dev-numworks-n0120"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "yes below Epsilon 26.4.2",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Patched upstream."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-elrobamichis-8bitdo-micromod",
+      "name": "8bitdo-micromod",
+      "url": "https://github.com/ElRobaMichis/8bitdo-micromod",
+      "devices": [
+        "dev-8bitdo-micro"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "3 Claude co-authored commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lbayani-gopro-hero-2014-webcam",
+      "name": "GoPro-HERO-2014-Webcam",
+      "url": "https://github.com/LBayani/GoPro-HERO-2014-Webcam",
+      "devices": [
+        "dev-gopro-hero-2014-chdha301"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author-reported",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nurmohammadduari-itel-it5031-usb-webcam",
+      "name": "itel-it5031-usb-webcam",
+      "url": "https://github.com/NurMohammadDuari/itel-it5031-usb-webcam",
+      "devices": [
+        "dev-itel-it5031-sc6531e"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "not run on device",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "README itself says nothing has run on hardware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pudimo-kpt-pro-re",
+      "name": "KPT-PRO-re",
+      "url": "https://github.com/Pudimo/KPT-PRO-re",
+      "devices": [
+        "dev-yuimer-kptpro-ac792n"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "documentation only",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-0therain0-pmaudio",
+      "name": "pmaudio",
+      "url": "https://github.com/0TheRain0/pmaudio",
+      "devices": [
+        "dev-sonicake-pocketmaster"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "one pedal",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Claude Sonnet co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-elecblu-byte-dji-power-sdc-protocol",
+      "name": "dji-power-sdc-protocol",
+      "url": "https://github.com/elecblu-byte/dji-power-sdc-protocol",
+      "devices": [
+        "dev-dji-power-1000v2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "decoder works on captures",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mathgl67-plenka",
+      "name": "plenka",
+      "url": "https://github.com/mathgl67/plenka",
+      "devices": [
+        "dev-epson-v850pro-gtx980"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes (V850, V700)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "171/171 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-in3aqk-canoscan8000f",
+      "name": "canoscan8000f",
+      "url": "https://github.com/in3aqk/canoscan8000f",
+      "devices": [
+        "dev-canon-canoscan-8000f"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "30/30 commits Claude co-authored; Canon PowerPC library emulator mode for comparison."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-girlwithakeyboard-crosspoint-bookshelf",
+      "name": "crosspoint-bookshelf",
+      "url": "https://github.com/girlwithakeyboard/crosspoint-bookshelf",
+      "devices": [
+        "dev-eego-reader-a4",
+        "dev-xteink-x4pro-esp32s3"
+      ],
+      "stars": 9,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes (A4); X4 Pro beta",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-riteshdev99-pantum-mobile-print",
+      "name": "pantum-mobile-print",
+      "url": "https://github.com/RiteshDev99/pantum-mobile-print",
+      "devices": [
+        "dev-pantum-p2500"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author-reported",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-williamteclado-stage37",
+      "name": "stage37",
+      "url": "https://github.com/williamteclado/stage37",
+      "devices": [
+        "dev-mvave-smk37-pro"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "author-reported",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Stage firmware for SMK-37 Pro."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-antoniojlara-fm1-loader-t-embed",
+      "name": "FM1-Loader-T-Embed",
+      "url": "https://github.com/antoniojlara/FM1-Loader-T-Embed",
+      "devices": [
+        "dev-mvave-fm1"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "steady",
+      "works": "offline FM-1 loader on a LilyGO T-Embed",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-substatica-pocket-pad-fm1",
+      "name": "pocket-pad-fm1",
+      "url": "https://github.com/substatica/pocket-pad-fm1",
+      "devices": [
+        "dev-mvave-fm1"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "open firmware for SMC-PAD Pocket / Donner Starrypad Mini",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Spreads the FM-1 model to sibling JieLi devices."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lucasegea-fm1-firmware-review",
+      "name": "fm1-firmware-review",
+      "url": "https://github.com/lucasegea/fm1-firmware-review",
+      "devices": [
+        "dev-mvave-fm1"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "BYOK AI review of third-party FM-1 firmware",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "notes": [
+        {
+          "date": "2026-12-20",
+          "text": "Signal that firmware volume now needs vetting."
         }
       ]
     }
