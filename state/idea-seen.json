@@ -4050,5 +4050,53 @@
   {
     "app": "BTCPay Server (open-source, self-hosted Bitcoin and Lightning payment processor and merchant back office)",
     "date_seen": "2026-12-21"
+  },
+  {
+    "app": "Check Point Management (SmartConsole)",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "D2L Brightspace",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Qualys VMDR",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "NetApp ONTAP",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "CyberArk Privileged Access Manager",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "SentinelOne Singularity",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Commvault",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Boomi AtomSphere",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Adobe Experience Manager",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Imperva Cloud WAF",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Ansys (Mechanical / Fluent)",
+    "date_seen": "2026-12-22"
+  },
+  {
+    "app": "MuleSoft Anypoint API Manager",
+    "date_seen": "2026-12-22"
   }
 ]
