@@ -1817,7 +1817,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-21",
       "notes": [
         {
           "date": "2026-11-23",
@@ -9348,11 +9348,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-21",
       "notes": [
         {
           "date": "2026-12-09",
           "text": "Daily-drivable LineageOS TV build38 (2026-12-03) per author; Widevine L1 unverified."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "See new dev-jio-jhsc200-franklin: NENGTI/jiostb-rooted adds a stock-firmware 1-click bootloader-unlock + Magisk v31.1 root route for 'franklin' (JHSC200/JHSD200), distinct from the LineageOS 18.1 build tracked here."
         }
       ]
     },
@@ -11633,7 +11637,8 @@
       "secure_boot": "bypassed by route",
       "alt_firmware": [
         "Rooted Fire OS + headless TWRP",
-        "TECHO5 Dot (HA voice satellite)"
+        "TECHO5 Dot (HA voice satellite)",
+        "TECHO5 'cheesecake' clock variant (AEOCZ)"
       ],
       "power": "mains adapter",
       "evidence": "experimental",
@@ -11647,11 +11652,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-14",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-21",
       "notes": [
         {
           "date": "2026-12-14",
           "text": "Route kept by Gamer92000 (fork of bboe/firebreak), not tested by firebreak's maintainer. Do not connect stock unit to Wi-Fi before unlocking. TECHO5 Dot reports it 'in daily use on several units' (README 2026-12-13). Echo Dot 4th gen (brownie) route declared too."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "UPDATE: graetzu/techo5-cheesecake (5 commits, pushed 2026-12-20) extends TECHO5 to the Echo Dot with Clock (5th gen, 2022, model AEOCZ, codename 'cheesecake'), cannoli's clock sibling (same MT8519 SoC, MT7663 Wi-Fi/BT). Verified end-to-end on ONE cheesecake 2026-12-17: root (firebreak), slot-B Linux boot+SSH, persistent rootfs on /data, echod HA voice satellite, factory speaker EQ, 3-mic array, buttons, RGB ring, and the 5x21 dot-matrix LED clock display (AW21036 x3) all working across reboots. Also: elektrik-art/echo-reborn-jig (85 stars, 2026-12-17) is a 3D-printed solderless USB pogo-pin service jig for cannoli, lowering the hardware bar for the whole Echo Dot 5 root route."
         }
       ]
     },
@@ -14815,6 +14824,328 @@
           "text": "pantum-mobile-print: Android app prints over USB OTG from a reverse-engineered protocol, no driver. One author."
         }
       ]
+    },
+    {
+      "id": "dev-jio-jhsc200-franklin",
+      "name": "Jio Set-Top Box JHSC200 / JHSD200v3 (UHD Hybrid)",
+      "maker": "Jio",
+      "model": "JHSC200 / JHSD200",
+      "revision": "franklin, JioOS 2.0 / Android 11 (armeabi-v7a)",
+      "sector": "A",
+      "soc": "Amlogic (G12A family, per prior DB entry)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, Ethernet, HDMI",
+      "interfaces": [
+        "Network ADB 5555",
+        "UART (community)"
+      ],
+      "bootloader": "Unlockable in software: env 'lock=10100000' patch + CRC32 verify, cold power-cycle to commit (JHSC200)",
+      "secure_boot": "bypassed by route (vbmeta backed up, boot re-signed with Magisk)",
+      "alt_firmware": [
+        "Rooted JioOS + Magisk v31.1",
+        "LineageOS 18.1 TV (separate project)"
+      ],
+      "power": "mains adapter",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "recommended",
+      "first_seen": "2026-12-09",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "NEW ROOT ROUTE: NENGTI/jiostb-rooted (2026-12-14) does 1-click bootloader-unlock + full stock backup (boot/env/dtbo/vbmeta/bootloader, SHA-256) + Magisk v31.1 on 'franklin'. Verified on JHSC200 11.4.5/20261104 and JHSD200 11.3.46/20260917. Needs Network ADB first via TR-069 Stage 1 tools (adityaraj3136/stb-enhance, ilikechocopies/sideload-jiostb). Model/device guard refuses non-franklin. Earlier DB entry (dev-jio-jhsd200-franklin) had only LineageOS; this adds a stock-firmware root path. Huge India relevance (bundled with JioFiber). India price not checked (OLX/marketplaces proxy-blocked)."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echoshow15-2gen-cypress",
+      "name": "Amazon Echo Show 15 (2nd gen)",
+      "maker": "Amazon",
+      "model": "Echo Show 15 2nd gen",
+      "revision": "cypress, Fire OS PS75751.7809N",
+      "sector": "A",
+      "soc": "Amlogic T7",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "adb (planted, TCP 5555)"
+      ],
+      "bootloader": "not unlocked; root is a kernel LPE, not a bootloader unlock",
+      "secure_boot": "SELinux stays Enforcing; durable root is a uid-0 shell-domain init service",
+      "alt_firmware": [
+        "Rooted Fire OS + Kiosk Satellite launcher"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "starman2k01/echo-show-15-ghostlock (1 commit, 2026-12-20) claims persistent root via GhostLock = CVE-2026-43499, a futex-PI remove_waiter() UAF in rt_mutex.c, plus a 'Copy Fail' page-cache patch; flip loop then one reboot plants an init .rc service. No soldering. Installs me.jxl.kiosk_satellite via adb, persistent adb 5555, OTA frozen. Single-author, one firmware build, no independent reproduction. Same CVE-2026-43499 seen on onn 4K Pro (ghostlock-tv) and Echo Show 11 Vega."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echodot-3gen-refresh-crumpet",
+      "name": "Amazon Echo Dot 3rd Gen Refresh (C78MP8)",
+      "maker": "Amazon",
+      "model": "Echo Dot 3rd Gen Refresh",
+      "revision": "crumpet / C78MP8 (MLB 30-004397); NOT donut/D9N29T",
+      "sector": "A",
+      "soc": "MediaTek MT8516 (MT8516BAAA)",
+      "ram": "not checked",
+      "storage": "512 MB raw SLC NAND (4096B pages, 256KiB erase, read-only SquashFS /system on UBI)",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB test pads (4x PCBite probes, no UART)"
+      ],
+      "bootloader": "Transactional bootchain unlock via fastboot-only Mini-Linux RAM recovery",
+      "secure_boot": "bypassed by route",
+      "alt_firmware": [
+        "Rooted Fire OS",
+        "hassmic HA voice satellite + Music Assistant (Sendspin)"
+      ],
+      "power": "12V DC adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "runningoec/echo-dot-3-c78mp8-home-assistant (2026-12-19) is a field-tested guide verified on one C78MP8 unit: 4-mic far-field HA Assist voice satellite + Music Assistant speaker, local lockdown, reboot-persistent. Upstream tooling: Devily0204/echo-mt8167-installer v1.0.2 (RAM recovery, bootchain unlock, DTB match), Gamer92000/echo-dot-assist + tukies/echo-dot-assist-crumpet builds. CRITICAL: crumpet=SLC NAND (not donut eMMC); real brick risk, needs test-pad probing. No firmware binaries redistributed."
+        }
+      ]
+    },
+    {
+      "id": "dev-anko-photoframe-215-ceres",
+      "name": "Anko (Kmart) 21.5-inch Wi-Fi Digital Photo Frame",
+      "maker": "Anko (Kmart)",
+      "model": "21.5\" Wi-Fi Digital Photo Frame",
+      "revision": "EB501322, ceres_aw, Frameo platform",
+      "sector": "A",
+      "soc": "Allwinner A133 (sun50iw10p1), 4x A53, PowerVR GE8300",
+      "ram": "1 GB",
+      "storage": "29 GB eMMC",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "ADB (root, no auth prompt)",
+        "capacitive touch GSL X680",
+        "accelerometer"
+      ],
+      "bootloader": "fastbootd works incl. flash + super logical partitions",
+      "secure_boot": "not enforced on route",
+      "alt_firmware": [
+        "TWRP 3.7.0_11 (twrp-11)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "realJoshByrnes/android_device_allwinner_ceres_aw (10 commits, 2026-12-17): TWRP for a Frameo-platform 1080p frame. Stock Android 10 (4.9.170 kernel), 32-bit userspace. Booting from recovery via misc boot request; display/touch/ADB-root/fastbootd/MTP/backup all work. Sold in Australia (Kmart), unlikely in India. A 1080p A133 with 1GB/29GB and rooted ADB is a cheap Linux-capable wall dashboard candidate."
+        }
+      ]
+    },
+    {
+      "id": "dev-x96h-tvbox-h618",
+      "name": "X96H TV Box (Allwinner H618)",
+      "maker": "generic / X96",
+      "model": "X96H",
+      "revision": "board YB927_141_V1.1, AIC8800D80 Wi-Fi/BT",
+      "sector": "A",
+      "soc": "Allwinner H618 (4x A53 @1.42GHz, Mali-G31)",
+      "ram": "4 GB",
+      "storage": "32 GB eMMC",
+      "connectivity": "Wi-Fi 2.4/5GHz, BT, 100M Ethernet (internal AC300 PHY)",
+      "interfaces": [
+        "USB 2.0 x2",
+        "HDMI",
+        "AV jack",
+        "front display"
+      ],
+      "bootloader": "mainline U-Boot, microSD boot then eMMC install",
+      "secure_boot": "not enforced",
+      "alt_firmware": [
+        "Debian 13 trixie arm64 + mainline Linux 7.3"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "RayTrunk/cloudkey-linux-x96H (3 commits, 2026-12-20, all 3 Claude co-authored): Debian 13 + mainline Linux 7.3 + mainline U-Boot on one box. Works: CPU freq scaling, eMMC HS200, SD, Ethernet 100M, HDMI A/V, Wi-Fi (SDIO SDR50), BT search, USB, front display, power-off. GPU (panfrost/Mesa) and video decode (cedrus) work but not in image. IR/SPDIF unsupported. Other boards sold as 'X96H' may differ."
+        }
+      ]
+    },
+    {
+      "id": "dev-zte-w152d-s905l4",
+      "name": "ZTE W152D / D152W Cloud Computer Box",
+      "maker": "ZTE",
+      "model": "D152W / W152D",
+      "revision": "Amlogic S905L4",
+      "sector": "A",
+      "soc": "Amlogic S905L4",
+      "ram": "2 GB",
+      "storage": "64 GB",
+      "connectivity": "Wi-Fi, Ethernet, HDMI",
+      "interfaces": [
+        "USB (ADB root, 5555)",
+        "TTL UART (community)"
+      ],
+      "bootloader": "USB/card flash feasible (community docs)",
+      "secure_boot": "not enforced on route",
+      "alt_firmware": [
+        "Debloated Android 11 TV firmware (GenTV launcher, PCDN/CxAgent removed)"
+      ],
+      "power": "mains adapter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "zzmzaizai/w152d-android-tv (4 commits, 2026-12-15) v0.1.0-rc.1: rebuilt Android 11 USB-flash OTA for a ZTE 'cloud computer box' (S905L4 2GB/64GB). Removes PCDN bandwidth-sharing, fake power-off, remote-management. Build/offline checks pass but NOT yet hardware-tested (BT/remote/casting unverified). Derived from a leaked D152W Android 11 OTA. ADB root on by default."
+        }
+      ]
+    },
+    {
+      "id": "dev-apple-appletv-4k-3gen-t8110",
+      "name": "Apple TV 4K (3rd gen)",
+      "maker": "Apple",
+      "model": "Apple TV 4K 3rd gen",
+      "revision": "AppleTV14,1 / J255AP / T8110, tvOS 27.3 beta 24K5286g",
+      "sector": "A",
+      "soc": "Apple T8110 (A15-class)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, Ethernet (Ethernet models), HDMI",
+      "interfaces": [
+        "USB-C (debug, older gens)"
+      ],
+      "bootloader": "locked; this is a userland+kernel exploit chain, not a bootloader unlock",
+      "secure_boot": "PAC/KTRR intact; chain includes a PAC-bypass vector on beta only",
+      "alt_firmware": [
+        "none yet (root PoC / JB research)"
+      ],
+      "power": "mains adapter",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "Vladekbrov/tvos273-root (177 commits, pushed 2026-12-21): root PoC for Apple TV 4K 3rd gen on tvOS 27.3 BETA 24K5286g via CVE-2026-132409 (vnode link-lock UAF) + CVE-2026-113926 (PAC bypass). PATCHED in the 27.3 public release (24K312, 2026-12-14) and the beta IPSW is no longer signed, so the window is closed for anyone not already on that build. Research only; JB_ROADMAP.md lays out stages 0-5 toward a semi-untethered JB that is NOT done."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-mipad1-tegrak1",
+      "name": "Xiaomi Mi Pad 1 (Tegra K1)",
+      "maker": "Xiaomi",
+      "model": "Mi Pad 1",
+      "revision": "Tegra K1 (mocha)",
+      "sector": "A",
+      "soc": "Nvidia Tegra K1 (4x A15 + Kepler GPU)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "microSD",
+        "USB"
+      ],
+      "bootloader": "unlockable (legacy)",
+      "secure_boot": "not enforced",
+      "alt_firmware": [
+        "MiLux: mainline Linux 7.3 kernel"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "wh1ter0z3/milux-kernel (179 commits, pushed 2026-12-17): mainline Linux 7.3 for the Tegra-K1 Mi Pad 1, with Tegra VDE H.264 hardware decode up to 1080p. A 2014 tablet with a desktop-class Kepler GPU becoming a mainline-Linux device."
+        }
+      ]
     }
   ],
   "projects": [
@@ -17008,11 +17339,15 @@
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-21",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "README credits Claude Code for firmware RE, code, tests, docs."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Re-verified via clone: alive, 95 commits, last 2026-12-16 (was 2026-11-23). Still badged experimental."
         }
       ]
     },
@@ -17032,11 +17367,15 @@
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-21",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-24."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Re-verified via clone: 17 commits, last activity 2026-10-26 — stalled since first seen, no new work."
         }
       ]
     },
@@ -29245,6 +29584,292 @@
         {
           "date": "2026-12-20",
           "text": "Signal that firmware volume now needs vetting."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nengti-jiostb-rooted",
+      "name": "jiostb-rooted",
+      "url": "https://github.com/NENGTI/jiostb-rooted",
+      "devices": [
+        "dev-jio-jhsc200-franklin"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-14",
+      "archived": false,
+      "momentum": "rising",
+      "works": "1-click BL unlock + stock backup + Magisk v31.1 on Jio STB franklin",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "3 commits. Model/device-guarded, SHA-256-verified backups, CRC32-verified env writes. Verified on two specific JHSC200/JHSD200 builds."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-adityaraj3136-stb-enhance",
+      "name": "stb-enhance",
+      "url": "https://github.com/adityaraj3136/stb-enhance",
+      "devices": [
+        "dev-jio-jhsc200-franklin"
+      ],
+      "stars": null,
+      "last_commit": "2026-12",
+      "archived": "false",
+      "momentum": "rising",
+      "works": "TR-069 Stage 1 Network-ADB unlock on factory-stock Jio STB",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "Prerequisite that enables Network ADB (5555) on a locked box before jiostb-rooted. Not independently cloned today."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-starman2k01-echo-show-15-ghostlock",
+      "name": "echo-show-15-ghostlock",
+      "url": "https://github.com/starman2k01/echo-show-15-ghostlock",
+      "devices": [
+        "dev-amazon-echoshow15-2gen-cypress"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Persistent root on Echo Show 15 gen2 via CVE-2026-43499 + page-cache patch",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "1 commit, single author, one firmware build. No soldering. SELinux Enforcing; durable uid-0 shell-domain init service. Unreproduced."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-runningoec-echo-dot-3-crumpet",
+      "name": "echo-dot-3-c78mp8-home-assistant",
+      "url": "https://github.com/runningoec/echo-dot-3-c78mp8-home-assistant",
+      "devices": [
+        "dev-amazon-echodot-3gen-refresh-crumpet"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Field-tested guide: C78MP8 crumpet -> local HA voice satellite + Music Assistant",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "3 commits. Guide over upstream Devily0204/echo-mt8167-installer v1.0.2 + Gamer92000/echo-dot-assist + tukies crumpet builds. Verified on 1 unit. SLC-NAND brick risk flagged heavily."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-elektrik-art-echo-reborn-jig",
+      "name": "echo-reborn-jig",
+      "url": "https://github.com/elektrik-art/echo-reborn-jig",
+      "devices": [
+        "dev-amazon-echodot-5gen-cannoli"
+      ],
+      "stars": 85,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "3D-printed solderless USB pogo-pin service jig for Echo Dot 5 cannoli",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "3 commits, 85 stars fast. P75-B1 probes, two existing screw holes, never connect VBUS. Lowers hardware bar for the Echo Dot 5 root route."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-graetzu-techo5-cheesecake",
+      "name": "techo5-cheesecake",
+      "url": "https://github.com/graetzu/techo5-cheesecake",
+      "devices": [
+        "dev-amazon-echodot-5gen-cannoli"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "rising",
+      "works": "TECHO5 (local HA voice satellite) on Echo Dot 5 clock variant 'cheesecake' AEOCZ",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "5 commits. Verified end-to-end on one cheesecake 2026-12-17 incl. the 5x21 LED clock display."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-realjoshbyrnes-ceres-aw",
+      "name": "android_device_allwinner_ceres_aw",
+      "url": "https://github.com/realJoshByrnes/android_device_allwinner_ceres_aw",
+      "devices": [
+        "dev-anko-photoframe-215-ceres"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "TWRP 3.7 for the Anko (Kmart) 21.5-inch A133 digital photo frame",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "10 commits. Display/touch/ADB-root/fastbootd/MTP/backup all work. Tested on model EB501322, stock Android 10."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-raytrunk-cloudkey-x96h",
+      "name": "cloudkey-linux-x96H",
+      "url": "https://github.com/RayTrunk/cloudkey-linux-x96H",
+      "devices": [
+        "dev-x96h-tvbox-h618"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debian 13 + mainline Linux 7.3 + mainline U-Boot on the X96H (Allwinner H618)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "3 commits, all 3 Claude co-authored. Tested on one board (YB927_141_V1.1, 4GB). Most peripherals work; GPU+video decode work but excluded from the image."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zzmzaizai-w152d-android-tv",
+      "name": "w152d-android-tv",
+      "url": "https://github.com/zzmzaizai/w152d-android-tv",
+      "devices": [
+        "dev-zte-w152d-s905l4"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debloated Android 11 TV firmware for ZTE W152D/D152W cloud box (S905L4)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "4 commits, v0.1.0-rc.1. Build/offline checks pass but NOT hardware-tested. Removes PCDN/CxAgent/fake power-off."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-vladekbrov-tvos273-root",
+      "name": "tvos273-root (appleTvRoot)",
+      "url": "https://github.com/Vladekbrov/tvos273-root",
+      "devices": [
+        "dev-apple-appletv-4k-3gen-t8110"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Apple TV 4K 3rd gen tvOS 27.3-beta root PoC (vnode UAF + PAC bypass)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "177 commits. Patched in the 27.3 public release; beta IPSW unsigned. Research-grade, no usable JB yet."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wh1ter0z3-milux-kernel",
+      "name": "milux-kernel",
+      "url": "https://github.com/wh1ter0z3/milux-kernel",
+      "devices": [
+        "dev-xiaomi-mipad1-tegrak1"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline Linux 7.3 for Xiaomi Mi Pad 1 (Tegra K1) with VDE H.264 decode",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "179 commits. Kepler-GPU 2014 tablet on mainline."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-durchgemacht-modfreak",
+      "name": "modfreak",
+      "url": "https://github.com/durchgemacht/modfreak",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Patch-based mods for Arturia MiniFreak synth firmware (CM4 image append trick)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-21",
+      "last_verified": "2026-12-21",
+      "notes": [
+        {
+          "date": "2026-12-21",
+          "text": "34 commits, 32 Claude co-authored. Found that code appended past the CM4 image end (length+padding updated) executes. Two recovery paths worked on author's unit. Music gear; sector G but AI-heavy."
         }
       ]
     }
