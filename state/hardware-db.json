@@ -1856,11 +1856,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-22",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Linux hangs on ZUI 18.0.12.187; keep OTA disabled."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "tb323fu-linux kernel patches landing upstream (v7.4-rc1)."
         }
       ]
     },
@@ -15146,6 +15150,709 @@
           "text": "wh1ter0z3/milux-kernel (179 commits, pushed 2026-12-17): mainline Linux 7.3 for the Tegra-K1 Mi Pad 1, with Tegra VDE H.264 hardware decode up to 1080p. A 2014 tablet with a desktop-class Kepler GPU becoming a mainline-Linux device."
         }
       ]
+    },
+    {
+      "id": "dev-yi-1080p-home-allwinner-v831",
+      "name": "Yi 1080p Home / Dome U / Pro 2K (Allwinner V831 family)",
+      "maker": "Yi Technology",
+      "model": "y20ga/y21ga/y211ga/y291ga/y623/h51ga/h52ga",
+      "revision": "Allwinner and Allwinner-v2 flash layouts",
+      "sector": "B",
+      "soc": "Allwinner V831 (Cortex-A7 + NPU)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "microSD"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "yi-open-allwinner",
+        "yi-hack-Allwinner-v2"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "yi-open-allwinner replaces all stock apps; YOLOX person/animal/vehicle detection on V831 NPU (~5/s, ~10% CPU per README). ~60 MB RAM limits services."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-tapo-c200-v5",
+      "name": "TP-Link Tapo C200 V5",
+      "maker": "TP-Link",
+      "model": "Tapo C200",
+      "revision": "hw 5.0",
+      "sector": "B",
+      "soc": "Ingenic T23N, SC2336P, RTL8188FU, 8 MB NOR",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "microSD",
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "stock vendor bootloader",
+      "alt_firmware": [
+        "thingino"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "tapo-c200-thingino-wireless: case-closed Thingino install, only for early 1.2.x stock firmware via a flaw TP-Link fixed in V5_1.4.6. Updated units out of scope; not an acquisition target. Very common in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-smart-tower-fan-2-p45",
+      "name": "Xiaomi Smart Tower Fan 2 (xiaomi.fan.p45)",
+      "maker": "Xiaomi",
+      "model": "Smart Tower Fan 2",
+      "revision": "p45",
+      "sector": "B",
+      "soc": "BL602 Wi-Fi module + appliance MCU",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "OpenBeken + MIoT driver (miot-openbeken)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Module firmware replaced with OpenBeken; stock MCU kept. Upstream PR OpenBK7231T_App#2352 open 2026-12-17."
+        }
+      ]
+    },
+    {
+      "id": "dev-mova-pf10pro-feeder",
+      "name": "MOVA PF10 Pro pet feeder",
+      "maker": "MOVA (Dreame)",
+      "model": "PF10 Pro",
+      "revision": "",
+      "sector": "B",
+      "soc": "BL602 Wi-Fi module + MCU",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "OpenBeken + drv_miotMCU"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "drv-miot-mcu: actions, schedules, feed events to HA. DMIO_ variant of MIoT serial protocol."
+        }
+      ]
+    },
+    {
+      "id": "dev-catit-pixi-feeder-43752",
+      "name": "Catit Pixi Smart Feeder 43752",
+      "maker": "Hagen/Catit",
+      "model": "43752",
+      "revision": "",
+      "sector": "B",
+      "soc": "Tuya WBR3 (RTL8720CF)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "OpenBeken (catit-pixi-openbeken)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "On-device portion counting, jam recovery, NTP schedule; tested OBK 1.18.327-329."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-polaris-pro-350eq-hn",
+      "name": "Hanshow Polaris Pro 350EQ-HN 3.5in BWRY ESL",
+      "maker": "Hanshow",
+      "model": "Polaris Pro 350EQ-HN",
+      "revision": "PCB HSEL40_03_50M_46",
+      "sector": "B",
+      "soc": "Telink TLSR8258/TLSR8359 (HS9118 module)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "proprietary 2.4 GHz / Zigbee after flash",
+      "interfaces": [
+        "SWS",
+        "NFC"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "ZBee350 Zigbee 3.0"
+      ],
+      "power": "CR2450 x2",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "steanlab ZBee350 created 2026-12-21; 480x232 BWRY, 1200 mAh; factory LUT in upper flash kept read-only."
+        }
+      ]
+    },
+    {
+      "id": "dev-btf-lighting-c01z",
+      "name": "BTF-LIGHTING C01Z Zigbee LED controller",
+      "maker": "BTF-LIGHTING",
+      "model": "C01Z",
+      "revision": "Tuya ZTU 2.01.03.00300, fw 101",
+      "sector": "B",
+      "soc": "Telink (Tuya ZTU)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Zigbee",
+      "interfaces": [
+        "SWire"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "OpenC01Z"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "OpenC01Z installs over Zigbee OTA, factory rollback possible; stock decompiled with REA."
+        }
+      ]
+    },
+    {
+      "id": "dev-qubo-hsp02",
+      "name": "Qubo 10A Smart Plug HSP02",
+      "maker": "Hero Electronix (Qubo)",
+      "model": "HSP02",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP32 + metering IC",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "QOmeter (offline BLE app; stock firmware)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Indian brand. QOmeter: local BLE metering and relay control, no cloud, no firmware change."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-tapo-dl105",
+      "name": "TP-Link Tapo DL105 smart lock",
+      "maker": "TP-Link",
+      "model": "DL105",
+      "revision": "fw 1.0.12",
+      "sector": "B",
+      "soc": "not checked",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "ha-tapo-lock-local (HA integration)"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Local DLKLAP control in HA; still needs a TP-Link cloud call to open each session."
+        }
+      ]
+    },
+    {
+      "id": "dev-siemens-qax913",
+      "name": "Siemens Synco Living QAX913 central unit",
+      "maker": "Siemens",
+      "model": "QAX913",
+      "revision": "",
+      "sector": "B",
+      "soc": "NEC/Renesas uPD703103A V850E (ROMless) + MSP430F149 + TDA5250",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "KNX-RF 868.3 MHz",
+      "interfaces": [
+        "54-pin header",
+        "KNX TP1"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "none (no readout protection)",
+      "alt_firmware": [
+        "custom bare-metal firmware + KNX-RF OTA"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "No readout protection; 192x80 LCD, 17 buttons, 512 KB SRAM. Mains device; bench flash once then OTA."
+        }
+      ]
+    },
+    {
+      "id": "dev-bft-beba-wifi-evo",
+      "name": "BFT B-Eba Wi-Fi EVO gate module",
+      "maker": "BFT",
+      "model": "B-Eba Wi-Fi EVO",
+      "revision": "BebaEvo v5.0.3",
+      "sector": "B",
+      "soc": "ESP32-D0WD-V3, 16 MB",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [
+        "U-Link serial"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "ESPHome (esphome-bft-ulink)"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Tested on Deimos Ultra BT A600; gate safety stays on control board."
+        }
+      ]
+    },
+    {
+      "id": "dev-hisense-aeh-w4g2",
+      "name": "Hisense/Daitsu AEH-W4G2 AC Wi-Fi module",
+      "maker": "Hisense (OEM)",
+      "model": "AEH-W4G2",
+      "revision": "fw S1798.6.03.08.CM",
+      "sector": "B",
+      "soc": "Realtek RTL8710BL (AmebaZ), 1 MiB",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "ESPHome via LibreTiny"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "55-field F4 F5 protocol table recovered; LibreTiny UART RX fix."
+        }
+      ]
+    },
+    {
+      "id": "dev-raspberrypi-4b-bcm43455-thread",
+      "name": "Raspberry Pi 4B onboard BCM43455c0 as 802.15.4 radio",
+      "maker": "Raspberry Pi",
+      "model": "4 Model B",
+      "revision": "Rev 1.4",
+      "sector": "C",
+      "soc": "BCM2711 + BCM43455c0",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi/BT (patched to 802.15.4)",
+      "interfaces": [
+        "SDIO"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "RPIThread (Nexmon-patched firmware + OTBR)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Single-author claim: Thread BR with no dongle, ~50 ms ping, channels 12-24, no CSMA/CA. Unreplicated."
+        }
+      ]
+    },
+    {
+      "id": "dev-estyma-igneotouch-fw2213tk",
+      "name": "Estyma igneoTOUCH pellet boiler HMI (FW2213TK)",
+      "maker": "Estyma",
+      "model": "igneoTOUCH",
+      "revision": "FW2213TK",
+      "sector": "B",
+      "soc": "STM32F4 class (Cortex-M4F, LTDC)",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "CAN (CANopen)",
+      "interfaces": [
+        "CAN"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "none yet (RE documentation, emulator)"
+      ],
+      "power": "mains",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "ESTYMA_RE: 301 commits in 8 days, ~294 Claude co-authored. Safety-critical combustion appliance."
+        }
+      ]
+    },
+    {
+      "id": "dev-mediatek-mt7922-rz616",
+      "name": "MediaTek MT7922 (AMD RZ616) Wi-Fi 6E card",
+      "maker": "MediaTek",
+      "model": "MT7922",
+      "revision": "PCI 14c3:0616",
+      "sector": "C",
+      "soc": "MT7922",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "Wi-Fi 6E",
+      "interfaces": [
+        "PCIe",
+        "M.2"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "mt7922-sdr / mt-wifi-sdr raw IQ"
+      ],
+      "power": "host",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Boot-ROM-loaded NDS32 program streams IQ at 40/80 MS/s; fork adds 5/6 GHz. TX experimental."
+        }
+      ]
+    },
+    {
+      "id": "dev-medify-ma112",
+      "name": "Medify Air MA-112 air purifier",
+      "maker": "Medify Air",
+      "model": "MA-112",
+      "revision": "",
+      "sector": "B",
+      "soc": "SinOne SC92F8363BM + BYD BF7612CM20",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "none (unpopulated Wi-Fi header)",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "UART protocol + GTK GUI"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Panel-to-mainboard UART protocol reverse engineered; Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-monster-basics-mlb7-1097-rgb",
+      "name": "Monster Basics MLB7-1097-RGB light bar",
+      "maker": "Monster",
+      "model": "MLB7-1097-RGB",
+      "revision": "",
+      "sector": "B",
+      "soc": "Phyplus PHY6222 / ST17H66C",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD/UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "mlb7-rgb-phy6222 custom firmware"
+      ],
+      "power": "mains",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Per-pixel 32x WS2812B control in Home Assistant."
+        }
+      ]
+    },
+    {
+      "id": "dev-yolink-hub",
+      "name": "YoLink LoRa hubs and sensors",
+      "maker": "YoSmart",
+      "model": "YoLink hub (4 generations)",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP32-based hubs per repo",
+      "ram": "not checked",
+      "storage": "not checked",
+      "connectivity": "LoRa, Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "not checked",
+      "secure_boot": "not checked",
+      "alt_firmware": [
+        "none (RE white paper)"
+      ],
+      "power": "mains",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "yolink-re: teardown, firmware, Ghidra, protocol; security findings undisclosed to vendor."
+        }
+      ]
     }
   ],
   "projects": [
@@ -17306,20 +18013,24 @@
       "devices": [
         "dev-amazon-kindle-paperwhite-3-4"
       ],
-      "stars": 16,
+      "stars": 20,
       "last_commit": "2026-10-25",
       "archived": false,
-      "momentum": "steady",
+      "momentum": "stalled",
       "works": "Agent skill: jailbreak + KOReader + WeRead plugins",
       "ai_assisted": true,
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-22",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-22."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Re-verified: 20 stars, no commits since 2026-10-25."
         }
       ]
     },
@@ -17384,7 +18095,7 @@
       "name": "android-mainline-port",
       "url": "https://github.com/yzddmr6/android-mainline-port",
       "devices": [],
-      "stars": 126,
+      "stars": 160,
       "last_commit": "2026-11-15",
       "archived": false,
       "momentum": "rising",
@@ -17393,11 +18104,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-22",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "From Xiaomi Pad 6 Pro / OnePlus Pad 2 Pro / Xiaomi Pad 8 Pro ports."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Re-verified: 160 stars, no commits since 2026-11-15."
         }
       ]
     },
@@ -17408,8 +18123,8 @@
       "devices": [
         "dev-lenovo-tb323fu-y700gen5"
       ],
-      "stars": 35,
-      "last_commit": "2026-11-22",
+      "stars": 63,
+      "last_commit": "2026-12-22",
       "archived": false,
       "momentum": "rising",
       "works": "Mainline Linux on Legion Y700 5th Gen",
@@ -17417,11 +18132,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-22",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-10-01; in daily use, still in development."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Re-verified: 63 stars (was 35), pushed 2026-12-22; patches upstream in v7.4-rc1 and maintainer trees (pinctrl, ufs, typec, dts). Material change."
         }
       ]
     },
@@ -29872,6 +30591,572 @@
           "text": "34 commits, 32 Claude co-authored. Found that code appended past the CM4 image end (length+padding updated) executes. Two recovery paths worked on author's unit. Music gear; sector G but AI-heavy."
         }
       ]
+    },
+    {
+      "id": "proj-github-roleoroleo-yi-open-allwinner",
+      "name": "yi-open-allwinner",
+      "url": "https://github.com/roleoroleo/yi-open-allwinner",
+      "devices": [
+        "dev-yi-1080p-home-allwinner-v831"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Open replacement of Yi apps; RTSP/ONVIF/MQTT; NPU YOLOX detection",
+      "ai_assisted": false,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "62 commits since 2026-12-15."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-satomasahiro2005-tapo-c200-thingino-wireless",
+      "name": "tapo-c200-thingino-wireless",
+      "url": "https://github.com/satomasahiro2005/tapo-c200-thingino-wireless",
+      "devices": [
+        "dev-tplink-tapo-c200-v5"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Thingino on Tapo C200 V5 early 1.2.x firmware only",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "4/5 commits Claude co-authored; fixed upstream in 1.4.6."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-small6oy-thingino-matter",
+      "name": "thingino-matter",
+      "url": "https://github.com/Small6oy/thingino-matter",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Matter camera daemon for Thingino (WebRTC, snapshots, motion)",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "11/11 commits Claude co-authored; uncertified test attestation."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thingino-novatek-lib",
+      "name": "novatek-lib",
+      "url": "https://github.com/thingino/novatek-lib",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Novatek NA51055 HDAL libs for Thingino",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Plus thingino/novatek-sdk; binaries unlicensed per repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-openipc-openaxera",
+      "name": "openaxera",
+      "url": "https://github.com/OpenIPC/openaxera",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Axera AX620E sensor drivers, headers, samples for OpenIPC",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Tested on Xiongmai IVG-A6 (AX620Q)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kubijo-miot-openbeken",
+      "name": "miot-openbeken",
+      "url": "https://github.com/kubijo/miot-openbeken",
+      "devices": [
+        "dev-xiaomi-smart-tower-fan-2-p45"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenBeken + MIoT driver on Xiaomi tower fan (works)",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "CLAUDE.md/AGENTS.md workflow; upstream PR #2352."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-klevytskyi-drv-miot-mcu",
+      "name": "drv-miot-mcu",
+      "url": "https://github.com/klevytskyi/drv-miot-mcu",
+      "devices": [
+        "dev-mova-pf10pro-feeder"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenBeken MIoT module driver; actions/events",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Working on MOVA PF10 Pro."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-matthieugrr-catit-pixi-openbeken",
+      "name": "catit-pixi-openbeken",
+      "url": "https://github.com/MatthieuGrr/catit-pixi-openbeken",
+      "devices": [
+        "dev-catit-pixi-feeder-43752"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "OpenBeken scripts for Catit Pixi feeder",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-zbee350",
+      "name": "ZBee350",
+      "url": "https://github.com/steanlab/ZBee350",
+      "devices": [
+        "dev-hanshow-polaris-pro-350eq-hn"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Zigbee 3.0 firmware for 3.5in Hanshow ESL",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Extends steanlab ZBee family."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-flumeded-openc01z",
+      "name": "OpenC01Z",
+      "url": "https://github.com/Flumeded/OpenC01Z",
+      "devices": [
+        "dev-btf-lighting-c01z"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Open firmware via Zigbee OTA for C01Z",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Stock decompiled with REA (AI RE tool)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rtyvub-qometer",
+      "name": "QOmeter",
+      "url": "https://github.com/rtyvub/QOmeter",
+      "devices": [
+        "dev-qubo-hsp02"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Offline Android BLE controller for Qubo HSP02",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-erjohns3-ha-tapo-lock-local",
+      "name": "ha-tapo-lock-local",
+      "url": "https://github.com/erjohns3/ha-tapo-lock-local",
+      "devices": [
+        "dev-tplink-tapo-dl105"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local Tapo lock control in HA (cloud session key)",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "3/3 Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-eimose-siemens-qax913-repurposing",
+      "name": "siemens-qax913-repurposing",
+      "url": "https://github.com/eimose/siemens-qax913-repurposing",
+      "devices": [
+        "dev-siemens-qax913"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Custom firmware + KNX-RF OTA on QAX913",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-omikronixz-esphome-bft-ulink",
+      "name": "esphome-bft-ulink",
+      "url": "https://github.com/OmIkRoNiXz/esphome-bft-ulink",
+      "devices": [
+        "dev-bft-beba-wifi-evo"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ESPHome for BFT gate Wi-Fi module",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-reivajpg-aeh-w4g2-esphome",
+      "name": "AEH-W4G2-ESPHome",
+      "url": "https://github.com/reivajpg/AEH-W4G2-ESPHome",
+      "devices": [
+        "dev-hisense-aeh-w4g2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ESPHome on Hisense AC module",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-exerra-rpithread",
+      "name": "RPIThread",
+      "url": "https://github.com/Exerra/RPIThread",
+      "devices": [
+        "dev-raspberrypi-4b-bcm43455-thread"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Thread BR via patched BCM43455 (experimental)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Ships CLAUDE.md telling users to use an AI agent; unreplicated."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gieoerzet-estyma_re",
+      "name": "ESTYMA_RE",
+      "url": "https://github.com/GieOeRZet/ESTYMA_RE",
+      "devices": [
+        "dev-estyma-igneotouch-fw2213tk"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Full RE of pellet boiler HMI firmware, emulator",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "~294/301 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-snokvist-mt-wifi-sdr",
+      "name": "mt-wifi-sdr",
+      "url": "https://github.com/snokvist/mt-wifi-sdr",
+      "devices": [
+        "dev-mediatek-mt7922-rz616"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "rising",
+      "works": "MT7922/MT7921 raw IQ SDR incl. 5/6 GHz",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Fork of unstablerobotgf/mt7922-sdr; 118/137 Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-unstablerobotgf-mt7922-sdr",
+      "name": "mt7922-sdr",
+      "url": "https://github.com/unstablerobotgf/mt7922-sdr",
+      "devices": [
+        "dev-mediatek-mt7922-rz616"
+      ],
+      "stars": 3,
+      "last_commit": "2026-10-20",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "MT7922 2.4 GHz raw IQ capture",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "Upstream of mt-wifi-sdr."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-5abda-medify-ma112-uart",
+      "name": "medify-ma112-uart",
+      "url": "https://github.com/5abda/medify-ma112-uart",
+      "devices": [
+        "dev-medify-ma112"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "UART protocol + GUI for MA-112",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-techselect-mlb7-rgb-phy6222",
+      "name": "mlb7-rgb-phy6222",
+      "url": "https://github.com/techselect/mlb7-rgb-phy6222",
+      "devices": [
+        "dev-monster-basics-mlb7-1097-rgb"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Custom PHY6222 firmware + HA integration",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dynacylabs-yolink-re",
+      "name": "yolink-re",
+      "url": "https://github.com/dynacylabs/yolink-re",
+      "devices": [
+        "dev-yolink-hub"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "YoLink RE white paper and tooling",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "33/57 Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-josegciam-ai-firmware-prompt-injection",
+      "name": "ai-firmware-prompt-injection",
+      "url": "https://github.com/joseGCIAM/ai-firmware-prompt-injection",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Prompt-injection test of Claude Code/Codex doing Ghidra RE",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": "0 of 5 injected instructions followed in 18 runs."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-duelcoref18-zigbee-slim-downlight",
+      "name": "zigbee-slim-downlight",
+      "url": "https://github.com/DuelCoreF18/zigbee-slim-downlight",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Lumary RGBCW downlight controller swap to ESP32C6 Zigbee",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "medium",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "notes": [
+        {
+          "date": "2026-12-22",
+          "text": ""
+        }
+      ]
     }
   ],
   "discussions": [
@@ -30385,6 +31670,34 @@
       "title": "Renault Carminat TomTom LIVE hack write-up (linked from andronedev RE repo)",
       "date": "2026-11-02",
       "first_seen": "2026-12-19"
+    },
+    {
+      "id": "disc-bleepingcomputer-harmony-outage-2026-12",
+      "url": "https://bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days",
+      "title": "Logitech Harmony cloud outage leaves remotes unusable for days",
+      "date": "2026-12-11",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "disc-github-openbk-pr2352-miot",
+      "url": "https://github.com/openshwprojects/OpenBK7231T_App/pull/2352",
+      "title": "MIoT UART driver and Xiaomi tower fan support (open PR)",
+      "date": "2026-12-17",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "disc-tplink-faq5321-tapo-advisory",
+      "url": "https://tp-link.com/us/support/faq/5321",
+      "title": "TP-Link Tapo C120/C200 multi-CVE advisory (fixed in V5_1.4.6)",
+      "date": "2026",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "disc-securityboulevard-bts87-ai-hardware-hacking",
+      "url": "https://securityboulevard.com/2026/12/the-future-of-hardware-hacking-with-ai-bts-87/",
+      "title": "The future of hardware hacking with AI (BTS 87)",
+      "date": "2026-12",
+      "first_seen": "2026-12-22"
     }
   ]
 }
