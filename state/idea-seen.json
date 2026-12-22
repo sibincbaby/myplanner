@@ -4098,5 +4098,53 @@
   {
     "app": "MuleSoft Anypoint API Manager",
     "date_seen": "2026-12-22"
+  },
+  {
+    "app": "Salesforce Sales Process & Opportunity Stages (OpportunityStage picklist, Sales Processes, Record Types, Sales Path, Forecast Category) - 'Stage Surgeon'",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Microsoft Fabric build layer: Lakehouse, Dataflow Gen2, Data Pipelines and OneLake shortcuts",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Apache DevLake (Config UI + Grafana DORA dashboards over GitHub/GitLab/Jira/Jenkins/Azure DevOps; Google Four Keys as lighter alternate)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "AWS Well-Architected Tool (Framework Review; Resilience Hub add-on; Azure/GCP review frameworks as later connectors)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Salesforce Campaigns, Campaign Member Statuses & Campaign Influence - 'Attribution Operator'",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Appsmith (ToolJet as second connector; Retool later)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "draw.io / diagrams.net (jgraph/drawio; drawio-desktop CLI; embedded in Confluence, Jira, Notion, VS Code)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "ServiceNow Change Management (change models, standard-change templates, CAB, conflict and blackout windows)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Shopify URL Redirects + replatform SEO migration (Magento/WooCommerce/BigCommerce to Shopify, verified with Screaming Frog and Google Search Console)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "SAP Datasphere (Data Builder, Analytic Models, Data Access Controls)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Chaos Mesh / LitmusChaos (CNCF) + AWS Fault Injection Service + AWS Resilience Hub (Gremlin and Azure Chaos Studio later)",
+    "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Cross-tool PMO status and RAID operator (Jira + Asana + Smartsheet/MS Project read; status updates written back)",
+    "date_seen": "2026-12-23"
   }
 ]
