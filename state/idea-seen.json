@@ -4146,5 +4146,33 @@
   {
     "app": "Cross-tool PMO status and RAID operator (Jira + Asana + Smartsheet/MS Project read; status updates written back)",
     "date_seen": "2026-12-23"
+  },
+  {
+    "app": "Microsoft Entra ID: group Source of Authority cutover",
+    "date_seen": "2026-12-24"
+  },
+  {
+    "app": "ArcGIS Field Maps: whole-form authoring",
+    "date_seen": "2026-12-24"
+  },
+  {
+    "app": "IBM SPSS Amos: structural equation modelling operator",
+    "date_seen": "2026-12-24"
+  },
+  {
+    "app": "Windows print server: exit legacy v3/v4 drivers to the IPP Class Driver",
+    "date_seen": "2026-12-24"
+  },
+  {
+    "app": "Exchange Online: address book segmentation",
+    "date_seen": "2026-12-24"
+  },
+  {
+    "app": "Mixxx: controller mapping author",
+    "date_seen": "2026-12-24"
+  },
+  {
+    "app": "Cisco Finesse: agent desktop administrator",
+    "date_seen": "2026-12-24"
   }
 ]
