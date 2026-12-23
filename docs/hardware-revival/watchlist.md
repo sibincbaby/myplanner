@@ -1,6 +1,6 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-22_
+_Updated 2026-12-23_
 
 | Device | SoC | What it unlocks | India price | Priority | Last verified |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@ _Updated 2026-12-22_
 | Hanshow Stellar 2.13-inch ESL (Pro-213R-N / M3N@ / MFN@, TLSR8359) | Telink TLSR8359 | ZBee213 (Zigbee 3.0, Z2M/ZHA, OTA) | not checked | medium | 2026-12-18 |
 | BMW CIC Professional (HIGH) head unit (E/F-series, iDrive 3) | not stated in sources | cic_cpl native CarPlay installer 2026.12.15 (USB, needs coding REMOTE_HMI=aktiv) | not checked | medium | 2026-12-19 |
 | Amazon Echo Dot 3rd Gen Refresh (C78MP8) | MediaTek MT8516 (MT8516BAAA) | Rooted Fire OS, hassmic HA voice satellite + Music Assistant (Sendspin) | not checked | medium | 2026-12-21 |
+| TP-Link Archer AX6000 v1 | Broadcom BCM4908 | OpenWrt port (mlody1212, out of tree) | not checked | medium | 2026-12-23 |
 | Roborock S5 Max |  | Valetudo, VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 2026-12-10 |
 | Mova V50 |  | Valetudo, mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 2026-12-10 |
 | Eureka J15 Max |  | Valetudo | not checked | medium | 2026-11-25 |

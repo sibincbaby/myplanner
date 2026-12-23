@@ -15853,6 +15853,560 @@
           "text": "yolink-re: teardown, firmware, Ghidra, protocol; security findings undisclosed to vendor."
         }
       ]
+    },
+    {
+      "id": "dev-tplink-archerax6000-v1",
+      "name": "TP-Link Archer AX6000 v1",
+      "maker": "TP-Link",
+      "model": "Archer AX6000",
+      "revision": "v1",
+      "sector": "C",
+      "soc": "Broadcom BCM4908",
+      "ram": "",
+      "storage": "NAND",
+      "connectivity": "Wi-Fi 6 (BCM43684 radio), 2.5G WAN, GbE LAN",
+      "interfaces": [
+        "USB",
+        "UART"
+      ],
+      "bootloader": "CFE",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt port (mlody1212, out of tree)"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Out-of-tree OpenWrt main (Linux 6.18.67) tested 2026-12-22 on one unit: WPA2/WPA3, 1.28 Gb/s at 160 MHz, LAN 941 Mb/s, DFS. Runner accelerator driver experimental; routing on CPU."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-archerax11000-v1",
+      "name": "TP-Link Archer AX11000 v1",
+      "maker": "TP-Link",
+      "model": "Archer AX11000",
+      "revision": "v1",
+      "sector": "C",
+      "soc": "Broadcom BCM4908",
+      "ram": "",
+      "storage": "NAND",
+      "connectivity": "tri-band Wi-Fi 6, 2.5G WAN",
+      "interfaces": [
+        "USB",
+        "UART"
+      ],
+      "bootloader": "CFE",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt port (mlody1212) - image builds, never flashed"
+      ],
+      "power": "DC",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Same port as AX6000 v1; image builds but has not been flashed on a real unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-zte-mu5250-u60pro",
+      "name": "ZTE U60 Pro 5G MiFi",
+      "maker": "ZTE",
+      "model": "MU5250",
+      "revision": "",
+      "sector": "C",
+      "soc": "Qualcomm SDX75 + WCN7850",
+      "ram": "",
+      "storage": "",
+      "connectivity": "5G-A, Wi-Fi 7 320 MHz, USB-C 3.1",
+      "interfaces": [
+        "USB-C",
+        "touchscreen"
+      ],
+      "bootloader": "A/B slots, fastboot via reset pinhole",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Mwrt (mainline 7.3.9 + OpenWrt 25.12.6)",
+        "openwrt-Mu5250 userspace"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Mwrt dual-slot build keeps stock OS in slot A; install script only accepts stock V1.0.0B31. Not an India-market model as far as checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-hak5-wifipineapple-tetra",
+      "name": "Hak5 WiFi Pineapple TETRA",
+      "maker": "Hak5",
+      "model": "WiFi Pineapple TETRA",
+      "revision": "",
+      "sector": "C",
+      "soc": "Qualcomm Atheros AR9344",
+      "ram": "",
+      "storage": "2 GB NAND + 1 MiB SPI NOR",
+      "connectivity": "ath9k 2.4 + 5 GHz",
+      "interfaces": [
+        "SPI",
+        "UART",
+        "Ethernet"
+      ],
+      "bootloader": "U-Boot (replaced)",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ananas: U-Boot main + OpenWrt main + Linux 7.4"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Repurposed as a Wi-Fi reference peer for driver bring-up. Needs SPI programmer; art partition calibration irreplaceable."
+        }
+      ]
+    },
+    {
+      "id": "dev-supermicro-x9scm-f",
+      "name": "Supermicro X9SCM-F",
+      "maker": "Supermicro",
+      "model": "X9SCM-F",
+      "revision": "",
+      "sector": "C",
+      "soc": "Intel C204 + Xeon E3-1200/v2",
+      "ram": "ECC UDIMM",
+      "storage": "SPI W25Q64 8 MiB",
+      "connectivity": "2x Intel GbE, IPMI (WPCM450)",
+      "interfaces": [
+        "SATA x6",
+        "PCIe",
+        "IPMI",
+        "COM"
+      ],
+      "bootloader": "coreboot + EDK2 (community)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "coreboot+EDK2 port (SanjayRavindran)"
+      ],
+      "power": "ATX",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Community port validated on real board under TrueNAS SCALE 25.10.8; also boots open Buildroot BMC Linux. Out of upstream coreboot."
+        }
+      ]
+    },
+    {
+      "id": "dev-hikvision-h90",
+      "name": "Hikvision H90 NAS",
+      "maker": "Hikvision",
+      "model": "H90",
+      "revision": "",
+      "sector": "C",
+      "soc": "not stated in project",
+      "ram": "",
+      "storage": "SPI flash + HDD",
+      "connectivity": "Ethernet",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "RusNAS 0.27.2"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "RusNAS alt firmware; author confirms update/boot/service install on one test unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-walmart-onn-4kplus-coffey",
+      "name": "Onn 4K Plus streaming box",
+      "maker": "Walmart Onn",
+      "model": "4K Plus",
+      "revision": "coffey",
+      "sector": "A",
+      "soc": "Amlogic",
+      "ram": "",
+      "storage": "eMMC",
+      "connectivity": "Wi-Fi, HDMI",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "AVB, unlockable via onnlocked",
+      "secure_boot": "OP-TEE AVB",
+      "alt_firmware": [
+        "onnlocked bootloader unlock"
+      ],
+      "power": "USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Bootloader unlock reported working by the author on one model as of 2026-12-22; Google TV Streamer not affected. US-only product."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-wifi7-arm64-routers",
+      "name": "Xiaomi Wi-Fi 7 ARM64 routers (BE7200 Pro RP09, BE10000 RC01, BE7000 RC06/RD09, BE10000 Pro RP04, BE6500 Pro RD08)",
+      "maker": "Xiaomi",
+      "model": "BE series",
+      "revision": "",
+      "sector": "C",
+      "soc": "Qualcomm (varies)",
+      "ram": "",
+      "storage": "128-512 MB",
+      "connectivity": "Wi-Fi 7",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "stock",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Wiro Xiaomi chroot overlay (iStoreOS/OpenWrt 23.05)"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Wiro keeps stock kernel and drivers; runs OpenWrt userspace in a chroot. Real-unit tests claimed for RP09, RC01, RC06/RD09. Paid closed one-click flasher; free manual path."
+        }
+      ]
+    },
+    {
+      "id": "dev-gemtek-xr1710g",
+      "name": "Gemtek / Brightspeed XR1710G",
+      "maker": "Gemtek",
+      "model": "XR1710G",
+      "revision": "",
+      "sector": "C",
+      "soc": "Airoha AN7581 + MT7996E",
+      "ram": "",
+      "storage": "512 MiB SLC SPI-NAND (W25N04KV)",
+      "connectivity": "tri-band Wi-Fi 7 MLO, 2x 10G",
+      "interfaces": [
+        "UART",
+        "USB"
+      ],
+      "bootloader": "U-Boot FIT",
+      "secure_boot": "",
+      "alt_firmware": [
+        "xr1710g-alpine (Alpine edge, mainline 7.3)",
+        "Wiro"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Native Alpine aports with NPU flow offload; US ISP gateway."
+        }
+      ]
+    },
+    {
+      "id": "dev-gemtek-w1700k",
+      "name": "Gemtek / Quantum Fiber W1700K",
+      "maker": "Gemtek",
+      "model": "W1700K",
+      "revision": "",
+      "sector": "C",
+      "soc": "Airoha AN7581",
+      "ram": "",
+      "storage": "SPI-NAND",
+      "connectivity": "Wi-Fi 7",
+      "interfaces": [
+        "Ethernet"
+      ],
+      "bootloader": "vendor",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt via w1700k-flasher"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Network-only OpenWrt install proven on one W25N04LV unit 2026-12-21; macOS/Windows scripts untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-zte-zx27913x-onts",
+      "name": "ZTE ZX279131/132/133 PON ONTs (F7610U, F4610U, F7610M0, G7615, HX5-FM1Pro, G7615AV5, G7611V2, F7005MV3)",
+      "maker": "ZTE",
+      "model": "ZX27913x family",
+      "revision": "",
+      "sector": "C",
+      "soc": "ZTE ZX279131/132/133 (Cortex-A53)",
+      "ram": "512 MB",
+      "storage": "SPI-NAND",
+      "connectivity": "GPON/10G PON, 2.5GbE, MT7916 Wi-Fi 6",
+      "interfaces": [
+        "USB 3.0",
+        "UART"
+      ],
+      "bootloader": "dual-partition BootWeb",
+      "secure_boot": "",
+      "alt_firmware": [
+        "PonWrt (czghzh/immortalwrt-wen)",
+        "ZWRT-Mod"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "ImmortalWrt 6.18 with OMCI/OAM stack and PP/NP/WOE offload; ISP-owned units: check ownership and ISP terms. India availability of these exact models not checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-sonoff-nspanelpro-gen1",
+      "name": "Sonoff NSPanel Pro Gen1",
+      "maker": "Sonoff/ITEAD",
+      "model": "NSPanel Pro",
+      "revision": "Gen1",
+      "sector": "B",
+      "soc": "+ EFR32MG21A020F768IM32 radio",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Zigbee radio",
+      "interfaces": [
+        "ADB"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "nspanel-pro-thread-kit (OpenThread FTD)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Radio becomes a Thread router; Zigbee lost. Done by hand on 4 panels; installer end-to-end on one."
+        }
+      ]
+    },
+    {
+      "id": "dev-panasonic-lumix-dc-s5m2x",
+      "name": "Panasonic LUMIX DC-S5M2X / DC-S5M2",
+      "maker": "Panasonic",
+      "model": "DC-S5M2X (MC8223X)",
+      "revision": "FW V2.7 / S5M2 V3.7",
+      "sector": "G",
+      "soc": "Panasonic (Vivante VIP NPU)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "signed firmware containers (researched)",
+      "secure_boot": "",
+      "alt_firmware": [
+        "lumix-s5m2x-ai-af retrained AF model",
+        "lumix-s5m2x-research"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Retrained human/head detection NPU model flashed on real S5M2X V2.7 and S5M2 V3.7 (v1.2.0); v1.3.0 not yet flashed. Expensive current camera: research interest only."
+        }
+      ]
+    },
+    {
+      "id": "dev-kuwfi-cpe812cat6",
+      "name": "KuWFi CPE812CAT6 LTE CPE",
+      "maker": "KuWFi",
+      "model": "CPE812CAT6",
+      "revision": "",
+      "sector": "C",
+      "soc": "MediaTek MT7628AN",
+      "ram": "",
+      "storage": "8 MB SPI NOR",
+      "connectivity": "LTE Cat6, 2.4 GHz Wi-Fi",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "dark UI mtd5 rebuild"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-23"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Stock kernel kept; only web UI and two string patches."
+        }
+      ]
     }
   ],
   "projects": [
@@ -15912,8 +16466,8 @@
         "dev-proscenic-m6pro-crl200s",
         "dev-roborock-s5max"
       ],
-      "stars": 13197,
-      "last_commit": "2026-11-23",
+      "stars": 13460,
+      "last_commit": "2026-12-21",
       "archived": false,
       "momentum": "rising",
       "works": "Simulation only; 'not buildable yet'",
@@ -15921,11 +16475,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-23",
       "notes": [
         {
           "date": "2026-11-19",
           "text": "Created 2026-06-10; 13k stars in ~5 months. RFC/modular community build."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Re-verified: 13,460 stars (was 13,197), pushed 2026-12-21."
         }
       ]
     },
@@ -18160,11 +18718,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-23",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Created 2026-11-04."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Re-verified: no commit since 2026-11-04, 0 stars."
         }
       ]
     },
@@ -18179,17 +18741,21 @@
       "stars": 0,
       "last_commit": "2026-11-21",
       "archived": false,
-      "momentum": "rising",
+      "momentum": "stalled",
       "works": "FM-1 synth emulator on a Linux Echo Show 8 2021",
       "ai_assisted": false,
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-23",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Combines two revivals (Linux Echo + FM-1)."
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Re-verified: no push since 2026-11-21, 0 stars."
         }
       ]
     },
@@ -31157,6 +31723,435 @@
           "text": ""
         }
       ]
+    },
+    {
+      "id": "proj-github-mlody1212-openwrt-archer-ax6000-11000",
+      "name": "OpenWrt for Archer AX6000/AX11000 v1 (BCM4908)",
+      "url": "https://github.com/mlody1212/openwrt-archer-ax6000-11000",
+      "devices": [
+        "dev-tplink-archerax6000-v1",
+        "dev-tplink-archerax11000-v1"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Works on one AX6000 v1 (2026-12-22 test log); Runner on separate branch",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Broadcom Wi-Fi 6 (BCM43684) on OpenWrt is rare; vendor blobs extracted from TP-Link/Netgear downloads. 8 Claude co-authored commits in latest 200."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jack-bin183-mwrt-mu5250",
+      "name": "Mwrt (U60 Pro mainline)",
+      "url": "https://github.com/Jack-bin183/Mwrt-Mu5250",
+      "devices": [
+        "dev-zte-mu5250-u60pro"
+      ],
+      "stars": 22,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Source only; B31 stock only; A/B with stock",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Mainline 7.3.9 on SDX75 with IPA and ath12k offload, VoNR, eUICC."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jack-bin183-openwrt-mu5250",
+      "name": "openwrt-Mu5250 (zero-flash userspace)",
+      "url": "https://github.com/Jack-bin183/openwrt-Mu5250",
+      "devices": [
+        "dev-zte-mu5250-u60pro"
+      ],
+      "stars": 54,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Userspace OpenWrt without kernel flash",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Companion low-risk route recommended by Mwrt README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-seuros-ananas",
+      "name": "ananas (Pineapple TETRA reference peer)",
+      "url": "https://github.com/seuros/ananas",
+      "devices": [
+        "dev-hak5-wifipineapple-tetra"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Tested on TETRA only",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Used for FreeBSD Broadcom Wi-Fi bring-up."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sanjayravindran-supermicro-x9scm-f-coreboot",
+      "name": "coreboot + EDK2 for Supermicro X9SCM-F",
+      "url": "https://github.com/SanjayRavindran/supermicro-x9scm-f-coreboot",
+      "devices": [
+        "dev-supermicro-x9scm-f"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Validated on real board (README)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "LLM-assisted ACPI/devicetree audit disclosed; blob-free repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rpotashov-rusnas",
+      "name": "RusNAS",
+      "url": "https://github.com/RPotashov/RusNAS",
+      "devices": [
+        "dev-hikvision-h90"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-16",
+      "archived": false,
+      "momentum": "steady",
+      "works": "0.27.2 on one test unit",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Russian-language alt NAS firmware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fox8091-onnlocked",
+      "name": "Onnlocked",
+      "url": "https://github.com/fox8091/onnlocked",
+      "devices": [
+        "dev-walmart-onn-4kplus-coffey"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Works on Onn 4K Plus per author; not on Google TV Streamer",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Likely to be patched; applicability to other Amlogic boxes unverified."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-orangeyoo-wiro-xiaomi-router-istoreos-openwrt-wifi7",
+      "name": "Wiro Xiaomi",
+      "url": "https://github.com/orangeyoo/Wiro-Xiaomi-Router-iStoreOS-OpenWrt-WiFi7",
+      "devices": [
+        "dev-xiaomi-wifi7-arm64-routers"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v1.0.5 chroot overlay; paid closed one-click tools",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Same author as Wiro XG2010G; cites AI token spend."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-4627488-xr1710g-alpine",
+      "name": "xr1710g-alpine",
+      "url": "https://github.com/4627488/xr1710g-alpine",
+      "devices": [
+        "dev-gemtek-xr1710g"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CI builds; TFTP flow",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Alpine-native router OS approach rather than OpenWrt."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-psteger-w1700k-flasher",
+      "name": "w1700k-flasher",
+      "url": "https://github.com/psteger/w1700k-flasher",
+      "devices": [
+        "dev-gemtek-w1700k"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux path proven on one unit",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Backs up vendor calibration partition first."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-czghzh-immortalwrt-wen",
+      "name": "PonWrt for ZTE ZX27913x ONTs",
+      "url": "https://github.com/czghzh/immortalwrt-wen",
+      "devices": [
+        "dev-zte-zx27913x-onts"
+      ],
+      "stars": 15,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "7 ZTE models listed as supported",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "29 Claude co-authored commits in latest 100."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-vhu231-zwrt-mod",
+      "name": "ZWRT-Mod",
+      "url": "https://github.com/vhu231/ZWRT-Mod",
+      "devices": [
+        "dev-zte-zx27913x-onts"
+      ],
+      "stars": 52,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Releases for F7005MV3 / G7615AV5",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Modified ZWRT; Claude co-authored commits seen in search."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pnaklicki-nspanel-pro-thread-kit",
+      "name": "NSPanel Pro Thread kit",
+      "url": "https://github.com/pnaklicki/nspanel-pro-thread-kit",
+      "devices": [
+        "dev-sonoff-nspanelpro-gen1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "4 panels by hand, 1 via installer",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "All 11 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-1rhorizon-lumix-s5m2x-ai-af",
+      "name": "LUMIX S5M2X retrained AF model",
+      "url": "https://github.com/1RHorizon/lumix-s5m2x-ai-af",
+      "devices": [
+        "dev-panasonic-lumix-dc-s5m2x"
+      ],
+      "stars": 53,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v1.2.0 flashed on real bodies; v1.3.0 not",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Retrained Vivante NPU detector; 4.8x stock recall at in-camera 0.70 threshold (author benchmark)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-doubleloves-lumix-s5m2x-research",
+      "name": "lumix-s5m2x-research",
+      "url": "https://github.com/doubleloves/lumix-s5m2x-research",
+      "devices": [
+        "dev-panasonic-lumix-dc-s5m2x"
+      ],
+      "stars": 49,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Firmware container format and flash write research",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Foundation for the AF model project."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-josegciam-ai-firmware-function-labeling",
+      "name": "AI firmware function labeling (Chromebook)",
+      "url": "https://github.com/joseGCIAM/ai-firmware-function-labeling",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Experiment complete",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "Claude labelled 145 stripped functions: 121 correct, 24 partial, 0 wrong; graded against open source."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-amiltonjr-kuwfi-4g-lte-router-cpe812",
+      "name": "KuWFi CPE812 dark UI",
+      "url": "https://github.com/amiltonjr/kuwfi-4g-lte-router-cpe812",
+      "devices": [
+        "dev-kuwfi-cpe812cat6"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "UI-only mod",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-miolini-glinet-mt1300-unifi",
+      "name": "GL-MT1300 iroh VPN + UniFi adoption",
+      "url": "https://github.com/miolini/glinet-mt1300-unifi",
+      "devices": [],
+      "stars": 37,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Custom OpenWrt build",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "notes": [
+        {
+          "date": "2026-12-23",
+          "text": "OpenWrt router adopted into UniFi controller via openUF."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -31698,6 +32693,13 @@
       "title": "The future of hardware hacking with AI (BTS 87)",
       "date": "2026-12",
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "disc-ghacks-openwrt-security-support-one-stable",
+      "url": "https://www.ghacks.net/2026/12/09/openwrt-cuts-security-support-to-one-stable-release-at-a-time/",
+      "title": "OpenWrt cuts security support to one stable release at a time",
+      "date": "2026-12-09",
+      "first_seen": "2026-12-23"
     }
   ]
 }
