@@ -4174,5 +4174,17 @@
   {
     "app": "Cisco Finesse: agent desktop administrator",
     "date_seen": "2026-12-24"
+  },
+  {
+    "app": "Koha (circulation and fine rules)",
+    "date_seen": "2026-12-25"
+  },
+  {
+    "app": "Microsoft Sentinel (automation rules, Defender portal migration)",
+    "date_seen": "2026-12-25"
+  },
+  {
+    "app": "DSpace (submission forms)",
+    "date_seen": "2026-12-25"
   }
 ]
