@@ -1778,11 +1778,15 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Tested on one watch; build refuses other firmware."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Re-verified: fit3-toolkit 74 stars (was 18), last push 2026-12-16."
         }
       ]
     },
@@ -1899,11 +1903,15 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-11-23",
           "text": "Small but reproducible Claude Code recipe with prompts."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Re-verified via project: tc001-unlocked stalled (last commit 2026-11-04), checked 2026-12-23."
         }
       ]
     },
@@ -1938,11 +1946,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "unfr0zen roots 3rd gen (fw 5.9.4-5, 6.3-5, 6.4-8, 6.5-14) over USB; Fledge fork tested on one EU unit. Not sold officially in India."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Re-verified: unfr0zen 257 stars (was 170), v0.6.5, daily commits (Matter reconnect, Thread TX fix, remote-thermostat option). sysmoon14/fledge returned HTTP 403 today (not checked)."
         }
       ]
     },
@@ -5488,7 +5500,9 @@
         "OpenGoggles (persistent root + analog menu, fw 1600)",
         "OpenG3 (boot-persistent mod loader, fw 1600)",
         "free-visor (analog RX research prototype)",
-        "G3AR (AR race gates, runtime root)"
+        "G3AR (AR race gates, runtime root)",
+        "OpenOFDM (HDZero-compatible OFDM RX on Sparrow2 DSP)",
+        "fpvOS/Open8030 RX mod (bench alpha)"
       ],
       "power": "battery headset",
       "evidence": "proven",
@@ -5502,7 +5516,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-12-03",
@@ -5511,6 +5525,10 @@
         {
           "date": "2026-12-10",
           "text": "MATERIAL: 2026-12-07..09 OpenDJI opens the internal Sparrow2 radio as a receive-only 5.8 GHz SDR (I/Q at 15.36-61.44 MSPS, live NTSC analog decode on fw 1400); OpenGoggles and OpenG3 add boot-persistent root/mods on fw 01.00.1600 (stock upgrade_test saved-command path; RAM-only modem hook). free-visor reports ~34.6 fields/s from colour bars on one unit. Closed paid alternative: Visor Analog."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "MATERIAL: OpenOFDM v0.2.3 (2026-12) decodes HDZero 5.8 GHz digital video on the goggles' own radio, flown; +15 dB LNA fix. fpvOS mod links an AR8030 air unit on the bench. tinkerglass now 319 stars, v0.4.0."
         }
       ]
     },
@@ -5532,7 +5550,8 @@
       "secure_boot": "dm-verity (restart_on_corruption)",
       "alt_firmware": [
         "N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods)",
-        "OpenDJI (ADB root, Sparrow2 SDR, analog RX)"
+        "OpenDJI (ADB root, Sparrow2 SDR, analog RX)",
+        "OpenOFDM (extremely experimental, fw 0900)"
       ],
       "power": "battery headset",
       "evidence": "experimental",
@@ -5546,7 +5565,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-12-03",
@@ -5555,6 +5574,10 @@
         {
           "date": "2026-12-10",
           "text": "MATERIAL: OpenDJI (2026-12-07) adds ADB root via a DUML blackbox handler on fw 0900 and the same Sparrow2 SDR / analog RX stack, live-verified on N3. Root still session-based."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "MATERIAL: OpenOFDM v0.2.3 adds extremely experimental N3 support (fw 0900, E3T narrowband 540p60), test-flown, glitchy."
         }
       ]
     },
@@ -16407,6 +16430,400 @@
           "text": "Stock kernel kept; only web UI and two string patches."
         }
       ]
+    },
+    {
+      "id": "dev-xiaomi-mjstg1-essential",
+      "name": "Xiaomi Mi Robot Vacuum-Mop Essential (MJSTG1)",
+      "maker": "Xiaomi",
+      "model": "MJSTG1 / mijia.vacuum.v2",
+      "revision": "",
+      "sector": "D",
+      "soc": "ESP32 (Wi-Fi module) + Amicro motion controller",
+      "ram": "",
+      "storage": "4 MiB SPI flash (ESP32)",
+      "connectivity": "2.4 GHz Wi-Fi, BLE",
+      "interfaces": [
+        "UART1 ESP32<->Amicro 115200 8N1"
+      ],
+      "bootloader": "ESP32 OTA via Xiaomi updater",
+      "secure_boot": "OEM restore needs signed image",
+      "alt_firmware": [
+        "IoT-Liberator Xiaomi-ESP32-Matter 0.9.2 (Matter RVC)",
+        "XDUMPER BLE flash backup"
+      ],
+      "power": "Li-ion pack + dock",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Earlier Matter builds ran on MJSTG1; 0.9.2 binaries not yet device-tested. XDUMPER backed up one unit (4 MiB, SHA-256 matched). Gyro-nav budget robot, no lidar. No India listing found."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-airpurifier-3h-mb3",
+      "name": "Xiaomi Mi Air Purifier 3H",
+      "maker": "Xiaomi",
+      "model": "zhimi.airpurifier.mb3",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP32 (Wi-Fi) + STM32F412RE controller",
+      "ram": "",
+      "storage": "4 MiB SPI flash (ESP32)",
+      "connectivity": "2.4 GHz Wi-Fi, BLE",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "ESP32 OTA via Xiaomi updater",
+      "secure_boot": "",
+      "alt_firmware": [
+        "IoT-Liberator Xiaomi-ESP32-Matter",
+        "Xiaomi-STM32-Embassy (Rust controller fw)",
+        "XDUMPER"
+      ],
+      "power": "Mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Matter firmware ran on 3H; XDUMPER backups verified on two units. Both chips get open firmware (ESP32 Matter app + Rust/Embassy STM32)."
+        }
+      ]
+    },
+    {
+      "id": "dev-keyence-sz16v",
+      "name": "Keyence SZ-16V safety laser scanner",
+      "maker": "Keyence",
+      "model": "SZ-16V",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB (VID 0720 PID 2006)",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a (driver only)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "keyence-sz16v-driver (Linux USB, ROS 2 LaserScan/PointCloud2)"
+      ],
+      "power": "24 V DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "270 deg, up to 7.5 m via USB stream; USB data is not safety-rated. Single-commit repo, one author."
+        }
+      ]
+    },
+    {
+      "id": "dev-intel-realsense-t265",
+      "name": "Intel RealSense T265 tracking camera",
+      "maker": "Intel",
+      "model": "T265",
+      "revision": "",
+      "sector": "D",
+      "soc": "Movidius Myriad 2",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB 3",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "firmware loaded by host SDK",
+      "alt_firmware": [
+        "T265 Reborn (fisheye stereo depth + OctoMap mapping, SDK patches)"
+      ],
+      "power": "USB bus power",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "librealsense dropped T265; Reborn keeps it alive on Linux. Its own STATUS says no real camera was exercised in the latest review; historical reports cite Desktop/Jetson Nano runs."
+        }
+      ]
+    },
+    {
+      "id": "dev-ecovacs-deebot-600-do3g",
+      "name": "Ecovacs Deebot 600/601/605 (DO3G)",
+      "maker": "Ecovacs",
+      "model": "DO3G",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "2.4 GHz Wi-Fi module",
+      "interfaces": [
+        "UART J1 main board<->Wi-Fi module (3.3 V)"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "deebot-600-uart (sniffer + CRC-8 frame codec)"
+      ],
+      "power": "Li-ion",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Frame format and CRC decoded from one capture (55/55 frames pass); injection via inline ESP32 not built yet. Stop command not captured."
+        }
+      ]
+    },
+    {
+      "id": "dev-dji-air3s",
+      "name": "DJI Air 3S",
+      "maker": "DJI",
+      "model": "Air 3S",
+      "revision": "build 18178",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "O4 video link, USB-C",
+      "interfaces": [
+        "USB (DUML)"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "dji-blackbox-root (DUML blackbox root proof, id only)"
+      ],
+      "power": "Li-ion flight pack",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Single-commit proof-of-root (runs id) on one Air 3S build 18178; Neo/Neo 2/Avata 2 profiles untested from this script. Treat as speculative."
+        }
+      ]
+    },
+    {
+      "id": "dev-dji-etg2-nl668t",
+      "name": "DJI ETG2 enhanced-transmission 4G dongle",
+      "maker": "DJI / Fibocom",
+      "model": "ETG2 (Fibocom NL668T-GL)",
+      "revision": "",
+      "sector": "D",
+      "soc": "Fibocom NL668T-GL LTE module",
+      "ram": "",
+      "storage": "",
+      "connectivity": "LTE Cat4, USB",
+      "interfaces": [
+        "USB CDC-ECM (mode 31)",
+        "AT ports"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "",
+      "alt_firmware": [
+        "DJI_ETG2-LTE Android net bridge"
+      ],
+      "power": "USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "AT+GTUSBMODE=31 switches the dongle to standard CDC-ECM; Android app bridges it as a generic 4G modem without root. Repurposes a drone accessory as an LTE dongle."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-s400-mjtzc01ym",
+      "name": "Xiaomi Mijia Body Composition Scale S400",
+      "maker": "Xiaomi",
+      "model": "MJTZC01YM",
+      "revision": "main board YM-MS103-MainA-V0.4",
+      "sector": "G",
+      "soc": "measuring MCU + Xiaomi BLE module",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "internal plain-text UART"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "",
+      "alt_firmware": [
+        "xiaomi-s400-bthome (ESP32-C6 sniffer -> BTHome v2)"
+      ],
+      "power": "AAA cells",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Claude Code did the UART reverse engineering from logic-analyzer captures, firmware and docs; human soldered. One unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-tech-l7-st505",
+      "name": "TECH Sterowniki L-7 underfloor-heating controller (+ST-505)",
+      "maker": "TECH Sterowniki",
+      "model": "L-7 / ST-505",
+      "revision": "",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "RS port (RJ12, +12 V)",
+      "interfaces": [
+        "RJ12 RS bus"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "",
+      "alt_firmware": [
+        "tech-l7-rs-protocol (ESPHome on Olimex ESP32-POE-ISO)"
+      ],
+      "power": "Mains / 12 V on RJ12",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Read-only listening works; replace-module write path never flashed. Fully Claude co-authored (16/16 commits)."
+        }
+      ]
+    },
+    {
+      "id": "dev-irobot-roomba-965",
+      "name": "iRobot Roomba 965",
+      "maker": "iRobot",
+      "model": "965",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "Open Interface serial (mini-DIN)"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "PieterTaelman/iRobot (M5Stack Core2 + self-hosted .NET server)"
+      ],
+      "power": "Li-ion",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-24"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Roomba OI control is long-known; new repo is a Claude-co-authored full-stack controller, early (6 commits)."
+        }
+      ]
     }
   ],
   "projects": [
@@ -18599,8 +19016,8 @@
       "devices": [
         "dev-samsung-galaxyfit3-smr390"
       ],
-      "stars": 18,
-      "last_commit": "2026-11-22",
+      "stars": 74,
+      "last_commit": "2026-12-16",
       "archived": false,
       "momentum": "rising",
       "works": "Custom firmware + app hub for Galaxy Fit3",
@@ -18608,7 +19025,7 @@
       "score": 6,
       "confidence": "low",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-11-23",
@@ -18617,6 +19034,10 @@
         {
           "date": "2026-12-21",
           "text": "Re-verified via clone: alive, 95 commits, last 2026-12-16 (was 2026-11-23). Still badged experimental."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "74 stars (was 18)."
         }
       ]
     },
@@ -18767,8 +19188,8 @@
         "dev-google-nest-learning-thermostat-3gen",
         "dev-google-nest-learning-thermostat-2gen"
       ],
-      "stars": 170,
-      "last_commit": "2026-11-30",
+      "stars": 257,
+      "last_commit": "2026-12-23",
       "archived": false,
       "momentum": "rising",
       "works": "Roots Nest gen1-3 over USB; local MQTT/Matter/Zigbee; tested across 4 gen3 firmwares",
@@ -18776,7 +19197,7 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-11-24",
@@ -18785,6 +19206,10 @@
         {
           "date": "2026-12-01",
           "text": "Now v0.6.1 (was v0.5.4 on 2026-11-24). README table lists 2nd gen with Matter over Wi-Fi and Thread, Zigbee and MQTT. Repo now has CLAUDE.md and AGENTS.md."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "257 stars; v0.6.5; Matter controller reconnect, Thread TX fix, Zigbee2MQTT startup fix."
         }
       ]
     },
@@ -18824,8 +19249,8 @@
       "devices": [
         "dev-google-nest-learning-thermostat-3gen"
       ],
-      "stars": 6,
-      "last_commit": "2026-11-23",
+      "stars": 8,
+      "last_commit": "2026-12-19",
       "archived": false,
       "momentum": "rising",
       "works": "HACS integration for Fledge cards",
@@ -18833,11 +19258,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-08."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "8 stars, pushed 2026-12-19."
         }
       ]
     },
@@ -21874,8 +22303,8 @@
       "devices": [
         "dev-dji-goggles3-e3t"
       ],
-      "stars": 25,
-      "last_commit": "2026-12-02",
+      "stars": 319,
+      "last_commit": "2026-12-24",
       "archived": false,
       "momentum": "rising",
       "works": "Browser (WebUSB) mod manager for Goggles 3 fw 01.00.1600; PC display, backgrounds, sounds; never writes /system",
@@ -21883,11 +22312,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-12-03",
           "text": "AGPL-3.0; AGENTS.md for coding agents; based on toolya and natartos."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "319 stars (was 25 on 2026-12-03); v0.4.0; PRs past #311 from many contributors; mod catalog with untrusted-mod mode."
         }
       ]
     },
@@ -25878,8 +26311,8 @@
         "dev-dji-goggles3-e3t",
         "dev-dji-goggles-n3"
       ],
-      "stars": 255,
-      "last_commit": "2026-12-09",
+      "stars": 353,
+      "last_commit": "2026-12-23",
       "archived": false,
       "momentum": "rising",
       "works": "ADB root (N3 fw 0900, G3 fw 1400), receive-only Sparrow2 SDR, live analog NTSC decode on G3, LD_PRELOAD mod loader",
@@ -25887,11 +26320,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-12-10",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "notes": [
         {
           "date": "2026-12-10",
           "text": "16 commits, 2 outside contributors; MIT; TX register space blocked in software."
+        },
+        {
+          "date": "2026-12-24",
+          "text": "353 stars (was 255)."
         }
       ]
     },
@@ -32150,6 +32587,392 @@
         {
           "date": "2026-12-23",
           "text": "OpenWrt router adopted into UniFi controller via openUF."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fpvdangy-dji-goggles-3-dangy-ofdm",
+      "name": "OpenOFDM (tinkerglass mod)",
+      "url": "https://github.com/fpvdangy/dji-goggles-3-dangy-ofdm",
+      "devices": [
+        "dev-dji-goggles3-e3t",
+        "dev-dji-goggles-n3"
+      ],
+      "stars": 60,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Experimental, flown",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "HDZero-compatible 5.8 GHz OFDM RX on Goggles 3 (fw 1600) and N3 (fw 0900, extremely experimental) with the goggles' own radio, decoding on the Sparrow2 DSP (4 antennas). v0.2.3: +15 dB LNA fix, 540p90, lossless .cells recording. 15/228 commits mention Claude; AGENTS.md present. AGPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bkleiner-tinkerglass-mod-fpvos",
+      "name": "fpvOS / Open8030 RX mod",
+      "url": "https://github.com/bkleiner/tinkerglass-mod-fpvos",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Bench alpha",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Receives fpvOS/Open8030 (AR8030 air units) on the Goggles 3 Sparrow2 DSP; links with one BETAFPV P1 on the bench; needs non-public assets. Sends uplink replies via Sparrow2 TX."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jm9798-tinkerglass-mod-rc_bridge",
+      "name": "tinkerglass RC bridge mod",
+      "url": "https://github.com/Jm9798/tinkerglass-mod-rc_bridge",
+      "devices": [
+        "dev-dji-goggles3-e3t"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Experimental",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Bridges BLE/USB-OTG ELRS or HID controllers to DJI O4/O3 air units via Goggles 3."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iot-liberator-sweepersim",
+      "name": "SweeperSim",
+      "url": "https://github.com/IoT-Liberator/SweeperSim",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Simulator works with open example firmware",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Robot-vacuum firmware simulator: physics, lidar, emulated STM32F103 (Unicorn) and Allwinner R16 Linux, MCP server for agents. No vendor firmware included. 123/126 commits Claude co-authored. Apache-2.0. Created 2026-12-23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iot-liberator-xiaomi-esp32-matter",
+      "name": "Xiaomi ESP32 Matter",
+      "url": "https://github.com/IoT-Liberator/Xiaomi-ESP32-Matter",
+      "devices": [
+        "dev-xiaomi-mjstg1-essential",
+        "dev-xiaomi-airpurifier-3h-mb3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Ran on 3H and MJSTG1 (earlier builds)",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Replaces the ESP32 Wi-Fi app with a Matter one (local control, signed OTA, rollback); first install through Xiaomi's own updater. v0.9.2; Elite/4/4 Pro/Smartmi simulator-only. 12/34 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iot-liberator-xiaomi-esp32-xdumper",
+      "name": "XDUMPER",
+      "url": "https://github.com/IoT-Liberator/Xiaomi-ESP32-XDUMPER",
+      "devices": [
+        "dev-xiaomi-mjstg1-essential",
+        "dev-xiaomi-airpurifier-3h-mb3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Verified on 3 appliances",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "RAM-resident OTA that streams a full 4 MiB SPI flash + eFuse backup over BLE, then reboots to the previous firmware. 3/3 backups SHA-256 matched. Overwrites the inactive slot."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-caiofelipetz-keyence-sz16v-driver",
+      "name": "Keyence SZ-16V Linux driver",
+      "url": "https://github.com/caiofelipetz/keyence-sz16v-driver",
+      "devices": [
+        "dev-keyence-sz16v"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Claimed working; pcap replay",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "libusb driver, ROS 2 node (/scan, /pointcloud), web dashboard. Not safety-rated."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jsoone24-realsense-t265-reborn",
+      "name": "T265 Reborn",
+      "url": "https://github.com/jsoone24/realsense-t265-reborn",
+      "devices": [
+        "dev-intel-realsense-t265"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "CPU pipeline passes synthetic tests",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Fisheye stereo depth and OctoMap mapping for the dropped T265; 17 SDK/USB-IP patches; latest review ran no real camera."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ktgshu-deebot-600-uart",
+      "name": "Deebot 600 UART tools",
+      "url": "https://github.com/KTGSHU/deebot-600-uart",
+      "devices": [
+        "dev-ecovacs-deebot-600-do3g"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Sniffer works; injection not built",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "ESP32 dual-line sniffer and CRC-8/SMBUS frame codec for main-board <-> Wi-Fi link; Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ivan2348-hoveresc",
+      "name": "HoverESC",
+      "url": "https://github.com/ivan2348/HoverESC",
+      "devices": [
+        "dev-generic-hoverboard-gen2x-mm32"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Unverified",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "FOC firmware for hoverboard controllers with motor-parameter auto-detection and ESP32 config bridge; 4 commits, no license, no tested-board list."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-edwardblair-dji-blackbox-root",
+      "name": "DJI Blackbox root proof",
+      "url": "https://github.com/EdwardBlair/dji-blackbox-root",
+      "devices": [
+        "dev-dji-air3s",
+        "dev-dji-neo2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Proof on one Air 3S",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "DUML-over-USB root proof (runs id) for Air 3S/Neo/Neo 2/Avata 2 plus separate Mavic 3 Thermal path; only Air 3S build 18178 run. Refers to a 'research catalogue' not public in this repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-air-air3s-dji_etg2-lte",
+      "name": "DJI ETG2 LTE bridge",
+      "url": "https://github.com/Air-Air3s/DJI_ETG2-LTE",
+      "devices": [
+        "dev-dji-etg2-nl668t"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Claimed working",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Android, no root: switch NL668T-GL to CDC-ECM, user-space DHCP/ARP/TUN; custom APN."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-karmicthreat-cu_mid360",
+      "name": "cu_mid360 Rust driver",
+      "url": "https://github.com/karmicthreat/cu_mid360",
+      "devices": [
+        "dev-dji-agras-t100-mid360-agras"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Tested on real Mid-360 fw 13.18.2.44",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Rust driver for Livox Mid-360/360S/360L (points, IMU, health); 360S/360L untested."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-stoeppke-xiaomi-s400-bthome",
+      "name": "Xiaomi S400 -> BTHome",
+      "url": "https://github.com/stoeppke/xiaomi-s400-bthome",
+      "devices": [
+        "dev-xiaomi-s400-mjtzc01ym"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Works on one unit",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Entirely produced by Claude Code from logic-analyzer captures; human did the hardware work."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mdrobniu-tech-l7-rs-protocol",
+      "name": "TECH L-7 RS protocol",
+      "url": "https://github.com/mdrobniu/tech-l7-rs-protocol",
+      "devices": [
+        "dev-tech-l7-st505"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Read-only stage works",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "Protocol spec + ESPHome; write path never flashed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pietertaelman-irobot",
+      "name": "IRobot (Roomba 965 controller)",
+      "url": "https://github.com/PieterTaelman/iRobot",
+      "devices": [
+        "dev-irobot-roomba-965"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Early",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "notes": [
+        {
+          "date": "2026-12-24",
+          "text": "M5Stack Core2 firmware + .NET server + Angular app; 6 commits."
         }
       ]
     }
