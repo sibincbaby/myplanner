@@ -2113,11 +2113,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Unlock+flash+draw working; rail-signal image upload not working yet. eBay lots mix revisions."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Re-verified: hacking-imagotags last commit still 2026-10-07; no change."
         }
       ]
     },
@@ -2152,11 +2156,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "pin16 v20 (created 2026-11-16). BWRY panels."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Re-verified: pin16 still at v20/v21 (last commit 2026-11-18). Separate project kobrda-coder/SOLUM (2026-12-23) targets SOLUM tags with EFR32BG22C224F512GM32 (different package, not confirmed same board)."
         }
       ]
     },
@@ -2191,11 +2199,15 @@
       "confidence": "high",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Mature OpenEPaperLink target; new MIT alternative openESL (v0.11.0, 2026-11-23) with ESP32-C6/S3/Linux AP and HA integration."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "openESL v1.0.1 (2026-12-24) claims stock-firmware tags work with no flashing (experimental); new ESP32-S3+CC1101 USB OEPL server (openepaperlink-usb-radio) covers sub-GHz Chroma tags, not ZBS243."
         }
       ]
     },
@@ -13370,11 +13382,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-12-18",
           "text": "ZBee213 v0.5.0: four builds by panel controller (JD79656, SSD1680, UC8151/UC8252, MFN SSD1680 212x104); flasher takes dual-verified 512 KiB backup and blocks mismatches. Distinct from MSP430-based HS_EL5102-0_V2-4."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "New alternatives target TLSR8359 Hanshow 2.13 tags: OpenEink Stack (Stellar M3 high-res 250x122, E31A panel) and solar2ain/ink-tag (TLSR8359 HS9118). Exact board match with ZBee213 builds not verified."
         }
       ]
     },
@@ -16824,6 +16840,626 @@
           "text": "Roomba OI control is long-known; new repo is a Claude-co-authored full-stack controller, early (6 commits)."
         }
       ]
+    },
+    {
+      "id": "dev-niimbot-d110-yc3121",
+      "name": "NIIMBOT D110 thermal label printer (fw 13.15)",
+      "maker": "NIIMBOT",
+      "model": "D110",
+      "revision": "firmware 13.15",
+      "sector": "E",
+      "soc": "YiCHiP YC3121 (ARM Cortex-M)",
+      "ram": "",
+      "storage": "~96 KB firmware image",
+      "connectivity": "BLE",
+      "interfaces": [
+        "UART header J3 (57600)",
+        "BLE OTA"
+      ],
+      "bootloader": "Headerless, version-gated BLE OTA; firmware unencrypted",
+      "secure_boot": "None observed (OTA accepts patched image when announced version is higher)",
+      "alt_firmware": [
+        "niimbot-d110-rfid-unlock (1-byte patch removes RFID consumable lock, Error 20)"
+      ],
+      "power": "Li-ion",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Single author verified on own printer: one byte at 0x73E (0x14->0x00) stops Error 20 with tag-less rolls. Offset is firmware-version specific."
+        }
+      ]
+    },
+    {
+      "id": "dev-datalogic-memor10-mt6763",
+      "name": "Datalogic Memor 10 (dl35eu) enterprise handheld",
+      "maker": "Datalogic",
+      "model": "Memor 10",
+      "revision": "dl35eu, A9 2.06.08 / A10 3.01.05",
+      "sector": "E",
+      "soc": "MediaTek MT6763 (Helio P23)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT, (LTE variants)",
+      "interfaces": [
+        "USB",
+        "MediaTek BROM (mtkclient)"
+      ],
+      "bootloader": "Unlockable via mtkclient seccfg unlock through BROM window",
+      "secure_boot": "AVB20 on Android 10 units; bypassed by BROM",
+      "alt_firmware": [
+        "memor10-a9-fix (kernel capacity patch, A10->A9 cross-flash)"
+      ],
+      "power": "Removable pack with bq27542 gauge",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Patched boot image lets units boot on a bare 3.7-4.0 V cell without gauge pack; author reports 4 units verified. Discontinued model."
+        }
+      ]
+    },
+    {
+      "id": "dev-zkong-zkc21v-n-om6626b",
+      "name": "Zkong ZKC21V-N 2.13-inch BWR ESL",
+      "maker": "Zkong",
+      "model": "ZKC21V-N",
+      "revision": "",
+      "sector": "E",
+      "soc": "OnMicro OM6626B",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD"
+      ],
+      "bootloader": "SWD flashable",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenEink Stack (OM6626B build)"
+      ],
+      "power": "Coin cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "OpenEink Stack lists it 'SWD Ready' (250x122, SSD1680-compatible). First Zkong/OM6626B target seen in DB."
+        }
+      ]
+    },
+    {
+      "id": "dev-zkong-zkc42vm-na-om6626b",
+      "name": "Zkong ZKC42VM-NA 4.2-inch BWR ESL",
+      "maker": "Zkong",
+      "model": "ZKC42VM-NA",
+      "revision": "0x11AB",
+      "sector": "E",
+      "soc": "OnMicro OM6626B",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD"
+      ],
+      "bootloader": "SWD flashable",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenEink Stack (OM6626B 4.2 build)"
+      ],
+      "power": "Coin cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "400x300 SSD1683-compatible; full + partial refresh listed as Ready (2026-12-23)."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-stellar-m3-cc2640r2f",
+      "name": "Hanshow Stellar M3 2.13-inch BWR ESL (low-res, CC2640R2F)",
+      "maker": "Hanshow",
+      "model": "Stellar M3",
+      "revision": "low-res 212x104",
+      "sector": "E",
+      "soc": "TI CC2640R2F",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "cJTAG/SWD pads"
+      ],
+      "bootloader": "Debug-port flashable",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenEink Stack",
+        "Hanshow-CC2640-InkTag (ink-tag port)"
+      ],
+      "power": "Coin cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Two independent new firmwares in one week (OpenEink Stack 2026-12-23; BUGJumpWang InkTag port 2026-12-21). Distinct from TLSR8359 high-res M3 and MSP430 HS_EL5102-0 boards."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-xl3n-42-cc2640r2f",
+      "name": "Hanshow XL3N 4.2-inch BWR ESL (CC2640R2F)",
+      "maker": "Hanshow",
+      "model": "XL3N",
+      "revision": "",
+      "sector": "E",
+      "soc": "TI CC2640R2F",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "cJTAG/SWD pads"
+      ],
+      "bootloader": "Debug-port flashable",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenEink Stack (clock, album v2 experimental)"
+      ],
+      "power": "Coin cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "HINK-E042A13-A0 panel. Not the same as the TLSR825x Stellar-XL-3N@ E31PA already in DB."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-5601b-cc2640r2f",
+      "name": "Hanshow 5601-B 2.13-inch BWR ESL (HS_EL5102_1M_56_01)",
+      "maker": "Hanshow",
+      "model": "5601-B",
+      "revision": "HS_EL5102_1M_56_01",
+      "sector": "E",
+      "soc": "TI CC2640R2F",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "5-wire debug incl. reset"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenESL-5601B (host-tested only, NOT flashable)"
+      ],
+      "power": "Coin cell",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Preview firmware passes host unit tests only; no target build or display test yet."
+        }
+      ]
+    },
+    {
+      "id": "dev-solum-newton-el058-rtl8762esl",
+      "name": "SoluM Newton 5.85-inch EL058 ESL (RTL8762ESL)",
+      "maker": "SoluM",
+      "model": "Newton EL058",
+      "revision": "",
+      "sector": "E",
+      "soc": "Realtek RTL8762ESL",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "6-pad UART/DL/RST header"
+      ],
+      "bootloader": "ROM UART bootloader (DL+RST)",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ATC_RTL_BLE_OEPL (atc1441)",
+        "ESP8266 standalone web flasher"
+      ],
+      "power": "Coin cells",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "New ESP8266 flasher (2026-12-23) loads a 2nd-stage RAM loader and writes calibration + OEPL BLE firmware without a PC."
+        }
+      ]
+    },
+    {
+      "id": "dev-solum-el026k2wrn-cc2640r2",
+      "name": "SoluM EL026K2WRN 2.6-inch BWR ESL (Lidl, CC2640R2)",
+      "maker": "SoluM",
+      "model": "EL026K2WRN",
+      "revision": "LIDL_2.6_TI_CC2640_EL026K2WRN_R22-07",
+      "sector": "E",
+      "soc": "TI CC2640R2",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE, NFC",
+      "interfaces": [
+        "UART + D/L + RESET pads"
+      ],
+      "bootloader": "ROM serial bootloader",
+      "secure_boot": "",
+      "alt_firmware": [
+        "el026k2wrn-cc2640r2-oepl (OpenEPaperLink BLE)"
+      ],
+      "power": "Coin cells (non-rechargeable)",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "360x184 BWR; works on author's one tag; scripts refuse mismatched bootloader settings; NFC tap shows Wi-Fi QR."
+        }
+      ]
+    },
+    {
+      "id": "dev-sesimagotag-v300-gu510",
+      "name": "SES-imagotag V300 5.9-inch e-paper label (GU510, board RFRTX035B)",
+      "maker": "SES-imagotag",
+      "model": "V300 GU510",
+      "revision": "RFRTX035B",
+      "sector": "E",
+      "soc": "unknown (TODO in repo)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "imagotag-v300-esp32 (WIP: ESP32 drives panel, stock MCU held in reset)"
+      ],
+      "power": "Battery",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Repo is a skeleton; pinout and controller still TODO."
+        }
+      ]
+    },
+    {
+      "id": "dev-zkteco-c3-400",
+      "name": "ZKTeco C3-400 door access controller",
+      "maker": "ZKTeco",
+      "model": "C3-400",
+      "revision": "old and new firmware variants",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet",
+      "interfaces": [
+        "Wiegand",
+        "RS-485",
+        "relays"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "AXSYS (self-hosted replacement for ZKAccess/ZKBio)"
+      ],
+      "power": "12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "AXSYS documents C3 network protocol from packet captures; tested on both firmware variants; C3-100/200 untested. 37/38 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-dymo-letratag-200b",
+      "name": "DYMO LetraTag 200B Bluetooth label maker",
+      "maker": "DYMO",
+      "model": "LetraTag 200B",
+      "revision": "",
+      "sector": "G",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "dymo-letratag-200B web app (Web Bluetooth)"
+      ],
+      "power": "AA batteries",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Replacement browser app; 240-byte packet limit found on Android Chrome."
+        }
+      ]
+    },
+    {
+      "id": "dev-jeol-jsm-5600lv",
+      "name": "JEOL JSM-5600LV scanning electron microscope (c. 2000)",
+      "maker": "JEOL",
+      "model": "JSM-5600LV",
+      "revision": "",
+      "sector": "E",
+      "soc": "multiple board MCUs + GALs (per-board dumps)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Inter-board bus, PC link",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "JSM-5600LV-ai-re (Claude-generated documentation from 76+ chip dumps)"
+      ],
+      "power": "Mains + HT (lethal)",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "597 Claude-authored commits in two days; README says almost nothing has been measured on a real microscope."
+        }
+      ]
+    },
+    {
+      "id": "dev-omron-cp1e",
+      "name": "Omron CP1E compact PLC (CP1E-E20SDR-A)",
+      "maker": "Omron",
+      "model": "CP1E",
+      "revision": "CP1E-E20SDR-A",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB (0590:005B, Toolbus + FINS)"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Ladder (open PLC toolkit: read, backup/restore, in-place LD edits)"
+      ],
+      "power": "Mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Ladder repo created 2026-12-16; AGPL; educational use only."
+        }
+      ]
+    },
+    {
+      "id": "dev-kospel-ppe2",
+      "name": "Kospel PPE2 instantaneous water heater (9/12/15 kW)",
+      "maker": "Kospel",
+      "model": "PPE2",
+      "revision": "LCD 380V",
+      "sector": "B",
+      "soc": "Microchip PIC18F45K22",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "3.3 V UART Modbus RTU (NAST2)"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "kospel-ppe2-home-assistant (Pico 2 W, MQTT)"
+      ],
+      "power": "400 V three-phase",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Mains-powered appliance; only for qualified people. Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-qardio-qardiobase2",
+      "name": "QardioBase 2 smart scale",
+      "maker": "Qardio",
+      "model": "QardioBase 2",
+      "revision": "",
+      "sector": "B",
+      "soc": "unknown main MCU (probably MSP430, unconfirmed) + QCA4010 Wi-Fi + CSR1000 BLE",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [],
+      "power": "Battery",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-25"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "kardiobase: firmware extraction plan only (FCC photos); app/cloud said to be dead."
+        }
+      ]
     }
   ],
   "projects": [
@@ -19388,11 +20024,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Built with Claude Code over 3 days (5-7 Oct 2026), detailed human/AI split."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Re-verified: no commits since 2026-10-07."
         }
       ]
     },
@@ -19406,17 +20046,21 @@
       "stars": 5,
       "last_commit": "2026-11-18",
       "archived": false,
-      "momentum": "rising",
+      "momentum": "steady",
       "works": "Web Bluetooth slideshow firmware; v20",
       "ai_assisted": false,
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-16."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Re-verified: no commits since 2026-11-18."
         }
       ]
     },
@@ -19428,7 +20072,7 @@
         "dev-solum-zbs243-29-154"
       ],
       "stars": 2,
-      "last_commit": "2026-11-23",
+      "last_commit": "2026-12-24",
       "archived": false,
       "momentum": "rising",
       "works": "Tag fw + ESP32/Linux AP, HTTP API, HA integration; v0.11.0",
@@ -19436,11 +20080,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-25",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-14. MIT, from scratch."
+        },
+        {
+          "date": "2026-12-25",
+          "text": "v1.0.0 tagged 2026-11-24, v1.0.1 on 2026-12-24 (674 commits). Adds experimental no-flash mode for stock SoluM 1.54/2.9 tags and Gicisky 2.9 BWRY tag; ESP32-S3+C6 AP for ~1000 tags."
         }
       ]
     },
@@ -32975,6 +33623,482 @@
           "text": "M5Stack Core2 firmware + .NET server + Angular app; 6 commits."
         }
       ]
+    },
+    {
+      "id": "proj-github-ninharp-niimbot-d110-rfid-unlock",
+      "name": "NIIMBOT D110 RFID lock removal",
+      "url": "https://github.com/ninharp/niimbot-d110-rfid-unlock",
+      "devices": [
+        "dev-niimbot-d110-yc3121"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Yes (author's unit)",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Error 20 = printError 0x14 WriteRfidFail; patch the decoder, not the setters; BLE OTA sequence documented."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-chx818-openeink-stack",
+      "name": "OpenEink Stack",
+      "url": "https://github.com/chx818/openeink-stack",
+      "devices": [
+        "dev-hanshow-stellar-m3-cc2640r2f",
+        "dev-hanshow-xl3n-42-cc2640r2f",
+        "dev-zkong-zkc21v-n-om6626b",
+        "dev-zkong-zkc42vm-na-om6626b",
+        "dev-hanshow-stellar-213-tlsr8359"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Prebuilt firmware for 5 tags",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "GPL tag firmware + ESP32-S3 gateway + AGPL VPS with OpenAPI/MCP; repo ships a codex-spec folder."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kalrkloss-memor10-a9-fix",
+      "name": "Memor 10 gauge-less boot fix",
+      "url": "https://github.com/Kalrkloss/memor10-a9-fix",
+      "devices": [
+        "dev-datalogic-memor10-mt6763"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Yes (4 units)",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Gotcha: boot.img kernel region is gzip Image + appended DTB; dropping DTB looks like a signature failure."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-matthewtrains-openepaperlink-usb-radio",
+      "name": "OpenEPaperLink over USB (ESP32-S3 + CC1101)",
+      "url": "https://github.com/matthewtrains/openepaperlink-usb-radio",
+      "devices": [
+        "dev-solum-zbs243-29-154"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Partly (2.9-inch tags real; 24 h with 17 tags)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "All 19 commits Claude co-authored; README says AI changes not reviewed by a human. Sub-GHz Chroma tags only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nilltronic-rtl-8762esl-esp8266-flasher",
+      "name": "RTL8762ESL ESP8266 web flasher",
+      "url": "https://github.com/nilltronic/RTL-8762ESL-ESP8266-Flasher",
+      "devices": [
+        "dev-solum-newton-el058-rtl8762esl"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Claimed",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Repo also ships vendor-derived calibration blob and binaries."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bugjumpwang-hanshow-cc2640-inktag",
+      "name": "Hanshow CC2640 InkTag port",
+      "url": "https://github.com/BUGJumpWang/Hanshow-CC2640-InkTag",
+      "devices": [
+        "dev-hanshow-stellar-m3-cc2640r2f"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Unclear (README one line)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Port of solar2ain/ink-tag and ihopenot/ihopebleepd to Hanshow Stellar CC2640."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dunsteer-el026k2wrn-cc2640r2-oepl",
+      "name": "EL026K2WRN OpenEPaperLink firmware",
+      "url": "https://github.com/Dunsteer/el026k2wrn-cc2640r2-oepl",
+      "devices": [
+        "dev-solum-el026k2wrn-cc2640r2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Yes (one tag)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Backup enforced before write; A/B-style OTA fallback."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thmgpl-imagotag-v300-esp32",
+      "name": "imagotag V300 ESP32 driver",
+      "url": "https://github.com/thmgpl/imagotag-v300-esp32",
+      "devices": [
+        "dev-sesimagotag-v300-gu510"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "No (WIP skeleton)",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Most sections TODO."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-docbigs-lab-ses-imagotag-e-paper-weather",
+      "name": "SES-imagotag e-paper weather station",
+      "url": "https://github.com/DocBigs-Lab/SES-imagotag-E-Paper-Weather",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-19",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Reference app",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Uses ses-imagotag-bwr-epaper ESP32 driver for salvaged panels."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-benbirdouyang2011-openesl-5601b-preview",
+      "name": "OpenESL-5601B preview",
+      "url": "https://github.com/benbirdouyang2011/OpenESL-5601B-Preview",
+      "devices": [
+        "dev-hanshow-5601b-cc2640r2f"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-18",
+      "archived": false,
+      "momentum": "steady",
+      "works": "No (host tests only)",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Explicitly NOT FLASHABLE."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tanowl-axsys",
+      "name": "AXSYS access control for ZKTeco C3",
+      "url": "https://github.com/tanowl/axsys",
+      "devices": [
+        "dev-zkteco-c3-400"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Yes (deployed at a residential site per README)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "C3400_PROTOCOL.md documents handshake, session token, card/rule writes, door control, event log."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zhiliaooo-itpeasy",
+      "name": "itpeasy (Inovance ITP HMI MCP engine)",
+      "url": "https://github.com/zhiliaooo/itpeasy",
+      "devices": [],
+      "stars": 6,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Claimed (v0.7.10)",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "MCP server + skill to generate/edit .hmiproj HMI projects for Inovance InoTouchPad; AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andymantell-dymo-letratag-200b",
+      "name": "LetraTag 200B label studio",
+      "url": "https://github.com/andymantell/dymo-letratag-200B",
+      "devices": [
+        "dev-dymo-letratag-200b"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Yes",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Ships llms.txt and a Claude skill so a chat can design labels via links."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ampleforth-koha-stacks",
+      "name": "Koha STACKS (FEIG RFID tools)",
+      "url": "https://github.com/Ampleforth/Koha-STACKS",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Experimental",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Library RFID reader/wand toolkit; rewrites legacy tags to ISO 28560-2."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zeidaks-kospel-ppe2-home-assistant",
+      "name": "Kospel PPE2 to Home Assistant",
+      "url": "https://github.com/zeidaks/kospel-ppe2-home-assistant",
+      "devices": [
+        "dev-kospel-ppe2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Yes (author's unit)",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Modbus RTU on display link; original knob keeps working."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lordofthesticks0-ladder",
+      "name": "Ladder (open PLC toolkit)",
+      "url": "https://github.com/lordofthesticks0/ladder",
+      "devices": [
+        "dev-omron-cp1e"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Partial (Omron CP1E)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Visual LD editor on localhost, CLI, OpenPLC/Modbus driver."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kobrda-coder-solum",
+      "name": "SOLUM BLE firmware (EFR32BG22, Czech)",
+      "url": "https://github.com/kobrda-coder/SOLUM",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Yes (physically tested tags, per README)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Small 360x184 and big 7.5-inch BWRY 800x480 variants; Android APK and Windows sender. MCU EFR32BG22C224F512GM32."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-solar2ain-ink-tag",
+      "name": "InkTag (multi-MCU BLE ESL firmware)",
+      "url": "https://github.com/solar2ain/ink-tag",
+      "devices": [
+        "dev-hanshow-stellar-213-tlsr8359"
+      ],
+      "stars": 24,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Yes (release 0.2.3.4)",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "Goodix GR5331/5513/5515, OnMicro OM6626, Telink TLSR8359 (HS9118), nRF52832/52811, DA14585; WebUI + WeChat mini program; PRO tier for some features."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ffy00-jsm-5600lv-ai-re",
+      "name": "JEOL JSM-5600LV reverse engineering by AI",
+      "url": "https://github.com/FFY00/JSM-5600LV-ai-re",
+      "devices": [
+        "dev-jeol-jsm-5600lv"
+      ],
+      "stars": null,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Unmeasured documentation",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "597 commits in 2 days, all Claude; per-board firmware dumps, inter-board bus, virtual microscope; safety-first measurement plan."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-welfedted-kardiobase",
+      "name": "kardiobase (QardioBase 2)",
+      "url": "https://github.com/WelFedTed/kardiobase",
+      "devices": [
+        "dev-qardio-qardiobase2"
+      ],
+      "stars": null,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "No (plan only)",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "notes": [
+        {
+          "date": "2026-12-25",
+          "text": "FCC-photo hardware notes; micro-USB appears charge-only."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -33523,6 +34647,13 @@
       "title": "OpenWrt cuts security support to one stable release at a time",
       "date": "2026-12-09",
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "disc-github-ffy00-jsm5600lv-open-questions",
+      "url": "https://github.com/FFY00/JSM-5600LV-ai-re/blob/main/open-questions.md",
+      "title": "JSM-5600LV: open questions and staged measurement plan for an AI-documented SEM",
+      "date": "2026-12-24",
+      "first_seen": "2026-12-25"
     }
   ]
 }

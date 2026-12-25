@@ -1,6 +1,6 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-24_
+_Updated 2026-12-25_
 
 | Device | SoC | What it unlocks | India price | Priority | Last verified |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ _Updated 2026-12-24_
 | DJI Goggles N3 | not verified (Verisilicon vc8000e/vc8000d codec blocks) | N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods), OpenDJI (ADB root, Sparrow2 SDR, analog RX), OpenOFDM (extremely experimental, fw 0900) | not checked | medium | 2026-12-24 |
 | Ecovacs Deebot OZMO T8 AIVI | Rockchip PX30 (4x Cortex-A35) | Root via UART + reconstructed per-unit eco_passwd; persistence /data/autostart; local camera /dev/video0 | not checked | medium | 2026-11-26 |
 | Fire TV Cube (3rd gen) | Amlogic (not verified today) | Magisk, TWRP, Tesseract VP HDR processor | not checked | medium | 2026-12-07 |
-| Hanshow Stellar 2.13-inch ESL (Pro-213R-N / M3N@ / MFN@, TLSR8359) | Telink TLSR8359 | ZBee213 (Zigbee 3.0, Z2M/ZHA, OTA) | not checked | medium | 2026-12-18 |
+| Hanshow Stellar 2.13-inch ESL (Pro-213R-N / M3N@ / MFN@, TLSR8359) | Telink TLSR8359 | ZBee213 (Zigbee 3.0, Z2M/ZHA, OTA) | not checked | medium | 2026-12-25 |
 | IK Multimedia ToneX One guitar pedal | Arm Cortex-M7 class MCU, 600 MHz (per tonex-one-cfw docs; exact part not verified) | tonex-one-cfw (Neural Amp Modeler A2-Lite captures, 2 amps, cab IRs, EQ, reverb) | not checked | medium | 2026-12-06 |
 | IKEA KALLSUP Bluetooth speaker | stock BT SoC (replaced by ESP32-S3) | ikea_kallsup_voice_assistant (ESPHome), Esparagus Solo C1 board | not checked | medium | 2026-12-15 |
 | IKEA VINDSTYRKA air quality sensor | Silicon Labs MGM210L022JNF (EFR32MG21) | Vindstille (0.01 C / 0.01 %RH, Z2M OTA) | not checked | medium | 2026-12-08 |
@@ -65,12 +65,14 @@ _Updated 2026-12-24_
 | Airtel Xstream Fiber ONT AOT5221ZY (Zyxel) | not verified | unlock-airtel-router (SSH + UI unlock), aot5221zy-unlock-cli | not checked | medium | 2026-12-09 |
 | Amazon Echo Dot 2nd gen (biscuit) | MediaTek (keypad node mt6779-keypad per dotdot README) | Nura / postmarketOS, dotdot voice satellite | not checked | medium | 2026-12-14 |
 | Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | — | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp), KOReader, Verso | not checked | medium | 2026-12-20 |
+| Datalogic Memor 10 (dl35eu) enterprise handheld | MediaTek MT6763 (Helio P23) | memor10-a9-fix (kernel capacity patch, A10-A9 cross-flash) | not checked | medium | 2026-12-25 |
 | Eureka J15 Max | — | Valetudo | not checked | medium | 2026-11-25 |
 | FiiO Snowsky Disc music player | Ingenic X2000 (per discfw docs) | discfw (Buildroot, MPD, AirPlay 2, LDAC); Linux 7.4 port almost working | not checked | medium | 2026-12-06 |
 | Generic armeabi-v7a Android head unit | low-end automotive SoC (GPU TFLite capable) | — | not checked | medium | 2026-12-12 |
 | Hanshow Nebular 154 ESL | Telink TLSR8359 | badge154 (BLE), ZBee154 (Zigbee 3.0, pairing untested) | not checked | medium | 2026-12-01 |
 | Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash), hanshow_packet_sniffer (passive RF sniffer), ZBee437 (Zigbee 3.0, Z2M converter, OTA feed) | not checked | medium | 2026-12-11 |
 | Hanshow Polaris Pro 350EQ-HN 3.5in BWRY ESL | Telink TLSR8258/TLSR8359 (HS9118 module) | ZBee350 Zigbee 3.0 | not checked | medium | 2026-12-22 |
+| Hanshow Stellar M3 2.13-inch BWR ESL (low-res, CC2640R2F) | TI CC2640R2F | OpenEink Stack, Hanshow-CC2640-InkTag (ink-tag port) | not checked | medium | 2026-12-25 |
 | HiBy R1 digital audio player | Ingenic X1600 (per discfw mainline notes) | GabagoolOS 1.5 (Rockbox-based) | not checked | medium | 2026-12-06 |
 | Jio JHSD200 set-top box (franklin) | Amlogic S905X2-class (G12A) | android_device_jio_franklin (LineageOS 18.1 TV) | not checked | medium | 2026-12-21 |
 | Jio RMDU / Comtrend JRDU4311 8-port PoE switch | Realtek RTL8197F-VG (MIPS 24Kc) + RTL8370MB switch | jrdu4311-openwrt (OpenWrt, Linux 6.18, swconfig RTL8370B driver) | not checked | medium | 2026-12-09 |
@@ -82,14 +84,15 @@ _Updated 2026-12-24_
 | Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | — | not checked | medium | 2026-12-15 |
 | Meta Portal 10-inch / Portal+ (1st gen) | Qualcomm (not verified) | portal-root-kiosk-satellite provisioning | not checked | medium | 2026-12-07 |
 | Mova V50 | — | Valetudo, mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 2026-12-10 |
+| NIIMBOT D110 thermal label printer (fw 13.15) | YiCHiP YC3121 (ARM Cortex-M) | niimbot-d110-rfid-unlock (1-byte patch removes RFID consumable lock, Error 20) | not checked | medium | 2026-12-25 |
 | NanoVNA-H4 (hw 4.3_MS) / NanoVNA-H 2.8in | STM32 (NanoVNA-D base) | NanoVNA-D, DipStick DT-1.16, DipStick Lite | not checked | medium | 2026-12-13 |
 | Onyx Boox Go 7 | not verified | BookedOS (Android 17 on LineageOS, own e-ink display engine) | not checked | medium | 2026-12-06 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 2026-11-29 |
 | QianNiao QN-L23PA0904 Wi-Fi PTZ camera (~US$6) | Fullhan FH8616 (ARMv6) | local RTSP/ONVIF, owner-installed Dropbear SSH, DOOM demo | not checked | medium | 2026-12-06 |
 | Roborock S5 Max | — | Valetudo, VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 2026-12-10 |
-| SES-imagotag HRD3-0210-A e-paper shelf label | Silicon Labs EFR32FG22C121F512GM40 | hacking-imagotags firmware | not checked | medium | 2026-11-24 |
-| Solum 2.9in / 1.54in e-paper shelf labels (ZBS243) | ZBS243 (8051) | OpenEPaperLink; openESL | not checked | medium | 2026-11-24 |
-| Solum EL016 / EL022 e-paper shelf labels (BG22) | EFR32BG22C224F512IM40 | pin16 (Web Bluetooth slideshow, OTA) | not checked | medium | 2026-11-24 |
+| SES-imagotag HRD3-0210-A e-paper shelf label | Silicon Labs EFR32FG22C121F512GM40 | hacking-imagotags firmware | not checked | medium | 2026-12-25 |
+| Solum 2.9in / 1.54in e-paper shelf labels (ZBS243) | ZBS243 (8051) | OpenEPaperLink; openESL | not checked | medium | 2026-12-25 |
+| Solum EL016 / EL022 e-paper shelf labels (BG22) | EFR32BG22C224F512IM40 | pin16 (Web Bluetooth slideshow, OTA) | not checked | medium | 2026-12-25 |
 | Split (Gen2.x) hoverboard mainboard with MindMotion MM32 | MindMotion MM32SPIN05PF / MM32F031 | Hoverboard-Firmware-Hack-Gen2.X-MM32 (FOC, ODrive CANSimple over UART) | not checked | medium | 2026-12-03 |
 | Sunmi P1 (4G) Android POS | MediaTek (exact part not verified) | Lumio HA panel ROM v0.5.5-p1-e1 (v0.5.3-p1-e1 hardware-tested) | not checked | medium | 2026-12-18 |
 | Sunmi V1s handheld Android POS | MediaTek (exact part not verified) | Lumio HA panel ROM v0.5.5 (closed source) | not checked | medium | 2026-12-18 |
