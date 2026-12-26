@@ -690,7 +690,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-11-21",
@@ -707,6 +707,10 @@
         {
           "date": "2026-12-19",
           "text": "New: SBRIGATI boot-speed scripts for Gen5W_L (IONIQ 6 EU), VM-tested only."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Sibling S5W_L platform now has its own jailbreak (SINON 1.1.0); NEMESIS 962 stars, pushed 2026-12-24."
         }
       ]
     },
@@ -2033,11 +2037,15 @@
       "confidence": "medium",
       "status": "recommended",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "First public Blue Star Wi-Fi port protocol (Tuya MCU + DP101 records, CRC-16/MODBUS). Two models in daily use; others unverified. ESP32-C3 ~Rs 250 per README, not a fetched listing."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Re-verified: bluestar-ac-esphome 15 stars, no commits since 2026-11-03. No change."
         }
       ]
     },
@@ -2280,11 +2288,15 @@
       "confidence": "low",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Indian brand. Local path untested by author beyond description; device port 8883 has no login."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Re-verified: qubo-local-bridge 2 stars, last commit 2026-11-26 (push 2026-12-12). No functional change."
         }
       ]
     },
@@ -2320,11 +2332,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "AI-written (Claude Code), hardware-verified by author on one plug."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Re-verified: meross-mss110-fw unchanged since 2026-11-18."
         }
       ]
     },
@@ -6407,11 +6423,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-12-05",
           "text": "Six independent projects created 2026-11-13 to 2026-11-27. Common in 2016-2020 BMW/MINI cars sold in India."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "NBTFoundry installer: offline SSH unlock through L3 flash bootloader (2026-12-21); NBT EVO firmware boots to Normal state in car-radio-emulators."
         }
       ]
     },
@@ -6447,7 +6467,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-12-05",
@@ -6460,6 +6480,10 @@
         {
           "date": "2026-12-19",
           "text": "New: kdrcoding/max-screen-nbt free Windows installer (145 stars in 3 days) opens SSH via HU Tool USB file and installs CarPlay/AA."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "nbt-wireless (2026-12-20) adds on-unit wireless CarPlay/AA on top of nbt-aacp; NBTFoundry installer adds NBT beta."
         }
       ]
     },
@@ -10427,7 +10451,7 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-12",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-12-12",
@@ -10436,6 +10460,10 @@
         {
           "date": "2026-12-19",
           "text": "New: psa-nac-toolbox (wireless/fullscreen AA, cluster turns) and NAC Wave 4 WHD fullscreen CarPlay/AA installer v0.3.16."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "psa-nac-emulator (2026-12-25) runs NAC firmware under QEMU from own dump."
         }
       ]
     },
@@ -11216,11 +11244,15 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-12-13",
           "text": "PSWloader (393 stars) boots stock Windows 11 natively via custom UEFI payload on 10.00-13.60; anti-cheat games refuse its drivers. 14.x: code exec proven, kernel R/W not yet."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "ElNino WebKit chain extended to 14.40 and 14.42 on 2026-12-24 (BreadJS/elnino, 1113 stars)."
         }
       ]
     },
@@ -17460,6 +17492,327 @@
           "text": "kardiobase: firmware extraction plan only (FCC photos); app/cloud said to be dead."
         }
       ]
+    },
+    {
+      "id": "dev-audi-mmi3gplus-hnr",
+      "name": "Audi MMI 3G+ (HN+R / HN+) head unit",
+      "maker": "Harman Becker / Audi",
+      "model": "MMI 3G+",
+      "revision": "HN+R_EU_AU_K0942_4 (main test), K0900, HN+_EU_AU3G_K0942_3",
+      "sector": "F",
+      "soc": "not verified today",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BT, Wi-Fi (only where WLAN hardware fitted), AMI USB",
+      "interfaces": [
+        "AMI/USB",
+        "SD card",
+        "SSH (after install)"
+      ],
+      "bootloader": "install via SD rescue/install card; SSH",
+      "secure_boot": "n/a (menu software modified)",
+      "alt_firmware": [
+        "MMI 3G+ reloaded (Android Auto on the MMI itself)"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Android Auto on the MMI's own video decoder, wireless in 1 car (A8 D4); A4 B8.5 USB works. Needs user's own AA head-unit certificate (none included)."
+        }
+      ]
+    },
+    {
+      "id": "dev-vw-mib2-high-mhi2-mu1367",
+      "name": "VW Discover Pro MIB2 High (Harman MHI2)",
+      "maker": "Harman / VW",
+      "model": "MHI2 MU 1367",
+      "revision": "train MHI2_ER_VWG13_K4525",
+      "sector": "F",
+      "soc": "NVIDIA Tegra 3 (per README)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BT, 2.4 GHz Wi-Fi",
+      "interfaces": [
+        "USB",
+        "SD card"
+      ],
+      "bootloader": "SD-card scripts; QNX 6.5",
+      "secure_boot": "Bluetooth module tied to exact binary hashes",
+      "alt_firmware": [
+        "mib2-wireless-carplay (research)",
+        "mhi2-emulator"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Native wireless CarPlay on the unit (no dongle) works in one car at 2.4 GHz; 5 GHz never joined; uses the car's own Apple auth chip."
+        }
+      ]
+    },
+    {
+      "id": "dev-hyundai-kia-gen5w-s5w-l",
+      "name": "Hyundai/Kia Gen5W Standard-class head unit (Linux, S5W_L)",
+      "maker": "Hyundai Mobis / HMG",
+      "model": "Gen5W Standard",
+      "revision": "S5W_L, UNECE updater path",
+      "sector": "F",
+      "soc": "not verified today",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/BT",
+      "interfaces": [
+        "USB (update path)"
+      ],
+      "bootloader": "Software jailbreak via modified UNECE update package (SINON 1.1.0); SMACK set permissive",
+      "secure_boot": "Hyundai patched the SINON 1.0.0 method in 260820; 1.1.0 uses a revised method",
+      "alt_firmware": [
+        "SINON",
+        "ERIS (legacy S5W_L)"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Confirmed per README: IONIQ 6 (AU/EU), INSTER (EU), i30 Sedan N (AU), Kia Ceed PD (EU) on 260128/260319/260820."
+        }
+      ]
+    },
+    {
+      "id": "dev-ford-s550-mustang-digital-ipc",
+      "name": "Ford Mustang S550 12.4-inch digital instrument cluster",
+      "maker": "Ford",
+      "model": "S550 digital IPC",
+      "revision": "2018-2023 S550 (per project)",
+      "sector": "F",
+      "soc": "not verified today (QNX per README)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "CAN",
+      "interfaces": [
+        "OBD-II via vLinker FS"
+      ],
+      "bootloader": "Reflash over OBD-II from browser (WebSerial)",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "PonyPulse (custom cluster firmware, beta)"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "PonyPulse Beta 3c: ten layouts, steering-wheel cards; flashed with vLinker FS from a browser; hardware testing of 3c pending."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-f900can-v553",
+      "name": "'F900CAN' 7-inch Linux car display",
+      "maker": "unbranded (Chinese)",
+      "model": "F900CAN",
+      "revision": "Allwinner V553 variant",
+      "sector": "F",
+      "soc": "Allwinner V553",
+      "ram": "",
+      "storage": "",
+      "connectivity": "RTL8733BS Wi-Fi/BT",
+      "interfaces": [
+        "USB",
+        "microSD boot",
+        "Techpoint camera input",
+        "MIPI 1024x600"
+      ],
+      "bootloader": "Boots from microSD; flash left untouched",
+      "secure_boot": "none noted",
+      "alt_firmware": [
+        "Facia (open firmware: wireless AA + CAN dashboard + dashcam)"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Facia turns it into wireless AA head unit + ZombieVerter/openinverter CAN dashboard; bench-working, not yet road-proven. Other V553 units differ in panel/pinout."
+        }
+      ]
+    },
+    {
+      "id": "dev-roadtop-bmw-1025-s7lt-sphe8368",
+      "name": "Road Top 10.25-inch BMW Linux CarPlay/AA retrofit screen",
+      "maker": "Road Top",
+      "model": "S7-LT",
+      "revision": "firmware 3.0.8",
+      "sector": "F",
+      "soc": "Sunplus SPHE8368",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/BT",
+      "interfaces": [
+        "USB (ISP update)"
+      ],
+      "bootloader": "USB rescue stick (no opening)",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "roadtop-bmw-linux-screen (unbrick + BMW-look UI)"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Unbricks 3.0.8 boot loop over USB; tested on one unit in one car on 2026-12-25."
+        }
+      ]
+    },
+    {
+      "id": "dev-toyota-tlink-p5600-dmxgt411rj",
+      "name": "Toyota/Daihatsu T-Link Display Audio (JVCKENWOOD)",
+      "maker": "JVCKENWOOD / Toyota",
+      "model": "P5600-00A16 / DMXGT411RJ",
+      "revision": "T-Link mirroring-only units (Raize, Avanza, etc.)",
+      "sector": "F",
+      "soc": "not verified today",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB AOA, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a (phone-side bridge; no head-unit change)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "tlink-aa-bridge"
+      ],
+      "power": "12 V vehicle",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Phone app speaks T-Link's AOA/RFB protocol to show Android Auto; no test report in README."
+        }
+      ]
+    },
+    {
+      "id": "dev-reypu-rp13s35a007-bms",
+      "name": "Jinyun Reypu RP-13S-35A-007 13S e-scooter BMS",
+      "maker": "Jinyun Reypu",
+      "model": "RP-13S-35A-007",
+      "revision": "V1.1",
+      "sector": "F",
+      "soc": "STM32F072 + TI bq76940",
+      "ram": "",
+      "storage": "",
+      "connectivity": "CAN (stock handshake)",
+      "interfaces": [
+        "SWD",
+        "CAN"
+      ],
+      "bootloader": "SWD reflash",
+      "secure_boot": "not documented",
+      "alt_firmware": [
+        "rp-13s-35a-007-custom-fw (standalone BMS)"
+      ],
+      "power": "48 V battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Factory firmware only enables discharge after a CAN handshake; custom firmware runs the pack standalone (reuse of 48 V scooter packs). Related RPH0002 (OKAI ES400B/ES600)."
+        }
+      ]
     }
   ],
   "projects": [
@@ -18320,7 +18673,7 @@
       "devices": [
         "dev-hyundai-kia-gen5w-s5w-m"
       ],
-      "stars": 839,
+      "stars": 962,
       "last_commit": "2026-12-05",
       "archived": false,
       "momentum": "rising",
@@ -18329,7 +18682,7 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-21",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-11-21",
@@ -18338,6 +18691,10 @@
         {
           "date": "2026-12-05",
           "text": "Material update: 729 to 839 stars, 89 forks, tag v1.17.2; third-party package ecosystem grew (JMK Gen5W, ccNC launcher, EQ engine, comfort and tile managers, button mapper)."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Re-verified: 962 stars, 97 forks, pushed 2026-12-24."
         }
       ]
     },
@@ -19963,7 +20320,7 @@
       "devices": [
         "dev-bluestar-ie518tnur-md50bs"
       ],
-      "stars": 11,
+      "stars": 15,
       "last_commit": "2026-11-03",
       "archived": false,
       "momentum": "steady",
@@ -19972,11 +20329,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-02. First public Blue Star Wi-Fi port protocol."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Re-verified 15 stars, last push 2026-11-03."
         }
       ]
     },
@@ -24094,11 +24455,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-12-05",
           "text": "Created 2026-11-19, 201 commits, MPL-2.0, AGENTS.md."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Companion installer repo now offers offline SSH unlock for NBT EVO (2026-12-21)."
         }
       ]
     },
@@ -28502,7 +28867,7 @@
       "devices": [
         "dev-sony-ps5"
       ],
-      "stars": 753,
+      "stars": 984,
       "last_commit": "2026-12-11",
       "archived": false,
       "momentum": "rising",
@@ -28511,11 +28876,15 @@
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-26",
       "notes": [
         {
           "date": "2026-12-13",
           "text": "1914 commits; a few Cursor/agent co-authored. Not a jailbreak."
+        },
+        {
+          "date": "2026-12-26",
+          "text": "984 stars, pushed 2026-12-22; superseded in practice by ElNino chain."
         }
       ]
     },
@@ -34099,6 +34468,598 @@
           "text": "FCC-photo hardware notes; micro-USB appears charge-only."
         }
       ]
+    },
+    {
+      "id": "proj-github-aurimelisprojects-nbt-wireless",
+      "name": "nbt-wireless",
+      "url": "https://github.com/aurimelisprojects/nbt-wireless",
+      "devices": [
+        "dev-bmw-nbt-hu-nbt"
+      ],
+      "stars": 69,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wireless CarPlay/AA on original NBT via car BT + TP-Link T2U Nano; add-on to valinet/nbt-aacp",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Created 2026-12-20, 51 commits, 48 with Claude Fable 5.2 trailers; README claims 1,600+ downloads in 5 days and 50+ user reports."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-albatoruz-mmi-3g-plus-reloaded",
+      "name": "MMI-3G-Plus-reloaded",
+      "url": "https://github.com/Albatoruz/MMI-3G-Plus-reloaded",
+      "devices": [
+        "dev-audi-mmi3gplus-hnr"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "AA on Audi MMI 3G+ itself; wireless in 1 car; cluster turn arrows",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "10 commits all Claude Opus trailers; needs own hu.crt/hu.key."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-devkapa-mib2-wireless-carplay",
+      "name": "mib2-wireless-carplay",
+      "url": "https://github.com/devkapa/mib2-wireless-carplay",
+      "devices": [
+        "dev-vw-mib2-high-mhi2-mu1367"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Native wireless CarPlay on MHI2, works in one car (2.4 GHz)",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "GPL-3.0; 10 commits, Claude Opus 5.6 trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-devkapa-mhi2-emulator",
+      "name": "mhi2-emulator",
+      "url": "https://github.com/devkapa/mhi2-emulator",
+      "devices": [
+        "dev-vw-mib2-high-mhi2-mu1367"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Runs MHI2 QNX + J9 + HMI from user's own firmware in a window",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "GPL-2.0, 12 commits, Claude trailers; Mac/Win/Linux releases."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-drumslayers-psa-nac-emulator",
+      "name": "psa-nac-emulator",
+      "url": "https://github.com/DrumSlayers/psa-nac-emulator",
+      "devices": [
+        "dev-psa-stellantis-nac-imx6"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PSA NAC firmware (HMI, AA service, CAN stack) under QEMU from own dump, simulated car/cluster",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Created 2026-12-25, 2 commits, GPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-monstrofil-car-radio-emulators",
+      "name": "car-radio-emulators",
+      "url": "https://github.com/Monstrofil/car-radio-emulators",
+      "devices": [
+        "dev-ford-sync3-apim-omap5432",
+        "dev-mazda-connect-cmu-gen1",
+        "dev-bmw-nbt-evo-id5-id6"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "QEMU machines for unmodified VP4R, Subaru Gen3, SYNC 3, Mazda CMU, VP4, NBT EVO firmware",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "548 commits in 3 days, 546 with Claude trailers; NBT EVO reaches Normal state without picture."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-deathstars-ponypulse-s550-ipc-firmware",
+      "name": "PonyPulse-S550-IPC-Firmware",
+      "url": "https://github.com/Deathstars/PonyPulse-S550-IPC-Firmware",
+      "devices": [
+        "dev-ford-s550-mustang-digital-ipc"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Custom cluster firmware, browser flasher via vLinker FS; Beta 3c prerelease",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "34 commits since 2026-12-19; offers paid custom builds."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gooseythelucy-sinon",
+      "name": "SINON",
+      "url": "https://github.com/GooseyTheLucy/SINON",
+      "devices": [
+        "dev-hyundai-kia-gen5w-s5w-l"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Software jailbreak installer for S5W_L via UNECE update; 1.1.0 works on 260820",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "GitHub is a read-only mirror of gitlab.com/lu.cy/sinon; GPL-3.0; repo history from 2026-11-18."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gooseythelucy-eris",
+      "name": "ERIS",
+      "url": "https://github.com/GooseyTheLucy/ERIS",
+      "devices": [
+        "dev-hyundai-kia-gen5w-s5w-l"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Sister jailbreak for legacy S5W_L systems",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Mirror of gitlab.com/lu.cy/eris."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bookofthefuture-facia",
+      "name": "facia",
+      "url": "https://github.com/bookofthefuture/facia",
+      "devices": [
+        "dev-generic-f900can-v553"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Open SD-boot firmware for V553 7-inch displays: wireless AA (aasdk), CAN/openinverter dashboard, dashcam",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "3 commits, Claude Opus 5.5 trailers, GPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nexoft-xyz-roadtop-bmw-linux-screen",
+      "name": "roadtop-bmw-linux-screen",
+      "url": "https://github.com/nexoft-xyz/roadtop-bmw-linux-screen",
+      "devices": [
+        "dev-roadtop-bmw-1025-s7lt-sphe8368"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "USB unbrick + custom UI for Road Top S7-LT",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "1 commit, Claude trailer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ladju-tlink-aa-bridge",
+      "name": "tlink-aa-bridge",
+      "url": "https://github.com/ladju/tlink-aa-bridge",
+      "devices": [
+        "dev-toyota-tlink-p5600-dmxgt411rj"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android Auto rendered to T-Link mirroring head units",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "3 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-adamszumut-rp-13s-35a-007-custom-fw",
+      "name": "rp-13s-35a-007-custom-fw",
+      "url": "https://github.com/adamszumut/rp-13s-35a-007-custom-fw",
+      "devices": [
+        "dev-reypu-rp13s35a007-bms"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Standalone BMS firmware (bare-metal C, ~29 KB) + web flasher",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "12 commits, Claude Opus 5.5 trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-unzensiert-mib2-delphi-carplay-cluster",
+      "name": "mib2-delphi-carplay-cluster",
+      "url": "https://github.com/Unzensiert/mib2-delphi-carplay-cluster",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CarPlay titles/calls/arrows in VW cluster for MIB2 Standard Delphi 02xx",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "4 commits, Claude trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kkraymei-mazda-connect-nexus",
+      "name": "mazda-connect-nexus",
+      "url": "https://github.com/kkraymei/mazda-connect-nexus",
+      "devices": [
+        "dev-mazda-connect-cmu-gen1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CarPlay/AA/HiCar directions on factory Mazda HUD; CMU150 74.00.324A only",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "AU/NZ tested; EU/NA emulator-only; 14 of 23 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-love-dcp-coloros17-carplay-wired",
+      "name": "ColorOS17-CarPlay-Wired",
+      "url": "https://github.com/love-dcp/ColorOS17-CarPlay-Wired",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rooted OPPO phone emulates USB iPhone to wired CarPlay head unit; full session not yet working",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Stuck at config-6 switch (README)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fixeditlabs-aa2cp-u2ac",
+      "name": "aa2cp-u2ac",
+      "url": "https://github.com/fixeditlabs/aa2cp-u2ac",
+      "devices": [
+        "dev-carlinkit-mini-ultra3-ly6238"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wireless AA to wired CarPlay bridge on CarlinKit 5.0 (U2AC35800); road-tested on HK BYD Atto 3",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "1 commit. Device link is closest DB CarlinKit entry (different model)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-toanbbpro-autokitopen",
+      "name": "AutoKitOpen",
+      "url": "https://github.com/toanbbpro/AutoKitOpen",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Clean-room open AutoKit replacement for Carlinkit CPC200-CCPA on Android 6+ head units",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "22 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dgomezquilon-headunit-lab",
+      "name": "headunit-lab",
+      "url": "https://github.com/dgomezquilon/headunit-lab",
+      "devices": [
+        "dev-lg-moi3-seat-cupra"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust bench for VW MIB3 (LG MOI3) software on Apple Silicon; graphics path only so far",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Early: no real HU software started yet."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-suoliman-carplay-for-windowsce",
+      "name": "CarPlay-for-windowsCE",
+      "url": "https://github.com/Suoliman/CarPlay-for-windowsCE",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CarPlay on 2011 Hyundai HG WinCE screen via old Android phone receiver; built by non-coder with Claude",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "1 commit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gcjer-hondadash-ios",
+      "name": "HondaDash-iOS",
+      "url": "https://github.com/gcjer/HondaDash-iOS",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "iPhone CarPlay projection to Wuyang/Sundiro Honda motorcycle dashes (PXC/EasyConn)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "32 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-avnishsanwal-pulse-hmi",
+      "name": "pulse-hmi",
+      "url": "https://github.com/avnishsanwal/pulse-hmi",
+      "devices": [
+        "dev-olaelectric-s1pro-gen2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Planned custom cluster app for Ola S1 Pro (Gen 3 per description); plan doc stage",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "3 commits, Claude; README is a plan written by Claude. Device link nearest DB entry."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-modellfan-ecu-in-the-loop",
+      "name": "ecu-in-the-loop",
+      "url": "https://github.com/Modellfan/ecu-in-the-loop",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Bench tool: scripted CAN + UDS client + AI agent; only tested vs virtual ECU",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "22 commits all Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-breadjs-elnino",
+      "name": "ElNino",
+      "url": "https://github.com/BreadJS/elnino",
+      "devices": [
+        "dev-sony-ps5"
+      ],
+      "stars": 1113,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PS5 WebKit jailbreak chain 14.00-14.42",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "Created 2026-12-19; 14.40 and 14.42 added 2026-12-24; credits GLM 5.3 and a Claude subscription."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nbtfoundry-installer",
+      "name": "installer",
+      "url": "https://github.com/NBTFoundry/installer",
+      "devices": [
+        "dev-bmw-nbt-evo-id5-id6",
+        "dev-bmw-nbt-hu-nbt",
+        "dev-bmw-entrynav2-entryevo"
+      ],
+      "stars": 11,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust installer for NBT Manager; offline SSH unlock on NBT EVO via L3 flash bootloader (2026-12-21); NBT/EntryNav2 beta",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "notes": [
+        {
+          "date": "2026-12-26",
+          "text": "105 commits since 2026-11-19, GPL-3.0."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -34654,6 +35615,20 @@
       "title": "JSM-5600LV: open questions and staged measurement plan for an AI-documented SEM",
       "date": "2026-12-24",
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "disc-github-gen5w-sinon-compat",
+      "url": "https://gitlab.com/lu.cy/sinon/-/wikis/compatibility",
+      "title": "SINON compatibility list (S5W_L), Hyundai patch in 260820",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "disc-github-nbt-wireless-car-reports",
+      "url": "https://github.com/aurimelisprojects/nbt-wireless/discussions",
+      "title": "nbt-wireless car reports discussions",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-26"
     }
   ]
 }

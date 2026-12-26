@@ -1,6 +1,6 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-25_
+_Updated 2026-12-26_
 
 | Device | SoC | What it unlocks | India price | Priority | Last verified |
 |---|---|---|---|---|---|
@@ -15,17 +15,18 @@ _Updated 2026-12-25_
 | Ola Electric S1 Pro Gen 1 (Android dashboard) | Qualcomm SDM450 per ola-s1-pro-gen1 (S1Mods README says APQ8009; conflicting) | OpenDash, ola-dash-sdk 0.1, OlaMate, S1Mods | not checked | high | 2026-12-05 |
 | VSOL HG325AX30 GPON router ONU (Wi-Fi 6, 2.5GbE, FXS) | Realtek RTL9607DQ Taurus (4x Cortex-A55) | openwrt-rtkpon (OpenWrt, Linux 6.18, userspace OMCI) | not checked | high | 2026-12-16 |
 | ZOYI ZT703S handheld oscilloscope multimeter | STMicro STM32H7 (per OpenOSC vendor tree) | OpenOSC v0.9.x (scope, DMM, generator, SCPI, protocol decoders incl. CAN FD/I2C/SPI/UART/DMX512, Bode) | not checked | high | 2026-12-06 |
-| Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 2026-11-24 |
+| Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 2026-12-26 |
 | Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family), VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 2026-12-08 |
-| BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90) | TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5 | NBT Manager, NBTApps, nbt-evo-homebrew, nbtevo-carplay-advanced, nbt-evo-wired-carplay, supra-native-hud | not checked | medium | 2026-12-05 |
+| BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90) | TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5 | NBT Manager, NBTApps, nbt-evo-homebrew, nbtevo-carplay-advanced, nbt-evo-wired-carplay, supra-native-hud | not checked | medium | 2026-12-26 |
 | DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600), Shramko Goggles Link (PC display + head tracking), natartos / toolya, OpenDJI (ADB root, Sparrow2 SDR, analog RX, mod loader), OpenGoggles (persistent root + analog menu, fw 1600), OpenG3 (boot-persistent mod loader, fw 1600), free-visor (analog RX research prototype), G3AR (AR race gates, runtime root), OpenOFDM (HDZero-compatible OFDM RX on Sparrow2 DSP), fpvOS/Open8030 RX mod (bench alpha) | not checked | medium | 2026-12-24 |
 | Drobo 5N 5-bay NAS | Marvell Armada XP MV78460 | drobo-5n kit: Debian 13 armhf from stock U-Boot (georgestephanis/drobo-5n) | not checked | medium | 2026-11-25 |
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 2026-11-26 |
 | Google Meet Series One room kit compute (Chromebox ENDEAVOUR) | Intel Core i7-8550U + 2x Coral Edge TPU (M.2 dual) | Debian 13.8 with Huddly camera, audio bar and both Edge TPUs working | not checked | medium | 2026-12-16 |
 | Mersive Solstice Pod Gen3 (SP8096) | Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530 | Stock Android 7.1.1 debloated to Android TV box (erikb-lab), LineageOS 22.2 / Android 15 on Linux 4.4.302, Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture, OpenPod local collaboration/signage suite, One-KVM PoE+ IP-KVM on mainline 6.12.22 (birwin88) | not checked | medium | 2026-12-11 |
-| PSA/Stellantis NAC head unit | NXP i.MX6 | root via open-my-nac USB usbserial overflow, psa-nac-toolbox (wireless/fullscreen AA, tried on 42.01.72.32), NAC Wave 4 WHD fullscreen CarPlay/AA v0.3.16 | not checked | medium | 2026-12-19 |
+| PSA/Stellantis NAC head unit | NXP i.MX6 | root via open-my-nac USB usbserial overflow, psa-nac-toolbox (wireless/fullscreen AA, tried on 42.01.72.32), NAC Wave 4 WHD fullscreen CarPlay/AA v0.3.16 | not checked | medium | 2026-12-26 |
 | Roborock Q7B | (roborock.vacuum.sc01, armv7l) | stock+root (debug_mode) | not checked | medium | 2026-12-17 |
 | Yi 1080p Home / Dome U / Pro 2K (Allwinner V831 family) | Allwinner V831 (Cortex-A7 + NPU) | yi-open-allwinner, yi-hack-Allwinner-v2 | not checked | medium | 2026-12-22 |
+| 'F900CAN' 7-inch Linux car display | Allwinner V553 | Facia (open firmware: wireless AA + CAN dashboard + dashcam) | not checked | medium | 2026-12-26 |
 | 70mai A800S dash cam | not verified today | 70mai-a800s-map-firmware v3.5.1 | not checked | medium | 2026-12-05 |
 | Amazon Echo Dot (5th gen, 2022) | not checked | Rooted Fire OS + headless TWRP, TECHO5 Dot (HA voice satellite), TECHO5 'cheesecake' clock variant (AEOCZ) | not checked | medium | 2026-12-21 |
 | Amazon Echo Dot 3rd Gen Refresh (C78MP8) | MediaTek MT8516 (MT8516BAAA) | Rooted Fire OS, hassmic HA voice satellite + Music Assistant (Sendspin) | not checked | medium | 2026-12-21 |
@@ -64,16 +65,17 @@ _Updated 2026-12-25_
 | Airtel Xstream Fiber ONT AOT5121GX (amayaOS) | EcoNet/Airoha EN7523 (board econet,en7523) | stock amayaOS (OpenWrt 21.02.1) with LuCI ACLs restored | not checked | medium | 2026-12-16 |
 | Airtel Xstream Fiber ONT AOT5221ZY (Zyxel) | not verified | unlock-airtel-router (SSH + UI unlock), aot5221zy-unlock-cli | not checked | medium | 2026-12-09 |
 | Amazon Echo Dot 2nd gen (biscuit) | MediaTek (keypad node mt6779-keypad per dotdot README) | Nura / postmarketOS, dotdot voice satellite | not checked | medium | 2026-12-14 |
-| Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) | — | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp), KOReader, Verso | not checked | medium | 2026-12-20 |
-| Datalogic Memor 10 (dl35eu) enterprise handheld | MediaTek MT6763 (Helio P23) | memor10-a9-fix (kernel capacity patch, A10-A9 cross-flash) | not checked | medium | 2026-12-25 |
-| Eureka J15 Max | — | Valetudo | not checked | medium | 2026-11-25 |
+| Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) |  | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp), KOReader, Verso | not checked | medium | 2026-12-20 |
+| Datalogic Memor 10 (dl35eu) enterprise handheld | MediaTek MT6763 (Helio P23) | memor10-a9-fix (kernel capacity patch, A10-)A9 cross-flash) | not checked | medium | 2026-12-25 |
+| Eureka J15 Max |  | Valetudo | not checked | medium | 2026-11-25 |
 | FiiO Snowsky Disc music player | Ingenic X2000 (per discfw docs) | discfw (Buildroot, MPD, AirPlay 2, LDAC); Linux 7.4 port almost working | not checked | medium | 2026-12-06 |
-| Generic armeabi-v7a Android head unit | low-end automotive SoC (GPU TFLite capable) | — | not checked | medium | 2026-12-12 |
+| Generic armeabi-v7a Android head unit | low-end automotive SoC (GPU TFLite capable) |  | not checked | medium | 2026-12-12 |
 | Hanshow Nebular 154 ESL | Telink TLSR8359 | badge154 (BLE), ZBee154 (Zigbee 3.0, pairing untested) | not checked | medium | 2026-12-01 |
 | Hanshow Nebular Pro 437Q-N ESL | Telink TLSR8258 | badge437 (BLE slideshow, OTA after first flash), hanshow_packet_sniffer (passive RF sniffer), ZBee437 (Zigbee 3.0, Z2M converter, OTA feed) | not checked | medium | 2026-12-11 |
 | Hanshow Polaris Pro 350EQ-HN 3.5in BWRY ESL | Telink TLSR8258/TLSR8359 (HS9118 module) | ZBee350 Zigbee 3.0 | not checked | medium | 2026-12-22 |
 | Hanshow Stellar M3 2.13-inch BWR ESL (low-res, CC2640R2F) | TI CC2640R2F | OpenEink Stack, Hanshow-CC2640-InkTag (ink-tag port) | not checked | medium | 2026-12-25 |
 | HiBy R1 digital audio player | Ingenic X1600 (per discfw mainline notes) | GabagoolOS 1.5 (Rockbox-based) | not checked | medium | 2026-12-06 |
+| Jinyun Reypu RP-13S-35A-007 13S e-scooter BMS | STM32F072 + TI bq76940 | rp-13s-35a-007-custom-fw (standalone BMS) | not checked | medium | 2026-12-26 |
 | Jio JHSD200 set-top box (franklin) | Amlogic S905X2-class (G12A) | android_device_jio_franklin (LineageOS 18.1 TV) | not checked | medium | 2026-12-21 |
 | Jio RMDU / Comtrend JRDU4311 8-port PoE switch | Realtek RTL8197F-VG (MIPS 24Kc) + RTL8370MB switch | jrdu4311-openwrt (OpenWrt, Linux 6.18, swconfig RTL8370B driver) | not checked | medium | 2026-12-09 |
 | Jio Set-Top Box JMSB200A | Amlogic SC2 (S905X4-class, 4x Cortex-A55), Mali-G31 | mainline Linux 6.18 (devmfc meson64) + Debian/Armbian userspace | not checked | medium | 2026-12-16 |
@@ -81,15 +83,15 @@ _Updated 2026-12-25_
 | JioFiber JCO4032 / Sercomm JCOW414 gateway | EcoNet EN7528HU (mipsel_24kc) | jco4032-openwrt-flash (OpenWrt 23.05 router mode) | not checked | medium | 2026-12-09 |
 | Jlinksz ZH960 tablet | MediaTek MT6582 (4x Cortex-A7), Mali-400 MP2 | Nura/postmarketOS + Phosh on mainline Linux 7.4-rc5, Home Assistant kiosk mode | not checked | medium | 2026-12-14 |
 | Kodak Charmera keychain camera | not verified (two sensor builds: OV9732, SP140A) | charmera-film-mods (HACK.BIN loader, 12 film looks), charmera-toolkit (CFW builder + Android app), keychain-camera-plus (UVC webcam toolkit) | not checked | medium | 2026-11-29 |
-| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 | — | not checked | medium | 2026-12-15 |
+| Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 |  | not checked | medium | 2026-12-15 |
 | Meta Portal 10-inch / Portal+ (1st gen) | Qualcomm (not verified) | portal-root-kiosk-satellite provisioning | not checked | medium | 2026-12-07 |
-| Mova V50 | — | Valetudo, mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 2026-12-10 |
+| Mova V50 |  | Valetudo, mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 2026-12-10 |
 | NIIMBOT D110 thermal label printer (fw 13.15) | YiCHiP YC3121 (ARM Cortex-M) | niimbot-d110-rfid-unlock (1-byte patch removes RFID consumable lock, Error 20) | not checked | medium | 2026-12-25 |
 | NanoVNA-H4 (hw 4.3_MS) / NanoVNA-H 2.8in | STM32 (NanoVNA-D base) | NanoVNA-D, DipStick DT-1.16, DipStick Lite | not checked | medium | 2026-12-13 |
 | Onyx Boox Go 7 | not verified | BookedOS (Android 17 on LineageOS, own e-ink display engine) | not checked | medium | 2026-12-06 |
 | PFU / Fujitsu ScanSnap iX1500 (and iX500) | not verified | ScanSnack (Wi-Fi protocol client + AirScan/eSCL bridge) | not checked | medium | 2026-11-29 |
 | QianNiao QN-L23PA0904 Wi-Fi PTZ camera (~US$6) | Fullhan FH8616 (ARMv6) | local RTSP/ONVIF, owner-installed Dropbear SSH, DOOM demo | not checked | medium | 2026-12-06 |
-| Roborock S5 Max | — | Valetudo, VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 2026-12-10 |
+| Roborock S5 Max |  | Valetudo, VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 2026-12-10 |
 | SES-imagotag HRD3-0210-A e-paper shelf label | Silicon Labs EFR32FG22C121F512GM40 | hacking-imagotags firmware | not checked | medium | 2026-12-25 |
 | Solum 2.9in / 1.54in e-paper shelf labels (ZBS243) | ZBS243 (8051) | OpenEPaperLink; openESL | not checked | medium | 2026-12-25 |
 | Solum EL016 / EL022 e-paper shelf labels (BG22) | EFR32BG22C224F512IM40 | pin16 (Web Bluetooth slideshow, OTA) | not checked | medium | 2026-12-25 |
@@ -110,7 +112,7 @@ _Updated 2026-12-25_
 | Honeywell EDA51 enterprise handheld | not verified (aboot partitions suggest Qualcomm) | Magisk 31.1 root (stock) | not checked | medium | 2026-12-18 |
 | Jio Set-Top Box JMSD200A | Amlogic (model not verified) | JioSTB-JMSD200A-Unlock (ADB, debloat) | not checked | medium | 2026-12-02 |
 | NoiseFit Curve Calling smartwatch | not documented | noisefit-offline companion app (APRICOT BLE protocol) | not checked | medium | 2026-12-08 |
-| QUBO Q400 smart air purifier | — | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 2026-11-24 |
+| QUBO Q400 smart air purifier |  | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 2026-12-26 |
 | Qubo 10A Smart Plug HSP02 | ESP32 + metering IC | QOmeter (offline BLE app; stock firmware) | not checked | medium | 2026-12-22 |
 | Qubo Smart Wi-Fi Video Doorbell Pro | unknown | ha-qubo-doorbell (local P2P stream, needs Qubo account) | not checked | medium | 2026-12-01 |
 | Sony PlayStation 4 Camera | not verified | ps4cam-linux (1280x800 webcam + 4-mic array on PipeWire) | not checked | medium | 2026-12-06 |
