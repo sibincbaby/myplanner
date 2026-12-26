@@ -4186,5 +4186,53 @@
   {
     "app": "DSpace (submission forms)",
     "date_seen": "2026-12-25"
+  },
+  {
+    "app": "Gmail / Outlook inbox to Google Sheets / Excel table: the inbound-email data-entry layer ('Inbox to Rows': orders, bookings, leads, applications, remittance notices)",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Microsoft Word exam and question papers ('Paper Setter': shuffled sets, equations, option alignment, marks and answer keys; Google Docs / LibreOffice Writer later)",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Microsoft Excel data connections across a whole workbook estate (connections.xml, .odc files, Power Query M sources, pivot caches). Working name 'Connection Atlas'",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Shopify shipping options by market (market-driven shipping, replacing shipping profiles and zones); WooCommerce Table Rate Shipping as a possible second connector",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Adobe Premiere Pro + After Effects (with DaVinci Resolve): the project media-link and archive layer ('Project Doctor'), a job-shaped layer over apps already on the covered list",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Kintone (Cybozu): admin layer of process management, app/record/field permissions, notifications and JavaScript customisation",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "HubSpot sandbox-to-production and portal-to-portal release manager (promoting edits to existing config)",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Azure Kubernetes Service (AKS): forced-upgrade and retirement pilot",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "GitLab Runner autoscaling fleet (config.toml, fleeting plugins, Docker Autoscaler / Instance executors), with GitHub Actions Runner Controller as a second connector",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "GitHub CodeQL (Code Security custom queries, model packs and code scanning rollout)",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Zoho CRM automation forensics ('why did this record change, and which rule did it?')",
+    "date_seen": "2026-12-27"
+  },
+  {
+    "app": "insightsoftware Spreadsheet Server (ERP-linked GXL report workbooks in Excel); Jet Reports desktop NL/NF/GL workbooks as a second connector",
+    "date_seen": "2026-12-27"
   }
 ]
