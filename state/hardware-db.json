@@ -11244,7 +11244,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-13",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-12-13",
@@ -11253,6 +11253,10 @@
         {
           "date": "2026-12-26",
           "text": "ElNino WebKit chain extended to 14.40 and 14.42 on 2026-12-24 (BreadJS/elnino, 1113 stars)."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "2026-12-25: kstuff-1440 (ReSo72) verifies FPKG install/launch, FSELF and trophies on retail 14.40 with ElNino. 2026-12-25/27: blu-point autoloader gives boot-to-jailbreak on 2.00-13.60 (13.00 hardware-verified). Othervisor streams PS VR2 games to a Quest 2 on 13.60."
         }
       ]
     },
@@ -14274,11 +14278,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-12-20",
           "text": "Community custom-firmware toolchain (a7r5-rea, Apache-2.0, 37 stars) adds A7CR-derived AI subject detection, LA-EA5 video AF, custom aspect ratios and 24 filter slots. Only one stock-4.00 first install on hardware is reported for the Windows toolbox; brick risk if interrupted."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Upstream Hearts-Ace/sony-a7r5-custom-firmware has 154 stars; ArakiW fork reached Ver 4.39 on 2026-12-25 with computational features and a candid failed-attempts list."
         }
       ]
     },
@@ -14313,11 +14321,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-12-20",
           "text": "Two runtime (non-persistent) root projects appeared in December 2026. Lantern README says Meta patched it in builds shipped 2026-12-07; both refuse unknown kernels. Root clears on reboot; holding back OTAs required. Not independently verified."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "More runtime-root ports appeared 2026-12-23..27 (BingsuQuest3sRoot for 3S, Raynox, custard for Quest 2). Bingsu README says patched on newest kernel as of 2026-12-25; Raynox says discontinued for lack of a reliable CVE. Still no persistent root."
         }
       ]
     },
@@ -14387,11 +14399,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-12-20",
           "text": "Offline forensic audit found vendor silent-install/update chains (Zeasn/WhaleTV, hanychx app store) running as system on a retail unit. Treat stock firmware as untrusted; a reason to prefer the H713 Linux/AOSP replacement routes on sibling models."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Sibling H726 device (Magcubic HY320F) got a documented Magisk root with brick recovery on 2026-12-23 (StairsScareMe/hy320f-root). HY6300 not tested."
         }
       ]
     },
@@ -17813,6 +17829,807 @@
           "text": "Factory firmware only enables discharge after a CAN handshake; custom firmware runs the pack standalone (reuse of 48 V scooter packs). Related RPH0002 (OKAI ES400B/ES600)."
         }
       ]
+    },
+    {
+      "id": "dev-nikon-z5ii-c120",
+      "name": "Nikon Z5 II (firmware C1.20)",
+      "maker": "Nikon",
+      "model": "Z5 II",
+      "revision": "C1.20",
+      "sector": "G",
+      "soc": "EXPEED 7 (AArch64, 3 cores)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth, USB-C",
+      "interfaces": [
+        "USB (PTP)",
+        "SD"
+      ],
+      "bootloader": "Firmware package reflash (user-built; keys not shipped)",
+      "secure_boot": "signed/encrypted packages; toolchain needs user-supplied keys backup",
+      "alt_firmware": [
+        "z52-fxcore (FXCore loader + SD patch)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Community toolchain adds S-Log3/Log3G10, N-RAW 6K/4K open gate, 16 LUT slots, false colour, RAW pre-capture, live photo; FEATURE_STATUS has a real-camera column with passes. QEMU boots the MAIN image."
+        }
+      ]
+    },
+    {
+      "id": "dev-nikon-d700-a104b103",
+      "name": "Nikon D700 (firmware A 1.04 / B 1.03)",
+      "maker": "Nikon",
+      "model": "D700",
+      "revision": "A1.04/B1.03",
+      "sector": "G",
+      "soc": "EXPEED (Fujitsu FR)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "none (USB 2.0)",
+      "interfaces": [
+        "USB",
+        "CF"
+      ],
+      "bootloader": "Firmware update file patch (804-byte loader)",
+      "secure_boot": "none known (patch accepted by stock updater)",
+      "alt_firmware": [
+        "Classic Lantern D700 (focus peaking, card apps)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Discontinued 2012 FF DSLR. Classic Lantern adds focus peaking and C apps loaded from the card; tested on one camera; apps forgotten on sleep; uninstall path not yet tried on camera."
+        }
+      ]
+    },
+    {
+      "id": "dev-fujifilm-x100t-111",
+      "name": "Fujifilm X100T (firmware 1.11)",
+      "maker": "Fujifilm",
+      "model": "X100T",
+      "revision": "1.11",
+      "sector": "G",
+      "soc": "EXR Processor II (ARMv7-R)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB",
+        "SD"
+      ],
+      "bootloader": "SD-card boot (key combo, nothing flashed)",
+      "secure_boot": "none (boot file loaded from SD)",
+      "alt_firmware": [
+        "X100T-Custom v1.0.3 (24 film sims, recipes, 50/70 mm crop)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Non-flashing SD-boot extension; author reports real-camera verification on 1.11 plus Unicorn tests. Release without key combo = stock."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-nxmini-pr2",
+      "name": "Samsung NX mini (PR2)",
+      "maker": "Samsung",
+      "model": "NX mini",
+      "revision": "PR2 / body 1.10-1.13",
+      "sector": "G",
+      "soc": "DRIMe IV (per Samsung NX line; not verified today)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, NFC",
+      "interfaces": [
+        "USB",
+        "microSD"
+      ],
+      "bootloader": "Stock updater accepts modified DATANXmini.bin",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "nxmini-custom-fw v1.13 beta (Auto ISO to 25600, RAW NR toggle)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Single-commit beta by one author (2026-12-26); 1-inch mirrorless discontinued by Samsung's camera exit."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-zve1-202",
+      "name": "Sony ZV-E1 (firmware 2.02)",
+      "maker": "Sony",
+      "model": "ZV-E1",
+      "revision": "2.02",
+      "sector": "G",
+      "soc": "BIONZ XR",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth, USB-C",
+      "interfaces": [
+        "USB (MSC)",
+        "SD"
+      ],
+      "bootloader": "RAM load over USB, or permanent install (27 steps)",
+      "secure_boot": "signed firmware; method loads into RAM",
+      "alt_firmware": [
+        "Tragaluz (3:2 open gate 4224x2816 to 60p, 3840x2560 at 100p)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "RAM mode lasts until battery out and has been used on author's camera since 2026-12-18 and one other owner; permanent mode tried once on 2026-12-26."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-zv1-201",
+      "name": "Sony ZV-1 (firmware 2.01)",
+      "maker": "Sony",
+      "model": "ZV-1",
+      "revision": "2.01",
+      "sector": "G",
+      "soc": "CXD90045 'Astra' (Linux 3.0.27 + in-kernel uITRON)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth, USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "not yet (read-only research)",
+      "secure_boot": "unknown; no recovery path proven",
+      "alt_firmware": [
+        "zv1-unchained (read-only RE, 243,507 functions)"
+      ],
+      "power": "",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Hidden-feature list (PC Remote, 5 GHz, S&Q, 720p60 webcam, XAVC HS tables) all untested on camera. Not possible: 4K60, 1080p60 webcam."
+        }
+      ]
+    },
+    {
+      "id": "dev-olympus-e300-v15",
+      "name": "Olympus E-300 (firmware 1.5)",
+      "maker": "Olympus",
+      "model": "E-300",
+      "revision": "1.5",
+      "sector": "G",
+      "soc": "TruePic (unspecified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "none",
+      "interfaces": [
+        "USB",
+        "CF"
+      ],
+      "bootloader": "One-time patched E0129999.BIN via stock updater",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "REVIVEE300 DV2D73-A (in-camera RAW development, 57 recipes, 9-language unlock)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "2004 Four Thirds DSLR (Kodak CCD). Runtime modules load from CF; hold MENU at power-on for stock boot."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-freestyle-1gen-splsp3b",
+      "name": "Samsung The Freestyle (1st gen) projector",
+      "maker": "Samsung",
+      "model": "SP-LSP3BLAXXE",
+      "revision": "fw T-KSU2EPWWC-1722.0",
+      "sector": "G",
+      "soc": "Samsung Tizen SoC (unspecified)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB-C",
+        "micro-HDMI"
+      ],
+      "bootloader": "no bootloader unlock; runtime root via Vetro Root Companion",
+      "secure_boot": "Tizen; root lost on firmware update",
+      "alt_firmware": [
+        "Vetro 0.7.9 + Root Companion",
+        "TizenTube",
+        "Tailscale + Jellyfin"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Community guide reports persistent root on fw 1722 via org.vetro.physmap boot hook. Note Vetro's own table says NikeL 1722.1 not demonstrated."
+        }
+      ]
+    },
+    {
+      "id": "dev-magcubic-hy320f-h726",
+      "name": "Magcubic HY320F 'M' projector (Allwinner H726, Android 14)",
+      "maker": "Magcubic",
+      "model": "HY320F",
+      "revision": "H726 / sun50iw15, 32-bit userspace",
+      "sector": "G",
+      "soc": "Allwinner H726 (FEL id 0x1911)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB (FEL)",
+        "HDMI"
+      ],
+      "bootloader": "FEL + IMAGEWTY repack (per-partition add_sum V-files); Magisk",
+      "secure_boot": "verified boot disabled by root (forces wipe)",
+      "alt_firmware": [
+        "hy320f-root (Magisk + boot launcher module)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "First H726 root write-up seen; includes recovery from a bricked unit. Decline OTA prompts. Do not confuse with H713 (0x1860)."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-gearvr-smr324",
+      "name": "Samsung Gear VR (SM-R324, 2017 USB-C)",
+      "maker": "Samsung",
+      "model": "Gear VR",
+      "revision": "SM-R324",
+      "sector": "G",
+      "soc": "none (phone-powered; IMU + touchpad in headset)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB-C to phone",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "n/a (driver runs on phone)",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "Hellmet 0.13.1 (driver + VR shell for non-Samsung Android 8.1+)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Dead-ecosystem revival: headset works on Pixel/iQOO without Samsung/Oculus stack; Oculus Mobile SDK games and Gear VR controller (experimental). Widely dumped, cheap hardware."
+        }
+      ]
+    },
+    {
+      "id": "dev-akai-mpkminiplay-mk3-at32",
+      "name": "Akai MPK mini Play mk3 (AT32F415 variant)",
+      "maker": "Akai Professional",
+      "model": "MPK mini Play mk3",
+      "revision": "AT32F415RBT7 CPU variant only",
+      "sector": "G",
+      "soc": "Artery AT32F415RBT7 + Dream SAM2635 synth",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB MIDI",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "software bootloader entry; immutable hardware recovery kept",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "BW v00.31 (8-track looper, metronome, chord pads)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Ships AGENTS.md so a coding agent can do the flash; verify CPU variant first."
+        }
+      ]
+    },
+    {
+      "id": "dev-behringer-dsp1000p",
+      "name": "Behringer Virtualizer Pro DSP1000P (1998)",
+      "maker": "Behringer",
+      "model": "DSP1000P",
+      "revision": "",
+      "sector": "G",
+      "soc": "8051-family host + TI TMS57002 audio DSP",
+      "ram": "",
+      "storage": "",
+      "connectivity": "MIDI",
+      "interfaces": [
+        "MIDI",
+        "EPROM socket"
+      ],
+      "bootloader": "replace EPROM",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "virtualizer-303 3.03 (TB-303 bass + 606/808 drums)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Completely new host + DSP code; demo video. All 12 commits Claude co-authored. Original effects unavailable while chip fitted."
+        }
+      ]
+    },
+    {
+      "id": "dev-te-sp1",
+      "name": "Teenage Engineering SP-1 stem player",
+      "maker": "Teenage Engineering",
+      "model": "SP-1",
+      "revision": "",
+      "sector": "G",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB, Bluetooth audio",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "USB DFU from browser (hold track 1+4)",
+      "secure_boot": "original firmware cannot be restored after flash",
+      "alt_firmware": [
+        "Stemless (4-voice synth firmware)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "One tester on real hardware; recovery mode always works per README."
+        }
+      ]
+    },
+    {
+      "id": "dev-fiio-snowsky-echonano",
+      "name": "FiiO SNOWSKY ECHO NANO",
+      "maker": "FiiO",
+      "model": "SNOWSKY ECHO NANO",
+      "revision": "stock 3.0.0 (not 3.1.0)",
+      "sector": "G",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB-C",
+      "interfaces": [
+        "USB-C",
+        "microSD"
+      ],
+      "bootloader": "stock updater accepts patched NANOV300.IMG",
+      "secure_boot": "patcher refuses 3.1.0",
+      "alt_firmware": [
+        "Re:Nano 1.4.0 (auto-resume, Daily Mix, M3U)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "211 commits since 2026-10; recovery image built by patcher. Sibling of known SNOWSKY Disc entry."
+        }
+      ]
+    },
+    {
+      "id": "dev-kenwood-thd74a",
+      "name": "Kenwood TH-D74A amateur radio",
+      "maker": "Kenwood",
+      "model": "TH-D74A",
+      "revision": "stock V1.11",
+      "sector": "G",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Bluetooth, GPS",
+      "interfaces": [
+        "USB",
+        "microSD"
+      ],
+      "bootloader": "patched official V1.11 updater",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "OpenD74 v1.02 (P25 receive features, recording, Recent 20)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Discontinued handheld; experimental firmware with stock-recovery option. Record only with permission."
+        }
+      ]
+    },
+    {
+      "id": "dev-sjgam-m27-rk3188",
+      "name": "SJGAM M27 handheld (RK3188, Android 4.4)",
+      "maker": "SJGAM",
+      "model": "M27",
+      "revision": "kernel 3.0.36+ #1857",
+      "sector": "G",
+      "soc": "Rockchip RK3188 (4x A9, Mali-400)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB",
+        "microSD"
+      ],
+      "bootloader": "root via adb + /system file",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "Linux Retro Gaming Console (boot-to-menu, Mali-400 3D without Android)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Cheap Android-4.4 clone handheld turned into a Linux emulation console; scripts refuse other kernels."
+        }
+      ]
+    },
+    {
+      "id": "dev-xyz-davincijr-1-0",
+      "name": "XYZprinting da Vinci Jr. 1.0 / 1.0 Pro 3D printer",
+      "maker": "XYZprinting",
+      "model": "da Vinci Jr. 1.0",
+      "revision": "1.0 and 1.0 Pro",
+      "sector": "G",
+      "soc": "Atmel ATSAM4E8E",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB",
+        "SAM-BA (TP88/TP89)"
+      ],
+      "bootloader": "SAM-BA via shorting two test pads; BOSSA",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "Davinci+ (Marlin G-code, no NFC filament whitelist)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Vendor exited 3D printing in 2023; schools are dumping these. Unplug toolhead before SAM-BA (heater runs uncontrolled)."
+        }
+      ]
+    },
+    {
+      "id": "dev-gigabyte-mo27q28g",
+      "name": "Gigabyte MO27Q28G QD-OLED monitor",
+      "maker": "Gigabyte",
+      "model": "MO27Q28G",
+      "revision": "F06 (not MO27Q28GR)",
+      "sector": "G",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB (firmware update)",
+      "interfaces": [
+        "USB",
+        "HDMI",
+        "DP"
+      ],
+      "bootloader": "vendor USB updater",
+      "secure_boot": "none observed",
+      "alt_firmware": [
+        "F06 one-byte patch: Static Control (ASBL) can be turned off"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "One-byte change developed with Claude Opus 5.5; one monitor tested. Burn-in risk rises with Static Control off."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-tizen-smarttv-2021-2026",
+      "name": "Samsung Tizen smart TVs (Tizen 6-10, 2021-2026) and Smart Monitors",
+      "maker": "Samsung",
+      "model": "various (Q60B, Q70B, QN90B, S90C, DUE77, QE65S85F ...)",
+      "revision": "firmware-specific",
+      "sector": "A",
+      "soc": "various Samsung TV SoCs",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet, Bluetooth",
+      "interfaces": [
+        "USB",
+        "HDMI"
+      ],
+      "bootloader": "no unlock; runtime root via TV-local SDB (Tizen 6-9) or vddebugmenu (Tizen 10)",
+      "secure_boot": "firmware updates remove root",
+      "alt_firmware": [
+        "Vetro 0.7.9 (launcher, debloater, remapper, ad/telemetry blocking)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Per-model compatibility table: works on many 1720.7/2130/2220 firmwares and four Tizen 10 2103.1 sets; fails on many 1722.1/1740.x. UA55DUE77AKLXL (Asia model) reported working."
+        }
+      ]
+    },
+    {
+      "id": "dev-sony-psp-3000",
+      "name": "Sony PSP-3000",
+      "maker": "Sony",
+      "model": "PSP-3000",
+      "revision": "6.61 + ARK-4",
+      "sector": "G",
+      "soc": "Allegro (MIPS R4000)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi b",
+      "interfaces": [
+        "USB",
+        "Memory Stick"
+      ],
+      "bootloader": "ARK-4 CFW on 6.61",
+      "secure_boot": "none relevant",
+      "alt_firmware": [
+        "ARK-4",
+        "Capsule home screen",
+        "Briarwatch"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "high",
+      "status": "new",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "PSP CFW is long proven; new is Claude-built apps (home screen, Claude client via relay, PSP Flix)."
+        }
+      ]
     }
   ],
   "projects": [
@@ -18279,8 +19096,8 @@
       "name": "LeRobot",
       "url": "https://github.com/huggingface/lerobot",
       "devices": [],
-      "stars": 29053,
-      "last_commit": "2026-11-23",
+      "stars": 29712,
+      "last_commit": "2026-12-26",
       "archived": false,
       "momentum": "rising",
       "works": "Production framework; v0.6.0 2026-07-07",
@@ -18288,11 +19105,15 @@
       "score": 6,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-11-19",
           "text": "SO-ARM100 repo 8,172 stars, pushed 2026-10-06."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Re-verified: 29,712 stars, pushed 2026-12-26, not archived."
         }
       ]
     },
@@ -20271,20 +21092,24 @@
         "dev-google-nest-learning-thermostat-3gen",
         "dev-google-nest-learning-thermostat-2gen"
       ],
-      "stars": 1,
-      "last_commit": "2026-11-22",
+      "stars": 2,
+      "last_commit": "2026-12-19",
       "archived": false,
-      "momentum": "rising",
+      "momentum": "steady",
       "works": "Boots stock Nest firmware from NAND dump in QEMU; MCP server for agents",
       "ai_assisted": true,
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-26. Agent-ready device emulator."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Re-verified: 2 stars, last push 2026-12-19; quiet."
         }
       ]
     },
@@ -20296,8 +21121,8 @@
         "dev-google-nest-learning-thermostat-3gen",
         "dev-google-nest-learning-thermostat-2gen"
       ],
-      "stars": 2,
-      "last_commit": "2026-11-23",
+      "stars": 13,
+      "last_commit": "2026-12-23",
       "archived": false,
       "momentum": "rising",
       "works": "Nest schedules as HA calendars",
@@ -20305,11 +21130,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-22."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Re-verified: stars 2 -> 13, pushed 2026-12-23."
         }
       ]
     },
@@ -31789,11 +32618,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-12-20",
           "text": "README says UI slightly improved with AI. No licence."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Forked/mirrored as adenine-root/tiramisu (3 forks) and used as base by Raynox; cleanup tools (tiramisu-remover, legitify) appeared 2026-12-23/27."
         }
       ]
     },
@@ -35018,7 +35851,7 @@
       "devices": [
         "dev-sony-ps5"
       ],
-      "stars": 1113,
+      "stars": 1311,
       "last_commit": "2026-12-25",
       "archived": false,
       "momentum": "rising",
@@ -35027,11 +35860,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-27",
       "notes": [
         {
           "date": "2026-12-26",
           "text": "Created 2026-12-19; 14.40 and 14.42 added 2026-12-24; credits GLM 5.3 and a Claude subscription."
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Stars 1113 -> 1311 (2026-12-27); still pushed 2026-12-25."
         }
       ]
     },
@@ -35058,6 +35895,727 @@
         {
           "date": "2026-12-26",
           "text": "105 commits since 2026-11-19, GPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wayne-u-z52-fxcore",
+      "name": "z52-fxcore",
+      "url": "https://github.com/Wayne-u/z52-fxcore",
+      "devices": [
+        "dev-nikon-z5ii-c120"
+      ],
+      "stars": 30,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "FXCore loader + SD patch; 11 modules; real-camera passes listed",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Created 2026-12-24, 21 commits, no licence file; ships AGENTS.md. No Nikon firmware or keys included."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hearts-ace-sony-a7r5-custom-firmware",
+      "name": "sony-a7r5-custom-firmware",
+      "url": "https://github.com/Hearts-Ace/sony-a7r5-custom-firmware",
+      "devices": [
+        "dev-sony-ilce7rm5-a7rv"
+      ],
+      "stars": 154,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "rising",
+      "works": "A7R V custom firmware baseline 4.80 (upstream of several forks)",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Created 2026-10-17; licence NOASSERTION."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-arakiw-sony-a7r5-custom-firmware",
+      "name": "sony-a7r5-custom-firmware",
+      "url": "https://github.com/ArakiW/sony-a7r5-custom-firmware",
+      "devices": [
+        "dev-sony-ilce7rm5-a7rv"
+      ],
+      "stars": 15,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Ver 4.39 'Pro Computational Suite': in-camera Ultra HDR, focus stacking, 240 MP pixel-shift merge, 1/25600 e-shutter, third-party lens filter removed",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Fork of Hearts-Ace 4.80; README lists failed attempts (open gate removed in 4.25 after crashes; true 1/32000 measured as ~1/26000). Ships an AI auto-deploy prompt for Claude Code/Cursor."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-classiclantern-classic-lantern-d700",
+      "name": "classic-lantern-d700",
+      "url": "https://github.com/ClassicLantern/classic-lantern-d700",
+      "devices": [
+        "dev-nikon-d700-a104b103"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Focus peaking + card apps; one camera tested",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "GPL-3.0; built on nikon-firmware-tools; sibling repos for D600 (C1.04) and D3300 (1.02) created 2026-12-21/23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-classiclantern-classic-lantern-d600",
+      "name": "classic-lantern-d600",
+      "url": "https://github.com/ClassicLantern/classic-lantern-d600",
+      "devices": [
+        "dev-nikon-d700-a104b103"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Same loader/app model for Nikon D600 C1.04",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Listed here against the D700 entry because no D600 device entry exists yet."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-classiclantern-classic-lantern-d3300",
+      "name": "classic-lantern-d3300",
+      "url": "https://github.com/ClassicLantern/classic-lantern-d3300",
+      "devices": [
+        "dev-nikon-d700-a104b103"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Same loader/app model for Nikon D3300 1.02",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Listed against the D700 entry because no D3300 device entry exists yet."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ierlu888-wq-x100t-custom",
+      "name": "X100T-Custom",
+      "url": "https://github.com/ierlu888-wq/X100T-Custom",
+      "devices": [
+        "dev-fujifilm-x100t-111"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SD-boot extension v1.0.3; real-camera verified by author",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "GPL-2.0; source zip with Unicorn tests."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-xiakk0430-nxmini-custom-fw",
+      "name": "nxmini-custom-fw",
+      "url": "https://github.com/XiaKK0430/nxmini-custom-fw",
+      "devices": [
+        "dev-samsung-nxmini-pr2"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "v1.13 beta modified firmware",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Single commit."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andrewcis-tragaluz",
+      "name": "tragaluz",
+      "url": "https://github.com/AndrewCis/tragaluz",
+      "devices": [
+        "dev-sony-zve1-202"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "3:2 open gate on ZV-E1 2.02; RAM mode on 2 cameras, permanent mode once",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "GPL-3.0; Windows installer; translations by AI, no Claude trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-celegans12-zv1-unchained",
+      "name": "zv1-unchained",
+      "url": "https://github.com/Celegans12/zv1-unchained",
+      "devices": [
+        "dev-sony-zv1-201"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Read-only RE of ZV-1 2.01; nothing written to camera",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "45 reports; reconstructed SA co-processor ISA and decompiled H8S lens MCU."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-webnovel-web-revivee300",
+      "name": "REVIVEE300",
+      "url": "https://github.com/webnovel-web/REVIVEE300",
+      "devices": [
+        "dev-olympus-e300-v15"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "In-camera RAW development queue on E-300 v1.5",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "GPL-3.0; offline browser patcher."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andrearicci93-vetro",
+      "name": "vetro",
+      "url": "https://github.com/andrearicci93/vetro",
+      "devices": [
+        "dev-samsung-tizen-smarttv-2021-2026",
+        "dev-samsung-freestyle-1gen-splsp3b"
+      ],
+      "stars": 711,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "On-TV launcher, debloater, remapper; root on many Tizen 6-10 firmwares",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Created 2026-10-11; 567 of 774 commits carry Claude co-author trailers, yet README says Claude's safeguards stop it on the root steps and suggests Codex/Gemini CLI for install. Root path from chris-ritsen/samsung-tv-root. Release 0.7.9 on 2026-12-23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jackpott-tech-samsung-freestyle-vetro",
+      "name": "samsung-freestyle-vetro",
+      "url": "https://github.com/jackpott-tech/samsung-freestyle-vetro",
+      "devices": [
+        "dev-samsung-freestyle-1gen-splsp3b"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Guide: Vetro + persistent root on Freestyle fw 1722",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Part of a four-guide series (TizenTube, Tailscale+Jellyfin, CleanFrame)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-stairsscareme-hy320f-root",
+      "name": "hy320f-root",
+      "url": "https://github.com/StairsScareMe/hy320f-root",
+      "devices": [
+        "dev-magcubic-hy320f-h726"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Magisk root + boot launcher on H726; brick recovery documented",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "No firmware image shared."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bps2414-othervisor",
+      "name": "othervisor",
+      "url": "https://github.com/bps2414/othervisor",
+      "devices": [
+        "dev-sony-ps5",
+        "dev-meta-quest2"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PS VR2 games streamed from homebrew PS5 (13.60) to Quest 2; RE Village tutorial and Horizon CotM start played",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "GPL-3.0; fake PS VR2 system libraries + PS5 hardware encoder. One console, one headset, three games."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steklorez-hellmet",
+      "name": "Hellmet",
+      "url": "https://github.com/Steklorez/Hellmet",
+      "devices": [
+        "dev-samsung-gearvr-smr324"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Gear VR driver + VR shell on non-Samsung Android 8.1+; v0.13.1",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "23 of 25 commits Claude co-authored. No licence file. 0.12 had an over-broad auto-'Allow' permission bug, fixed in 0.13."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-misavv-bingsuquest3sroot",
+      "name": "BingsuQuest3sRoot",
+      "url": "https://github.com/misavv/BingsuQuest3sRoot",
+      "devices": [
+        "dev-meta-quest3-eureka"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "dead",
+      "works": "Quest 3S runtime root; patched on newest kernel (25 Dec 2026)",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Port of Bingsu-Quest-3-Root; non-persistent."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dsrbrs-raynox",
+      "name": "Raynox",
+      "url": "https://github.com/Dsrbrs/Raynox",
+      "devices": [
+        "dev-meta-quest3-eureka",
+        "dev-meta-quest2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Quest 2/3/3S kernel root; README says discontinued, no reliable CVE",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Based on justbytee/tiramisu."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bartek-w-mpk-mini-play-mk3-bw-fw",
+      "name": "mpk-mini-play-mk3-bw-fw",
+      "url": "https://github.com/bartek-w/mpk-mini-play-mk3-bw-fw",
+      "devices": [
+        "dev-akai-mpkminiplay-mk3-at32"
+      ],
+      "stars": 9,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "BW v00.31 looper/metronome firmware; demo video",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "AGENTS.md for agent-driven flashing."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jonnosan-virtualizer-303",
+      "name": "virtualizer-303",
+      "url": "https://github.com/jonnosan/virtualizer-303",
+      "devices": [
+        "dev-behringer-dsp1000p"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "New 8051 + TMS57002 firmware; demo video",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "All 12 commits Claude co-authored. MIT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-samyost-stemless",
+      "name": "stemless",
+      "url": "https://github.com/samyost/stemless",
+      "devices": [
+        "dev-te-sp1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Synth firmware + browser flasher; one real-device tester",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "MIT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-byrilo-re-nano",
+      "name": "re-nano",
+      "url": "https://github.com/byrilo/re-nano",
+      "devices": [
+        "dev-fiio-snowsky-echonano"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Re:Nano 1.4.0 patcher on FiiO 3.0.0",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "211 commits since 2026-10-06; MIT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-k5hdm-opend74",
+      "name": "OpenD74",
+      "url": "https://github.com/K5HDM/OpenD74",
+      "devices": [
+        "dev-kenwood-thd74a"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v1.02 patch + Windows Studio",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "GPL-2.0; created 2026-12-24."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-masierorick-linux-retro-gaming-console-m27-sjgam",
+      "name": "linux-retro-gaming-console-m27-sjgam",
+      "url": "https://github.com/masierorick/linux-retro-gaming-console-m27-sjgam",
+      "devices": [
+        "dev-sjgam-m27-rk3188"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Boot-to-menu Linux emulation on SJGAM M27",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Italian/English docs."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mog-moder-davinci-plus",
+      "name": "Davinci-Plus",
+      "url": "https://github.com/Mog-Moder/Davinci-Plus",
+      "devices": [
+        "dev-xyz-davincijr-1-0"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Marlin-style alt firmware, no NFC filament lock",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "AGPL-3.0; author revived 3 school-discarded printers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jotafauzanh-mo27q28g-cfw06-static-control-enabler",
+      "name": "mo27q28g_cfw06_static_control_enabler",
+      "url": "https://github.com/jotafauzanh/mo27q28g_cfw06_static_control_enabler",
+      "devices": [
+        "dev-gigabyte-mo27q28g"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "One-byte F06 patch",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "6 of 8 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sammyj3000-psp-claude-code",
+      "name": "psp-claude-code",
+      "url": "https://github.com/SammyJ3000/psp-claude-code",
+      "devices": [
+        "dev-sony-psp-3000"
+      ],
+      "stars": 25,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "PSP apps built with Claude Code (home screen, game, Claude client, Doom w/ phone map)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Video-linked hobby dump; Mac relay runs Claude Code over plain HTTP on LAN (security caveat in README)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-reso72-kstuff-1440",
+      "name": "kstuff-1440",
+      "url": "https://github.com/ReSo72/kstuff-1440",
+      "devices": [
+        "dev-sony-ps5"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "kstuff on retail 14.40: FPKG install/launch, FSELF, trophies verified",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "All 9 commits Claude co-authored. Built from Fenix46/kstuff-ng-14.23 (ElKerninoStuff 0.1.3)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-darkatek7-ps5-blu-point-autoloader",
+      "name": "ps5-blu-point-autoloader",
+      "url": "https://github.com/Darkatek7/ps5-blu-point-autoloader",
+      "devices": [
+        "dev-sony-ps5"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Boot-to-jailbreak via DHCPv6 blu-point pre-auth RCE -> Relapse; 13.00 hardware-verified, 2.00-13.60 offline",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "Needs Linux host on same L2 segment with router DHCPv6 off; 14.42+ patched."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-michaelborges21-epson-v39ii",
+      "name": "epson-v39ii",
+      "url": "https://github.com/michaelborges21/epson-v39ii",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Rust driver + GUI + OCR for Epson Perfection V39 II on Linux",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "notes": [
+        {
+          "date": "2026-12-27",
+          "text": "42 of 71 commits Claude co-authored."
         }
       ]
     }
