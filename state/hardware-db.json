@@ -1557,7 +1557,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-11-23",
@@ -1566,6 +1566,10 @@
         {
           "date": "2026-12-18",
           "text": "Re-verified via linked projects (TECHO5 active, v1.6.82; photo-frame-dashboard quiet since 2026-11-16)."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "skylight-local (54 stars) self-hosts the Skylight frame API from captured traffic; needs user-patched APK."
         }
       ]
     },
@@ -9397,7 +9401,8 @@
       "bootloader": "not documented in repo",
       "secure_boot": "AVB (repo ships no vbmeta builds)",
       "alt_firmware": [
-        "android_device_jio_franklin (LineageOS 18.1 TV)"
+        "android_device_jio_franklin (LineageOS 18.1 TV)",
+        "Franklin OS r20 (AOSP 17 TV)"
       ],
       "power": "12 V",
       "evidence": "experimental",
@@ -9411,7 +9416,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-12-09",
@@ -9420,6 +9425,10 @@
         {
           "date": "2026-12-21",
           "text": "See new dev-jio-jhsc200-franklin: NENGTI/jiostb-rooted adds a stock-firmware 1-click bootloader-unlock + Magisk v31.1 root route for 'franklin' (JHSC200/JHSD200), distinct from the LineageOS 18.1 build tracked here."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "2026-12-25 JIOSTB-Android-17-Ported installer for Franklin OS r20 (AOSP 17 TV) with TWRP backup and auto-rollback; r20 daily on one C200, D200 tested once by ROM author; installer only simulated."
         }
       ]
     },
@@ -14935,7 +14944,8 @@
       "secure_boot": "bypassed by route (vbmeta backed up, boot re-signed with Magisk)",
       "alt_firmware": [
         "Rooted JioOS + Magisk v31.1",
-        "LineageOS 18.1 TV (separate project)"
+        "LineageOS 18.1 TV (separate project)",
+        "Franklin OS r20 (AOSP 17 TV)"
       ],
       "power": "mains adapter",
       "evidence": "proven",
@@ -14949,11 +14959,15 @@
       "confidence": "medium",
       "status": "recommended",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-12-21",
           "text": "NEW ROOT ROUTE: NENGTI/jiostb-rooted (2026-12-14) does 1-click bootloader-unlock + full stock backup (boot/env/dtbo/vbmeta/bootloader, SHA-256) + Magisk v31.1 on 'franklin'. Verified on JHSC200 11.4.5/20261104 and JHSD200 11.3.46/20260917. Needs Network ADB first via TR-069 Stage 1 tools (adityaraj3136/stb-enhance, ilikechocopies/sideload-jiostb). Model/device guard refuses non-franklin. Earlier DB entry (dev-jio-jhsd200-franklin) had only LineageOS; this adds a stock-firmware root path. Huge India relevance (bundled with JioFiber). India price not checked (OLX/marketplaces proxy-blocked)."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "2026-12-25 JIOSTB-Android-17-Ported installer for Franklin OS r20 (AOSP 17 TV) with TWRP backup and auto-rollback; r20 daily on one C200, D200 tested once by ROM author; installer only simulated."
         }
       ]
     },
@@ -18567,7 +18581,8 @@
       "bootloader": "no unlock; runtime root via TV-local SDB (Tizen 6-9) or vddebugmenu (Tizen 10)",
       "secure_boot": "firmware updates remove root",
       "alt_firmware": [
-        "Vetro 0.7.9 (launcher, debloater, remapper, ad/telemetry blocking)"
+        "Vetro 0.7.9 (launcher, debloater, remapper, ad/telemetry blocking)",
+        "TizenForge (Android apps via shared runtime, no root)"
       ],
       "power": "",
       "evidence": "experimental",
@@ -18581,11 +18596,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-12-27",
           "text": "Per-model compatibility table: works on many 1720.7/2130/2220 firmwares and four Tizen 10 2103.1 sets; fails on many 1722.1/1740.x. UA55DUE77AKLXL (Asia model) reported working."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "TizenForge CLI (69 stars) installs Android APKs over developer SDB, tested on S90C; separate no-root Home-button launcher on 2020 TU7103 notes Tizen developer CA valid until 2027-01-01 (unverified consequence)."
         }
       ]
     },
@@ -18628,6 +18647,714 @@
         {
           "date": "2026-12-27",
           "text": "PSP CFW is long proven; new is Claude-built apps (home screen, Claude client via relay, PSP Flix)."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-kindle-basic-8gen-kt3",
+      "name": "Amazon Kindle Basic (8th gen, KT3, heisenberg)",
+      "maker": "Amazon",
+      "model": "KT3",
+      "revision": "firmware 5.16.2.1.1, jailbroken",
+      "sector": "A",
+      "soc": "NXP i.MX6 SoloLite class (mxc_epdc_drm)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi BCM43430, Bluetooth",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "stock; new kernel started from RAM by a module in the Amazon kernel (eMMC boot area untouched)",
+      "secure_boot": "jailbreak needed",
+      "alt_firmware": "CYBERDECK OS (mainline 7.3.1 + Alpine 3.25, X11 e-ink shell)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "cyberdeck-os: e-ink, touch, Wi-Fi, BT A2DP, SSH, Tailscale working on one KT3; watchdog returns to Amazon kernel. Full build.sh/installer not run end to end."
+        }
+      ]
+    },
+    {
+      "id": "dev-mibro-air-xpaw001",
+      "name": "Mibro Air smartwatch (XPAW001)",
+      "maker": "Mibro (Xiaomi ecosystem)",
+      "model": "XPAW001",
+      "revision": "",
+      "sector": "A",
+      "soc": "HS6621AG (Cortex-M4F)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWD pads"
+      ],
+      "bootloader": "vendor boot code runs ~0.6 s, then custom starter",
+      "secure_boot": "none on SWD (J-Link reads/writes)",
+      "alt_firmware": "Mibro_Air_firmware (from-scratch C watch OS)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Full replacement firmware written with Claude (7/7 commits co-authored). Needs case opening + J-Link + 3 wires. One watch tested. Vendor init code still used for first 0.6 s."
+        }
+      ]
+    },
+    {
+      "id": "dev-misirun-c17-nrf52840",
+      "name": "MISIRUN C17 smartwatch (Kospet Magic3 relative)",
+      "maker": "MISIRUN",
+      "model": "C17",
+      "revision": "",
+      "sector": "A",
+      "soc": "Nordic nRF52840",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "BLE DFU"
+      ],
+      "bootloader": "fanoush Magic3 bootloader replaces stock (risky step)",
+      "secure_boot": "none",
+      "alt_firmware": "PebbleOS (c17-watch-port), Espruino",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "PebbleOS runs with official Pebble app, colour watchfaces, notifications; installed over Bluetooth with DaFlasher, no case opening. No way back; one watch tested; ~1 day+ battery after v36 fix. Same-name watches may differ inside."
+        }
+      ]
+    },
+    {
+      "id": "dev-apple-ipod-classic-6g-7g",
+      "name": "Apple iPod classic (6G/6.5G/7G, 2007-2012)",
+      "maker": "Apple",
+      "model": "iPod classic",
+      "revision": "OSOS 1.1.2 / 2.0.4 / 2.0.5",
+      "sector": "A",
+      "soc": "Samsung S5L8702 class",
+      "ram": "",
+      "storage": "HDD (often swapped for flash)",
+      "connectivity": "none (BT added by mod)",
+      "interfaces": [
+        "30-pin dock UART",
+        "I2S"
+      ],
+      "bootloader": "freeboot patched ONB accepts plaintext OSOS",
+      "secure_boot": "bypassed by freeboot",
+      "alt_firmware": "Bluewheel (patched Apple firmware + plugins), WheelHouse installer, Rockbox",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Bluewheel adds Bluetooth audio (soldered Feasycom FSC-BT1036 on dock UART/I2S), USB DAC mode, FLAC/Opus/Vorbis to Apple's own firmware. 105/120 commits Claude co-authored. Repo history since 2026-11-08; public repo created 2026-12-25."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echoshow8-crown-1gen",
+      "name": "Amazon Echo Show 8 (1st gen, 2019, crown, C7H6N3)",
+      "maker": "Amazon",
+      "model": "C7H6N3",
+      "revision": "crown",
+      "sector": "A",
+      "soc": "MediaTek MT8163 class",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "unlockable (Rortiz2 XDA guide) then TWRP",
+      "secure_boot": "bypassed via unlock",
+      "alt_firmware": "TECHO5 on Linux 6.18 (v1.6.90), UnCrowned OS 15 (LineageOS 22.2)",
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 8,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "2026-12-27 TECHO5 v1.6.90 ships optional Linux 6.18 for crown; 2026-12-24 UnCrowned OS 15 Beta 2 (LineageOS 22.2, SELinux enforcing). Open issues: camera needs longer MIPI settle (#1303); audio underrun fixed (#1240). Buy by label: C7H6N3=1st gen."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echoshow5-checkers-1gen",
+      "name": "Amazon Echo Show 5 (1st gen, 2019, checkers, H23K37)",
+      "maker": "Amazon",
+      "model": "H23K37",
+      "revision": "checkers",
+      "sector": "A",
+      "soc": "MediaTek MT8163 class",
+      "ram": "1 GB",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "unlockable (community)",
+      "secure_boot": "bypassed",
+      "alt_firmware": "TECHO5 (optional Linux 6.18), echo-show-debian (Debian 13 on 4.9.337 kernel), LineageOS",
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "2026-12-25 Debian 13 (systemd, apt, ssh) runs on a real unit (echo-show-debian v0.1, half Claude co-authored). TECHO5 lists it 'in daily use'. den4ikmega posts a 45 Hz workaround for screen shifts on KD_INX panels."
+        }
+      ]
+    },
+    {
+      "id": "dev-amazon-echopop-churro-1gen",
+      "name": "Amazon Echo Pop (1st gen, 2023, churro, C2H4R9)",
+      "maker": "Amazon",
+      "model": "C2H4R9",
+      "revision": "churro",
+      "sector": "A",
+      "soc": "MediaTek (per techo5-dot)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "exploit-based; Fire OS stays on device",
+      "secure_boot": "partial; some updated units cannot be installed yet",
+      "alt_firmware": "techo5-dot (HA voice satellite)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "techo5-dot: 'working on a few units'; every Pop had the same Wi-Fi MAC until fixed 2026-12-26 (#197); BL2 fallback to locked fastboot fixed 2026-12-19 (#141)."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-xiaoaispeakerpro-lx06",
+      "name": "Xiaomi XiaoAi Speaker Pro (LX06)",
+      "maker": "Xiaomi",
+      "model": "LX06",
+      "revision": "",
+      "sector": "A",
+      "soc": "Amlogic A113X",
+      "ram": "",
+      "storage": "NAND",
+      "connectivity": "Wi-Fi/BT RTL8821CS",
+      "interfaces": [
+        "USB (fastboot/BootROM)",
+        "6-mic array",
+        "IR"
+      ],
+      "bootloader": "BootROM USB recovery; mainline U-Boot built by OpenLX06",
+      "secure_boot": "not stated",
+      "alt_firmware": "OpenLX06 (mainline U-Boot + Linux, Buildroot, A/B updates)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "OpenLX06 published 2026-12-27 as a single commit; needs own NAND dump to extract vendor blobs. No independent install reports. China-market speaker."
+        }
+      ]
+    },
+    {
+      "id": "dev-onyx-boox-maxlumi2",
+      "name": "Onyx Boox Max Lumi 2 (13.3in e-ink)",
+      "maker": "Onyx",
+      "model": "Max Lumi 2",
+      "revision": "firmware 4.2",
+      "sector": "A",
+      "soc": "Qualcomm SDM662 class",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C",
+        "HDMI"
+      ],
+      "bootloader": "boots a temporary image once; stock stays",
+      "secure_boot": "not stated",
+      "alt_firmware": "boox-aosp (AOSP 11 with rebuilt e-ink SurfaceFlinger half, front light, pen)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "boox-aosp: plain AOSP 11 on one tablet, 15/15 commits Claude co-authored; no prebuilt images (needs file from own tablet)."
+        }
+      ]
+    },
+    {
+      "id": "dev-onyx-boox-maxlumi-1gen",
+      "name": "Onyx Boox Max Lumi (1st gen)",
+      "maker": "Onyx",
+      "model": "Max Lumi",
+      "revision": "stock Android 10 / V3.5",
+      "sector": "A",
+      "soc": "Qualcomm SDM636",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C",
+        "HDMI-in"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": "boox-maxlumi-port (Max Lumi 2 system ported)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Port of newer Max Lumi 2 firmware with HDMI-in monitor fix, fingerprint fix, bypass charging; built with LLM harness 'agy'. 2 commits, no install reports."
+        }
+      ]
+    },
+    {
+      "id": "dev-euphro-wf133-rk3126",
+      "name": "Euphro WF133 / Uhale Wi-Fi photo frame (13.3in)",
+      "maker": "Euphro",
+      "model": "WF133",
+      "revision": "Android 6.0.1",
+      "sector": "A",
+      "soc": "Rockchip RK3126",
+      "ram": "1 GB",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "ADB",
+      "secure_boot": "n/a",
+      "alt_firmware": "Immich display (PhotoFrame project), Fully Kiosk (old build)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Stock app replaced, third-party firmware updater disabled; offline cache of Immich album. One frame tested."
+        }
+      ]
+    },
+    {
+      "id": "dev-metalio-eink4plus",
+      "name": "Metalio E-Ink 4 Plus",
+      "maker": "Metalio",
+      "model": "E-Ink 4 Plus",
+      "revision": "",
+      "sector": "A",
+      "soc": "Espressif ESP32-S31",
+      "ram": "",
+      "storage": "microSD",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "open (ESP-IDF flashing)",
+      "secure_boot": "not stated",
+      "alt_firmware": "Distraction (obra)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "375 commits in 4 days by obra; reader, newspaper and AI-session client over Tailscale. Also experimental ports for EEGO A4 and Xteink X4."
+        }
+      ]
+    },
+    {
+      "id": "dev-lenovo-legion-y700-gen1-tb9707f",
+      "name": "Lenovo Legion Y700 Gen1 (TB-9707F)",
+      "maker": "Lenovo",
+      "model": "TB-9707F",
+      "revision": "",
+      "sector": "A",
+      "soc": "Qualcomm Snapdragon 870",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "unlockable",
+      "secure_boot": "",
+      "alt_firmware": "Linux 7.3.10 + Ubuntu 26.04 (kernel-Y700-g1)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "635 commits since 2026-12-22; suspend/resume black-screen (A type) still unsolved; striping fixed."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-redmipad-yunluo",
+      "name": "Xiaomi Redmi Pad (yunluo)",
+      "maker": "Xiaomi",
+      "model": "Redmi Pad",
+      "revision": "4/6 GB, 3 panels",
+      "sector": "A",
+      "soc": "MediaTek Helio G99 (MT8781/MT6789)",
+      "ram": "4-6 GB",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "unlockable (wipes data)",
+      "secure_boot": "",
+      "alt_firmware": "Linux 7.4 + LineageOS 24 on mainline kernel",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Mainline 7.4 with Android 17 on top, one device; asks for help upstreaming open Wi-Fi/BT drivers. Widely sold in India."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-g22-watch-ab5610b",
+      "name": "Generic G22 smartwatch (Bluetrum AB5610B)",
+      "maker": "generic",
+      "model": "G22",
+      "revision": "",
+      "sector": "A",
+      "soc": "Bluetrum AB5610B (32-bit RISC-V)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BT",
+      "interfaces": [
+        "debug pin UART"
+      ],
+      "bootloader": "BootROM downloader via bluetrum-tools",
+      "secure_boot": "unknown",
+      "alt_firmware": "none yet",
+      "power": "",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "RE just started: firmware dump in progress via single-pin UART. Bluetrum chips are in many very cheap watches."
+        }
+      ]
+    },
+    {
+      "id": "dev-tcl-linux-tv-l32s4600",
+      "name": "TCL Linux smart TVs (L32S4600 and siblings)",
+      "maker": "TCL",
+      "model": "L32S4600",
+      "revision": "Linux (non-Android) TCL OS",
+      "sector": "A",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": "tcl-launcher (Rust replacement home menu)",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Replacement launcher, 79/79 commits Claude co-authored, tested on one TV."
+        }
+      ]
+    },
+    {
+      "id": "dev-lg-webos-tv-rooted-2019-2026",
+      "name": "LG webOS TVs (webOS 4.10-26, rooted)",
+      "maker": "LG",
+      "model": "C/B/G/BX/NANO series",
+      "revision": "webOS 4.10 to 26 (11.x)",
+      "sector": "A",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Ethernet",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "root via community exploits (RootMyTV lineage)",
+      "secure_boot": "n/a",
+      "alt_firmware": "webOS Quick Menu, Homebrew Channel, browser-webos, NetBird client",
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "webos-quick-menu (71 stars, 105/114 commits Claude) reports C6/B6/C5/C2/G5/B2/C1/BX/B9 working; open user reports: 55NANO796PC slow (#23)."
+        }
+      ]
+    },
+    {
+      "id": "dev-oneplus-nord2t-mt6893",
+      "name": "OnePlus Nord 2T",
+      "maker": "OnePlus",
+      "model": "Nord 2T",
+      "revision": "",
+      "sector": "A",
+      "soc": "MediaTek Dimensity 1300 (MT6893)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BT, LTE/5G",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "unlockable",
+      "secure_boot": "",
+      "alt_firmware": "Fedora + GNOME on mainline-based Linux 7.3",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "martinako/linux-oneplus-nord-2t, 5 commits (2 Claude). Popular India model."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-galaxytaba7lite-smt225n",
+      "name": "Samsung Galaxy Tab A7 Lite LTE (SM-T225N)",
+      "maker": "Samsung",
+      "model": "SM-T225N",
+      "revision": "",
+      "sector": "A",
+      "soc": "MediaTek Helio P22T",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, LTE",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "OEM unlock",
+      "secure_boot": "",
+      "alt_firmware": "postmarketOS with light touch UI",
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "sm-t225n-linux: 50/50 commits Claude co-authored."
         }
       ]
     }
@@ -20522,8 +21249,8 @@
         "dev-amazon-echoshow8-athena-2gen",
         "dev-skylight-calendar15-150cal"
       ],
-      "stars": 1191,
-      "last_commit": "2026-12-18",
+      "stars": 2377,
+      "last_commit": "2026-12-28",
       "archived": false,
       "momentum": "rising",
       "works": "Alpine Linux HA voice satellite firmware for unlocked Echos",
@@ -20531,7 +21258,7 @@
       "score": 9,
       "confidence": "high",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-11-23",
@@ -20544,6 +21271,10 @@
         {
           "date": "2026-12-18",
           "text": "release v1.6.82 2026-12-17; 259 commits since 2026-12-13 (IPv6-only network support); 206 forks."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "1191->2377 stars in 10 days; ~1,000 commits since 2026-12-18; v1.6.90 (2026-12-27) ships optional Linux 6.18 for Echo Show 8 1st gen (crown); Echo 4th gen gets BT, jack and Zigbee/Thread radio (v1.6.89)."
         }
       ]
     },
@@ -20576,8 +21307,8 @@
       "name": "TECHO5 Dot",
       "url": "https://github.com/HuskerMinion/techo5-dot",
       "devices": [],
-      "stars": 398,
-      "last_commit": "2026-12-17",
+      "stars": 701,
+      "last_commit": "2026-12-28",
       "archived": false,
       "momentum": "rising",
       "works": "Echo Dot 2nd/3rd gen, Echo 2nd gen, Echo Input as HA satellites",
@@ -20585,7 +21316,7 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-11-23",
@@ -20594,6 +21325,10 @@
         {
           "date": "2026-12-17",
           "text": "Re-verified: 300->398 stars, last commit 2026-12-17."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "398->701 stars; Echo Pop (churro) working on a few units; shared-MAC bug fixed 2026-12-26."
         }
       ]
     },
@@ -21292,17 +22027,21 @@
       "stars": 0,
       "last_commit": "2026-11-18",
       "archived": false,
-      "momentum": "steady",
+      "momentum": "stalled",
       "works": "Relay/LED/button/recovery AP/OTA verified on one plug",
       "ai_assisted": true,
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-18. AI-written, hardware-verified."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Re-verified: exists, 0 stars, last push 2026-11-18, not archived. No change."
         }
       ]
     },
@@ -21313,8 +22052,8 @@
       "devices": [
         "dev-aciq-midea-tl04-1"
       ],
-      "stars": 6,
-      "last_commit": "2026-11-22",
+      "stars": 9,
+      "last_commit": "2026-12-11",
       "archived": false,
       "momentum": "rising",
       "works": "Local HA control via ADB-installed API",
@@ -21322,11 +22061,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-20."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Re-verified: 6->9 stars, last push 2026-12-11."
         }
       ]
     },
@@ -21337,8 +22080,8 @@
       "devices": [
         "dev-qubo-q400-hph"
       ],
-      "stars": 1,
-      "last_commit": "2026-11-22",
+      "stars": 2,
+      "last_commit": "2026-12-12",
       "archived": false,
       "momentum": "rising",
       "works": "Cloud path tested on Q400; socket untested",
@@ -21346,11 +22089,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-21. Rust CLI + MCP server."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Re-verified: 1->2 stars, last push 2026-12-12."
         }
       ]
     },
@@ -36170,7 +36917,7 @@
         "dev-samsung-tizen-smarttv-2021-2026",
         "dev-samsung-freestyle-1gen-splsp3b"
       ],
-      "stars": 711,
+      "stars": 725,
       "last_commit": "2026-12-25",
       "archived": false,
       "momentum": "rising",
@@ -36179,11 +36926,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-12-27",
-      "last_verified": "2026-12-27",
+      "last_verified": "2026-12-28",
       "notes": [
         {
           "date": "2026-12-27",
           "text": "Created 2026-10-11; 567 of 774 commits carry Claude co-author trailers, yet README says Claude's safeguards stop it on the root steps and suggests Codex/Gemini CLI for install. Root path from chris-ritsen/samsung-tv-root. Release 0.7.9 on 2026-12-23."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "711->725 stars; issues 2026-12-26..28 still show root failing on 1722.1 firmware (e.g. Q70B, #513)."
         }
       ]
     },
@@ -36618,6 +37369,706 @@
           "text": "42 of 71 commits Claude co-authored."
         }
       ]
+    },
+    {
+      "id": "proj-github-locosp-cyberdeck-os",
+      "name": "CYBERDECK OS",
+      "url": "https://github.com/LOCOSP/cyberdeck-os",
+      "devices": [
+        "dev-amazon-kindle-basic-8gen-kt3"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline 7.3.1 + Alpine desktop for Kindle KT3 started from RAM",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "3 commits. One device. Safety: boot-state machine, SAFE_BOOT file, hardware watchdog."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-obra-distraction",
+      "name": "Distraction",
+      "url": "https://github.com/obra/distraction",
+      "devices": [
+        "dev-metalio-eink4plus"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "E-ink firmware (EPUB, newspaper, AI session client) for Metalio E-Ink 4 Plus",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "375 commits 2026-12-23..26; no AI trailers in commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-omermohideen-mibro_air_firmware",
+      "name": "Mibro_Air_firmware",
+      "url": "https://github.com/OmerMohideen/Mibro_Air_firmware",
+      "devices": [
+        "dev-mibro-air-xpaw001"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "From-scratch C OS replacing stock on Mibro Air",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "7/7 commits Claude co-authored. SWD + J-Link. One watch."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nimblerobot-c17-watch-port",
+      "name": "c17-watch-port",
+      "url": "https://github.com/nimblerobot/c17-watch-port",
+      "devices": [
+        "dev-misirun-c17-nrf52840"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "PebbleOS on $15 nRF52840 C17 watch, OTA install",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Most code written with Claude, tested by a person on one watch. Builds on fanoush bootloader and Bangle.js 2 PebbleOS port."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-boinkee-ab5610-g22-smartwatch",
+      "name": "ab5610-g22-smartwatch",
+      "url": "https://github.com/boinkee/ab5610-g22-smartwatch",
+      "devices": [
+        "dev-generic-g22-watch-ab5610b"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "RE notes only; firmware dump pending",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Early stage."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-anthonykour-uncrowned-os",
+      "name": "UnCrowned OS 15",
+      "url": "https://github.com/anthonykour/UnCrowned-OS",
+      "devices": [
+        "dev-amazon-echoshow8-crown-1gen"
+      ],
+      "stars": 6,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "LineageOS 22.2 (Android 15) for Echo Show 8 1st gen",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Beta 2 released 2026-12-24, release-keys signed, SELinux enforcing. Needs unlocked bootloader + TWRP."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-m0s4ik-echo-show-debian",
+      "name": "echo-show-debian",
+      "url": "https://github.com/m0s4ik/echo-show-debian",
+      "devices": [
+        "dev-amazon-echoshow5-checkers-1gen"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debian 13 on Echo Show 5 1st gen",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Running on a real unit since 2026-12-25; v0.1 tested in QEMU only. 5/10 commits Claude. Sister of thinksmart-view-debian."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nengti-jiostb-android-17-ported",
+      "name": "JIOSTB-Android-17-Ported",
+      "url": "https://github.com/NENGTI/JIOSTB-Android-17-Ported",
+      "devices": [
+        "dev-jio-jhsc200-franklin",
+        "dev-jio-jhsd200-franklin"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Installer for Franklin OS r20 (AOSP 17 TV) on Jio STB with backup/rollback",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "r20 runs daily on one C200; installer itself only tested on a simulated box. 2/3 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-massacre80-franklin-os",
+      "name": "Franklin OS",
+      "url": "https://github.com/Massacre80/franklin-os",
+      "devices": [
+        "dev-jio-jhsc200-franklin",
+        "dev-jio-jhsd200-franklin"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-17",
+      "archived": false,
+      "momentum": "rising",
+      "works": "AOSP 17 TV ROM (r20) for Jio STB",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Upstream ROM for the NENGTI installer."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-galangsw27-cleanurstb",
+      "name": "STB Unlock (cleanurstb)",
+      "url": "https://github.com/galangsw27/cleanurstb",
+      "devices": [],
+      "stars": 12,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Enables Developer options/ADB on operator Android TV STBs via existing ADB or a privileged helper app",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "No exploits; ships AGENTS.md for coding-agent driven use. Indonesian operator boxes (Transvision Xstream)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mrpreston28-photoframe",
+      "name": "PhotoFrame (Euphro WF133 + Immich)",
+      "url": "https://github.com/mrpreston28/PhotoFrame",
+      "devices": [
+        "dev-euphro-wf133-rk3126"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Immich slideshow on Android 6 RK3126 photo frame, offline cache",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "8/9 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ttufts-skylight-local",
+      "name": "skylight-local",
+      "url": "https://github.com/ttufts/skylight-local",
+      "devices": [
+        "dev-skylight-calendar15-150cal"
+      ],
+      "stars": 54,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Self-hosted reimplementation of the Skylight frame API (FastAPI + MQTT)",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "3/3 commits Claude. User must supply and patch their own Skylight APK; DNS redirection. Legal/ToS risk."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-luciano-gert-webos-quick-menu",
+      "name": "webOS Quick Menu",
+      "url": "https://github.com/Luciano-Gert/webos-quick-menu",
+      "devices": [
+        "dev-lg-webos-tv-rooted-2019-2026"
+      ],
+      "stars": 71,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Fast replacement quick menu for rooted LG TVs",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "105/114 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jeeesuuus-lumasync-hue-tcl-tv",
+      "name": "LumaSync TV",
+      "url": "https://github.com/Jeeesuuus/lumasync-hue-tcl-tv",
+      "devices": [],
+      "stars": 50,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "rising",
+      "works": "On-TV Hue ambient sync on rooted TCL Android TV 14 (55C745), works with DRM apps",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Tested on TCL 55C745 only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dypras666-azzurapanel",
+      "name": "AzzuraPanel",
+      "url": "https://github.com/dypras666/azzurapanel",
+      "devices": [],
+      "stars": 35,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "arm64 server panel for old TV boxes running Armbian",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "174 commits in 5 days."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-d3vil-st-ipod-classic-bluewheel",
+      "name": "Bluewheel",
+      "url": "https://github.com/d3vil-st/ipod-classic-bluewheel",
+      "devices": [
+        "dev-apple-ipod-classic-6g-7g"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Plugins (Bluetooth, USB DAC, codecs) for Apple's iPod classic firmware",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "105/120 commits Claude co-authored; Bluetooth needs soldered module."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-d3vil-st-ipod-classic-wheelhouse",
+      "name": "WheelHouse",
+      "url": "https://github.com/d3vil-st/ipod-classic-wheelhouse",
+      "devices": [
+        "dev-apple-ipod-classic-6g-7g"
+      ],
+      "stars": 5,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Installer/updater/restore app for Bluewheel",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Companion to Bluewheel."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rickjoeantony-tvhome",
+      "name": "TV Home",
+      "url": "https://github.com/rickjoeantony/tvhome",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Custom launcher for Airtel Xstream Android TV boxes (India)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Keeps Airtel launcher installed; live TV via Airtel app."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-riverzhou-kernel-y700-g1",
+      "name": "kernel-Y700-g1",
+      "url": "https://github.com/riverzhou/kernel-Y700-g1",
+      "devices": [
+        "dev-lenovo-legion-y700-gen1-tb9707f"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Linux 7.3.10 + Ubuntu 26.04 on Legion Y700 Gen1",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "635 commits; s2idle resume black screen unsolved."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-damnms-linux-mainline-yunluo",
+      "name": "linux-mainline-yunluo",
+      "url": "https://github.com/damnms/linux-mainline-yunluo",
+      "devices": [
+        "dev-xiaomi-redmipad-yunluo"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline 7.4 + LineageOS 24 on Redmi Pad",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "59 commits; MT6789 patches not yet sent upstream."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-martinako-linux-oneplus-nord-2t",
+      "name": "linux-oneplus-nord-2t",
+      "url": "https://github.com/martinako/linux-oneplus-nord-2t",
+      "devices": [
+        "dev-oneplus-nord2t-mt6893"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Fedora GNOME on mainline-based 7.3 for Nord 2T",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "2/5 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-codebreakcyber-tcl-launcher",
+      "name": "TCL Launcher",
+      "url": "https://github.com/CodeBreakCyber/tcl-launcher",
+      "devices": [
+        "dev-tcl-linux-tv-l32s4600"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Rust replacement menu for Linux-based TCL TVs",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "79/79 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-iamtyroon-sm-t225n-linux",
+      "name": "sm-t225n-linux",
+      "url": "https://github.com/iamtyroon/sm-t225n-linux",
+      "devices": [
+        "dev-samsung-galaxytaba7lite-smt225n"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "postmarketOS + light touch UI on Tab A7 Lite LTE",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "50/50 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ghoker143-openlx06",
+      "name": "OpenLX06",
+      "url": "https://github.com/ghoker143/openlx06",
+      "devices": [
+        "dev-xiaomi-xiaoaispeakerpro-lx06"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline U-Boot/Linux Buildroot firmware for Xiaomi LX06 speaker",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Single-commit dump of a large tree; AGPL-3.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fkun1754-boox-maxlumi-port",
+      "name": "boox-maxlumi-port",
+      "url": "https://github.com/fkun1754/boox-maxlumi-port",
+      "devices": [
+        "dev-onyx-boox-maxlumi-1gen"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Max Lumi 2 firmware ported to Max Lumi 1",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Built with LLM harness 'agy' per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-giacomotrinca-boox-aosp",
+      "name": "boox-aosp",
+      "url": "https://github.com/giacomotrinca/boox-aosp",
+      "devices": [
+        "dev-onyx-boox-maxlumi2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "AOSP 11 for Boox Max Lumi 2 with e-ink support",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "15/15 commits Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tizenforge-tizenforge",
+      "name": "TizenForge CLI",
+      "url": "https://github.com/TizenForge/tizenforge",
+      "devices": [
+        "dev-samsung-tizen-smarttv-2021-2026"
+      ],
+      "stars": 69,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Installs Android apps (shared runtime, no Play Services) on Samsung Tizen TVs via developer SDB, no root",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "Tested on one S90C (Tizen 7.0)."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-oghuzrustamli-samsung-tizen-home-launcher",
+      "name": "samsung-tizen-home-launcher",
+      "url": "https://github.com/oghuzrustamli/samsung-tizen-home-launcher",
+      "devices": [
+        "dev-samsung-tizen-smarttv-2021-2026"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Takes over the Home button on a 2020 Tizen 5.5 TV without root",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": [
+        {
+          "date": "2026-12-28",
+          "text": "README: Tizen developer CA used for signing valid until 2027-01-01."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lik-msj-y700-2023-mainline-linux",
+      "name": "y700-2023-mainline-linux",
+      "url": "https://github.com/Lik-Msj/y700-2023-mainline-linux",
+      "devices": [],
+      "stars": 5,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Mainline 7.3.11 DTS/patches for Legion Y700 2023 (TB320FC, SM8475)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": []
+    },
+    {
+      "id": "proj-github-sebabottero-photo-frame-widgets",
+      "name": "photo-frame-widgets",
+      "url": "https://github.com/sebabottero/photo-frame-widgets",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Overlays for Android 6+ photo frames, tested on Whale/Zeasn EPT-105",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "notes": []
     }
   ],
   "discussions": [
@@ -37187,6 +38638,55 @@
       "title": "nbt-wireless car reports discussions",
       "date": "2026-12-25",
       "first_seen": "2026-12-26"
+    },
+    {
+      "id": "disc-github-techo5-dot-197",
+      "url": "https://github.com/HuskerMinion/techo5-dot/issues/197",
+      "title": "Echo Pop: every unit has the same Wi-Fi MAC",
+      "date": "2026-12-26",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-techo5-dot-141",
+      "url": "https://github.com/HuskerMinion/techo5-dot/issues/141",
+      "title": "install-churro.py: BL2 falls back to locked stock fastboot",
+      "date": "2026-12-19",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-techo5-1303",
+      "url": "https://github.com/HuskerMinion/techo5/issues/1303",
+      "title": "Echo Show 8 1st gen camera shows no picture; longer MIPI settle fixes it",
+      "date": "2026-12-27",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-techo5-1240",
+      "url": "https://github.com/HuskerMinion/techo5/issues/1240",
+      "title": "Crown: all media/TTS silent on v1.6.87 (I2S underrun)",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-vetro-513",
+      "url": "https://github.com/andrearicci93/vetro/issues/513",
+      "title": "Root Companion cannot connect on Q70B firmware 1722.1",
+      "date": "2026-12-26",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-franklin-os-1",
+      "url": "https://github.com/Massacre80/franklin-os/issues/1",
+      "title": "Upgrading D200V2 from Android 9",
+      "date": "2026-12-27",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-webos-quick-menu-23",
+      "url": "https://github.com/Luciano-Gert/webos-quick-menu/issues/23",
+      "title": "55NANO796PC webOS 6.5.3 menu slow to open",
+      "date": "2026-12-27",
+      "first_seen": "2026-12-28"
     }
   ]
 }
