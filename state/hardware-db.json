@@ -13320,31 +13320,36 @@
       "name": "Amazon Echo Plus 2nd gen",
       "maker": "Amazon",
       "model": "Echo Plus",
-      "revision": "2nd gen",
+      "revision": "2nd gen (L9D29R, lidar)",
       "sector": "A",
       "soc": "MediaTek MT8167B (quad A35)",
       "ram": "",
       "storage": "",
-      "connectivity": "Wi-Fi, Zigbee hub",
+      "connectivity": "Wi-Fi 5 GHz, BLE, Zigbee (EFR32MG12)",
       "interfaces": [
         "UART",
         "short-range IR sensor"
       ],
-      "bootloader": "",
+      "bootloader": "unlockable via echo-plus-2-fastboot-twrp (USB pads TM4/TM5/TM37)",
       "secure_boot": "",
       "alt_firmware": [
-        "LineageOS WIP (Linux 4.4 kernel tree)"
+        "LineageOS 18.1 + Kiosk Satellite (release 2026.12.2)",
+        "echo-zigbee-router EFR32MG12 router firmware"
       ],
       "power": "mains",
-      "evidence": "theoretical",
-      "acquisition_priority": "low",
-      "score": 5,
-      "confidence": "low",
+      "evidence": "experimental",
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
       "status": "watching",
       "notes": [
         {
           "date": "2026-12-17",
           "text": "TRusselo/echo-plus-2-lineageos-kernel (created 2026-12-17): early Linux 4.4 kernel tree toward a LineageOS port. Capable quad-A35 SoC + Zigbee hub + short-range sensor; cheap post-cloud. Not yet booting; validate UART shell first. Cross-sector find during robotics run."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Material change: full LineageOS 18.1 image (231 commits) tested on one Echo 2026-12-23 (7 mics, 5 GHz Wi-Fi, OTA both slots); Zigbee router firmware pairs with Z2M. Priority low to medium."
         }
       ],
       "india_price": {
@@ -13353,7 +13358,7 @@
         "checked": null
       },
       "first_seen": "2026-12-17",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "dev-ubtech-cruzr-b",
@@ -17265,33 +17270,38 @@
       "model": "V300 GU510",
       "revision": "RFRTX035B",
       "sector": "E",
-      "soc": "unknown (TODO in repo)",
+      "soc": "Silicon Labs EFR32FG22 (256 KB flash, 32 KB RAM)",
       "ram": "",
       "storage": "",
-      "connectivity": "",
+      "connectivity": "Zigbee (custom firmware)",
       "interfaces": [],
       "bootloader": "",
       "secure_boot": "",
       "alt_firmware": [
-        "imagotag-v300-esp32 (WIP: ESP32 drives panel, stock MCU held in reset)"
+        "imagotag-v300-esp32 (WIP: ESP32 drives panel, stock MCU held in reset)",
+        "imagotag-v300-zigbee (Zigbee2MQTT device, erases factory firmware)"
       ],
-      "power": "Battery",
-      "evidence": "hypothesis",
+      "power": "5x CR2450",
+      "evidence": "proven",
       "india_price": {
         "inr": null,
         "source_url": null,
         "checked": "2026-12-25"
       },
-      "acquisition_priority": "none",
-      "score": 3,
-      "confidence": "low",
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-29",
       "notes": [
         {
           "date": "2026-12-25",
           "text": "Repo is a skeleton; pinout and controller still TODO."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Material change: thmgpl/imagotag-v300-zigbee (2026-12-25) works on coin cells, climate screen via Z2M; 720x256 four-colour panel."
         }
       ]
     },
@@ -19355,6 +19365,1069 @@
         {
           "date": "2026-12-28",
           "text": "sm-t225n-linux: 50/50 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-wemos-d1mini-esp8266",
+      "name": "Wemos D1 mini (ESP8266)",
+      "maker": "Wemos/LOLIN",
+      "model": "D1 mini",
+      "revision": "",
+      "sector": "B",
+      "soc": "Espressif ESP8266",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 2.4 GHz only",
+      "interfaces": [
+        "USB",
+        "GPIO",
+        "SPI"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ESP8266-ZigBee (software 802.15.4)",
+        "ESP8266-HA-BtProxy (receive-only BLE)"
+      ],
+      "power": "USB 5 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Wi-Fi radio used as SDR: Zigbee end device/router, 2-board ZOH coordinator; ESPHome BLE proxy (857 adverts/60 s bench). No RF compliance; one radio."
+        }
+      ]
+    },
+    {
+      "id": "dev-espressif-esp32s3-generic",
+      "name": "ESP32-S3 boards (e.g. Waveshare ESP32-S3-LCD-1.28)",
+      "maker": "Espressif",
+      "model": "ESP32-S3",
+      "revision": "",
+      "sector": "B",
+      "soc": "Espressif ESP32-S3",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 2.4 GHz, BLE",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "esphazigbeegw (Zigbee via SDR)",
+        "NoModem (LTE/NR, receive-only scanner)",
+        "esp32-sdr-rs",
+        "ESP-SDR"
+      ],
+      "power": "USB 5 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Wi-Fi radio exposed as SDR: ZHA Zigbee gateway (8 h soak), LTE scanner. Transmit on licensed bands illegal; Zigbee TX uncalibrated."
+        }
+      ]
+    },
+    {
+      "id": "dev-ikea-bilresa-e2490",
+      "name": "IKEA BILRESA scroll-wheel remote",
+      "maker": "IKEA",
+      "model": "BILRESA",
+      "revision": "E2490",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Zigbee / Matter",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ikea-bilresa-zigbee (unlock channels 2-3 via Z2M extension)"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Coordinator emulates Touchlink bulb to unlock channels 2 and 3; needs SiLabs stick EmberZNet 8.2.2."
+        }
+      ]
+    },
+    {
+      "id": "dev-danfoss-devilink-cc",
+      "name": "DEVIlink / Danfoss Link Central Controller",
+      "maker": "Danfoss",
+      "model": "DEVIlink CC",
+      "revision": "",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Z-Wave 868.42 MHz",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "devilink-protocol (spec + ESP32/CC1101 replacement CC)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Protocol reverse-engineered (Z-Wave class 0x91 PDU, MAC); replacement CC with CC1101 or Z-Pi 7."
+        }
+      ]
+    },
+    {
+      "id": "dev-sonoff-zbbridge-p",
+      "name": "Sonoff Zigbee Bridge Pro (ZBBridge-P)",
+      "maker": "Sonoff/ITEAD",
+      "model": "ZBBridge-P",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP32 + Zigbee module",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE, Zigbee",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "NamiBridge32",
+        "Tasmota"
+      ],
+      "power": "USB 5 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "NamiBridge32: standalone Zigbee/BLE hub, 3 homes up to ~55 devices, installs over Tasmota."
+        }
+      ]
+    },
+    {
+      "id": "dev-sonoff-zbbridge-esp8266",
+      "name": "Sonoff ZBBridge (original)",
+      "maker": "Sonoff/ITEAD",
+      "model": "ZBBridge",
+      "revision": "SM-011 EFR32MG21",
+      "sector": "B",
+      "soc": "ESP8266 + EFR32MG21",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Zigbee",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ZigRouter",
+        "Tasmota"
+      ],
+      "power": "USB 5 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "ZigRouter: Zigbee router with 3D map; needs signed EZSP 14+ NCP firmware."
+        }
+      ]
+    },
+    {
+      "id": "dev-ewelink-zb-gw03-v1.2",
+      "name": "eWeLink ZB-GW03 V1.2 Zigbee gateway",
+      "maker": "eWeLink",
+      "model": "ZB-GW03",
+      "revision": "V1.2",
+      "sector": "B",
+      "soc": "ESP32 + Zigbee module",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet, Wi-Fi, Zigbee",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "NamiBridge32",
+        "Tasmota"
+      ],
+      "power": "USB 5 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "NamiBridge32 install works; no Zigbee device paired on this board yet; Ethernet untested."
+        }
+      ]
+    },
+    {
+      "id": "dev-moes-tpp05-z-us",
+      "name": "MOES TPP05-Z(US) / CCP-US-AVS wall panel",
+      "maker": "MOES",
+      "model": "TPP05-Z(US)",
+      "revision": "",
+      "sector": "B",
+      "soc": "Rockchip RK3308B",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE, Zigbee (EFR32MG21)",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "moes-tpp05-panel (LVGL UI, local voice, BLE proxy, Zigbee coordinator)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Linux 5.10 panel, 480x854, 239 MB RAM; stock Tuya UI replaced; one panel."
+        }
+      ]
+    },
+    {
+      "id": "dev-sesimagotag-vsway45-bwr-gu510",
+      "name": "SES-imagotag VSway 4.5 BWR (GU510)",
+      "maker": "SES-imagotag",
+      "model": "VSway 4.5",
+      "revision": "GU510",
+      "sector": "B",
+      "soc": "Silicon Labs EFR32FG22",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE (custom)",
+      "interfaces": [
+        "SWD"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "eink-shelf-label (SESoid-based BLE firmware)"
+      ],
+      "power": "3 V soldered cell",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "SWD unlock erases stock; Claude-written BLE firmware; cleaned code untested on hardware."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-nebular-350r-n",
+      "name": "Hanshow Nebular 350R-N e-paper label",
+      "maker": "Hanshow",
+      "model": "Nebular 350R-N",
+      "revision": "",
+      "sector": "E",
+      "soc": "Telink TLSR825x",
+      "ram": "",
+      "storage": "",
+      "connectivity": "2.4 GHz proprietary, NFC",
+      "interfaces": [
+        "SWS"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "hengsha (TagAP coordinator for stock tags)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Custom coordinator drives unmodified stock tags; SWS flasher."
+        }
+      ]
+    },
+    {
+      "id": "dev-weaved-smartplug-rt5350",
+      "name": "Weaved Smart Plug / Blackloud BUZZI (Gemtek)",
+      "maker": "Gemtek",
+      "model": "BUZZI",
+      "revision": "2015",
+      "sector": "B",
+      "soc": "Ralink RT5350",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "weaved-plug-firmware (OpenWrt 25.12.7)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Cloud gone; OpenWrt + MQTT runs on one plug; mains device."
+        }
+      ]
+    },
+    {
+      "id": "dev-xiaomi-cuco-plug-v3",
+      "name": "Xiaomi Smart Plug 3 (cuco.plug.v3)",
+      "maker": "Xiaomi",
+      "model": "Smart Plug 3",
+      "revision": "",
+      "sector": "B",
+      "soc": "Espressif ESP32-C3",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "mi-plug3 (ESP-IDF 6 firmware, BL0942 metering)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Non-isolated supply: serial only on isolated 3.3 V, never on mains."
+        }
+      ]
+    },
+    {
+      "id": "dev-lsc-ipc202ks3-av130l",
+      "name": "LSC Smart Connect IPC202KS3 outdoor camera (AK3918AV130L)",
+      "maker": "LSC / Action",
+      "model": "IPC202KS3",
+      "revision": "HT_IPC202KS3_GMJ_TUYA_AK3918AV130L",
+      "sector": "B",
+      "soc": "Anyka AK3918AV130L",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi dual-band",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "LSC-IPC202KS3-AV130L SD-hook RTSP"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Exact variant and firmware 6.2023.79.159 only."
+        }
+      ]
+    },
+    {
+      "id": "dev-ezviz-rs2-cs-rs2-twt2",
+      "name": "EZVIZ RS2 robot vacuum",
+      "maker": "EZVIZ",
+      "model": "RS2",
+      "revision": "CS-RS2-TWT2",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ezviz-rs2-local"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Local control with maps; fixed AES-GCM nonce in stock protocol."
+        }
+      ]
+    },
+    {
+      "id": "dev-action-hdmi-syncbox-3225765",
+      "name": "Action HDMI Sync Box (2nd gen)",
+      "maker": "Action",
+      "model": "HDMI Sync Box",
+      "revision": "3225765",
+      "sector": "B",
+      "soc": "Beken BK7238",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "open firmware via OTA (action-hdmi-syncbox-firmware-libre)"
+      ],
+      "power": "USB",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "1st gen (3017060 / 6204000100) is BK7231N: do not flash."
+        }
+      ]
+    },
+    {
+      "id": "dev-tuya-ts0201-zth05",
+      "name": "Tuya TS0201 square Wing sensor (ZTH05 / UZ-5T)",
+      "maker": "Tuya",
+      "model": "ZTH05",
+      "revision": "TS0201",
+      "sector": "B",
+      "soc": "Telink",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Zigbee",
+      "interfaces": [
+        "SWS"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "pvvx ZigbeeTLc via bridge OTA"
+      ],
+      "power": "CR2032",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "OTA from stock with bridge file; unmodified TS0201W image works (smiley missing)."
+        }
+      ]
+    },
+    {
+      "id": "dev-solarman-lsw3",
+      "name": "Solarman LSW-3 Wi-Fi logger stick",
+      "maker": "Solarman",
+      "model": "LSW-3",
+      "revision": "",
+      "sector": "B",
+      "soc": "RDA5981",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "UART"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "lsw3-local (OpenBeken / OpenRDA5981)"
+      ],
+      "power": "USB from inverter",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "OpenBeken port to RDA5981; Modbus to inverter; install over Wi-Fi with go-back."
+        }
+      ]
+    },
+    {
+      "id": "dev-motorola-mh7601",
+      "name": "Motorola MH7601 mesh router (Minim)",
+      "maker": "Motorola/Minim",
+      "model": "MH7601",
+      "revision": "",
+      "sector": "C",
+      "soc": "Broadcom BCM47622",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 6, Ethernet",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "motorola-mesh add-on (stock OpenWrt 2.0.1.390)"
+      ],
+      "power": "DC",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Cloud dead; add-on keeps vendor firmware, removes vendor SSH key."
+        }
+      ]
+    },
+    {
+      "id": "dev-bose-soundtouch-10",
+      "name": "Bose SoundTouch 10",
+      "maker": "Bose",
+      "model": "SoundTouch 10",
+      "revision": "",
+      "sector": "A",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Bluetooth",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "radio-bridge-localhost (on-speaker Rust)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Bose cloud shutdown 2026-05-06 per README; presets restored on-device."
+        }
+      ]
+    },
+    {
+      "id": "dev-irobot-roomba-j7-amethyst",
+      "name": "iRobot Roomba j7 (j6 board, single button)",
+      "maker": "iRobot",
+      "model": "Roomba j7",
+      "revision": "amethyst+24.21.1",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "BLE re-provision + local MQTT 8883"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "README: Roomba CA expired 2025-12-31 breaking cloud auth; not independently corroborated."
+        }
+      ]
+    },
+    {
+      "id": "dev-shelly-1-gen4",
+      "name": "Shelly 1 Gen4",
+      "maker": "Shelly",
+      "model": "1 Gen4",
+      "revision": "",
+      "sector": "B",
+      "soc": "Espressif ESP32-C6",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Thread, Zigbee",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "shelly-1-gen4-outlet (Matter over Thread plug)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Test version 0.2.10; SW input measured on 240 V."
+        }
+      ]
+    },
+    {
+      "id": "dev-zemismart-zm606",
+      "name": "Zemismart ZM606 Matter wall switch",
+      "maker": "Zemismart",
+      "model": "ZM606",
+      "revision": "2/3/4 gang",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi (Matter)",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "zemismart-zm606-esphome"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "ESPHome, no soldering, OTA updates."
+        }
+      ]
+    },
+    {
+      "id": "dev-switchbot-k11plus",
+      "name": "SwitchBot K11+ robot vacuum",
+      "maker": "SwitchBot",
+      "model": "K11+",
+      "revision": "",
+      "sector": "D",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, Matter",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "two-byte app patch (switchbot-k11-local)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Stops 120 s Wi-Fi drop when WAN blocked; installs over USB."
+        }
+      ]
+    },
+    {
+      "id": "dev-purina-petivity-cf1a",
+      "name": "Purina Petivity Smart Feeder (CF1A)",
+      "maker": "Purina",
+      "model": "Petivity CF1A",
+      "revision": "",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "petivity-local"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "LAN redirection of MQTT/uploads, live video."
+        }
+      ]
+    },
+    {
+      "id": "dev-ecoflow-delta2",
+      "name": "EcoFlow DELTA 2",
+      "maker": "EcoFlow",
+      "model": "DELTA 2",
+      "revision": "Wi-Fi fw 1.0.6.113",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi, BLE",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ecoflow-local (embedded TLS MQTT broker)"
+      ],
+      "power": "battery/mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Works because tested Wi-Fi firmware does not validate CA; block WAN."
+        }
+      ]
+    },
+    {
+      "id": "dev-monumentlabs-monument2",
+      "name": "Monument 2 photo storage appliance",
+      "maker": "Monument Labs",
+      "model": "Monument 2",
+      "revision": "",
+      "sector": "C",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet/Wi-Fi",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Monument Studio (local REST client)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Cloud shutdown; local REST on :8201 still works."
+        }
+      ]
+    },
+    {
+      "id": "dev-xianfeng-omnibreeze-towerfan",
+      "name": "Xianfeng / OmniBreeze tower fan (UAM086-A0 module)",
+      "maker": "Xianfeng",
+      "model": "OmniBreeze",
+      "revision": "UAM086-A0-V1.0",
+      "sector": "B",
+      "soc": "Beken BK7238",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenBeken via fake-cloud OTA"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Fake MarsGate broker + DNS rewrite to push OTA."
+        }
+      ]
+    },
+    {
+      "id": "dev-wipro-next-smart-bulb",
+      "name": "Wipro Next Smart Home LED bulb",
+      "maker": "Wipro",
+      "model": "Next smart bulb",
+      "revision": "Tuya 3.5",
+      "sector": "B",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "LanGlow (local Tuya 3.5 control)"
+      ],
+      "power": "mains",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2026-12-29"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "India brand; LAN control after one-time key extraction; no firmware change."
         }
       ]
     }
@@ -22108,8 +23181,8 @@
       "devices": [
         "dev-philips-avent-scd923"
       ],
-      "stars": 5,
-      "last_commit": "2026-11-02",
+      "stars": 6,
+      "last_commit": "2026-12-24",
       "archived": false,
       "momentum": "steady",
       "works": "Local video/audio/controls",
@@ -22117,11 +23190,15 @@
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-29",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-01."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Re-verified: release Avent local 0.5.3 (2026-12-24) using HA Stream dependencies."
         }
       ]
     },
@@ -22132,8 +23209,8 @@
       "devices": [
         "dev-levoit-core300s"
       ],
-      "stars": 0,
-      "last_commit": "2026-11-23",
+      "stars": 3,
+      "last_commit": "2026-12-03",
       "archived": false,
       "momentum": "rising",
       "works": "Never run on hardware",
@@ -22141,11 +23218,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-29",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-23."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Re-verified: 118 commits, last 2026-12-03 (core pin tuct/levoit 1.9.0); no change since."
         }
       ]
     },
@@ -22202,8 +23283,8 @@
       "name": "OpenDeviceDB",
       "url": "https://github.com/opendevicedb/opendevicedb",
       "devices": [],
-      "stars": 50,
-      "last_commit": "2026-11-22",
+      "stars": 61,
+      "last_commit": "2026-12-24",
       "archived": false,
       "momentum": "rising",
       "works": "Directory of 32,110 devices from 42 sources; MCP server",
@@ -22211,11 +23292,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-29",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-17. Agent-oriented."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Re-verified: imported 291 ExpressLRS targets (2026-12-20); 256 commits; active."
         }
       ]
     },
@@ -32212,6 +33297,10 @@
         {
           "date": "2026-12-17",
           "text": "12 commits with AI co-author trailers. Toward a LineageOS port of the Echo Plus 2nd gen (MT8167B). Validate UART shell first. Cross-sector find."
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Superseded in practice by lineageos-echo-plus-2-kiosk-satellite (bootable image)."
         }
       ],
       "first_seen": "2026-12-17",
@@ -38069,6 +39158,1047 @@
       "first_seen": "2026-12-28",
       "last_verified": "2026-12-28",
       "notes": []
+    },
+    {
+      "id": "proj-github-kaboom748-esp8266-zigbee",
+      "name": "ESP8266-ZigBee",
+      "url": "https://github.com/kaboom748/ESP8266-ZigBee",
+      "devices": [
+        "dev-wemos-d1mini-esp8266"
+      ],
+      "stars": 77,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "demo; no written test data",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Software O-QPSK on ESP8266 Wi-Fi radio; ZOH coordinator from 2 boards."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kaboom748-esp8266-ha-btproxy",
+      "name": "ESP8266-HA-BtProxy",
+      "url": "https://github.com/kaboom748/ESP8266-HA-BtProxy",
+      "devices": [
+        "dev-wemos-d1mini-esp8266"
+      ],
+      "stars": 12,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes, receive-only, bench-tested",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "857 adverts/60 s; BTHome discovered in HA."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-conorshore-esphazigbeegw",
+      "name": "esphazigbeegw",
+      "url": "https://github.com/ConorShore/esphazigbeegw",
+      "devices": [
+        "dev-espressif-esp32s3-generic"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes with ZHA, 2 devices, 8 h soak",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "97 Claude trailers; no RF compliance; no Wi-Fi alongside."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-offlabelsilicon-esp32-sdr-rs",
+      "name": "esp32-sdr-rs",
+      "url": "https://github.com/offlabelsilicon/esp32-sdr-rs",
+      "devices": [
+        "dev-espressif-esp32s3-generic"
+      ],
+      "stars": 46,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "claims, single author",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Rust no_std SDR; Zigbee/BLE/ESB/DECT/radar; AI-assisted."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jonathanmuller-nomodem",
+      "name": "NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "devices": [
+        "dev-espressif-esp32s3-generic"
+      ],
+      "stars": 12248,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "lab-only LTE/NR; scanner receive-only",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "12,248 stars in 11 days; transmit on licensed bands illegal without permission."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-espargos-esp-sdr",
+      "name": "esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "devices": [
+        "dev-espressif-esp32s3-generic"
+      ],
+      "stars": 2194,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes, receive-only SDR",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "high",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "LLMs helped find undocumented debug sample path; whole ESP32 family."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-heroeslament-newmodem",
+      "name": "newmodem",
+      "url": "https://github.com/HeroesLament/newmodem",
+      "devices": [
+        "dev-espressif-esp32s3-generic"
+      ],
+      "stars": 575,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "registers to OCUDU test cell",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "5G NR UE in Rust; separate from NoModem."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-minimalistikz-ff-ikea-bilresa-zigbee",
+      "name": "ikea-bilresa-zigbee",
+      "url": "https://github.com/minimalistikz-FF/ikea-bilresa-zigbee",
+      "devices": [
+        "dev-ikea-bilresa-e2490"
+      ],
+      "stars": 24,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes (Z2M); ZHA one report",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Coordinator plays Touchlink bulb."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-anohman77-hub-devilink-protocol",
+      "name": "devilink-protocol",
+      "url": "https://github.com/anohman77-hub/devilink-protocol",
+      "devices": [
+        "dev-danfoss-devilink-cc"
+      ],
+      "stars": 26,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "spec + reference code",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Passive captures + firmware analysis; test-vector network."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-trusselo-echo-zigbee-router",
+      "name": "echo-zigbee-router",
+      "url": "https://github.com/TRusselo/echo-zigbee-router",
+      "devices": [
+        "dev-amazon-echo-plus-2gen-mt8167b"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes, paired to Z2M on one Echo",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "EFR32MG12 router firmware over adb; builds before 2026-12-28 broken."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-trusselo-lineageos-echo-plus-2-kiosk-satellite",
+      "name": "lineageos-echo-plus-2-kiosk-satellite",
+      "url": "https://github.com/TRusselo/lineageos-echo-plus-2-kiosk-satellite",
+      "devices": [
+        "dev-amazon-echo-plus-2gen-mt8167b"
+      ],
+      "stars": null,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes on one Echo (test table 2026-12-23)",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "LineageOS 18.1 headless + Kiosk Satellite; release 2026.12.2."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ctsite-namibridge32",
+      "name": "NamiBridge32",
+      "url": "https://github.com/ctsite/NamiBridge32",
+      "devices": [
+        "dev-sonoff-zbbridge-p",
+        "dev-ewelink-zb-gw03-v1.2"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes, 3 homes",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Tasmota-compatible MQTT; installs over Tasmota."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ctsite-zigrouter",
+      "name": "ZigRouter",
+      "url": "https://github.com/ctsite/ZigRouter",
+      "devices": [
+        "dev-sonoff-zbbridge-esp8266"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes, 2 bridges",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Router only, 3D map."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-wilderns-moes-tpp05-panel",
+      "name": "moes-tpp05-panel",
+      "url": "https://github.com/WildeRNS/moes-tpp05-panel",
+      "devices": [
+        "dev-moes-tpp05-z-us"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes on one panel",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "LVGL UI, local voice, BLE proxy, EFR32 coordinator."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-thmgpl-imagotag-v300-zigbee",
+      "name": "imagotag-v300-zigbee",
+      "url": "https://github.com/thmgpl/imagotag-v300-zigbee",
+      "devices": [
+        "dev-sesimagotag-v300-gu510"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "works on coin cells",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "EFR32FG22 Zigbee firmware; erases factory firmware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-shafr-hengsha",
+      "name": "hengsha",
+      "url": "https://github.com/shafr/hengsha",
+      "devices": [
+        "dev-hanshow-nebular-350r-n"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "coordinator for stock tags",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "TagAP + Android app."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rashyl6-eink-shelf-label",
+      "name": "eink-shelf-label",
+      "url": "https://github.com/rashyl6/eink-shelf-label",
+      "devices": [
+        "dev-sesimagotag-vsway45-bwr-gu510"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "original works; cleaned copy untested",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "All commits Claude; author's first soldering."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jxck-s-weaved-plug-firmware",
+      "name": "weaved-plug-firmware",
+      "url": "https://github.com/Jxck-S/weaved-plug-firmware",
+      "devices": [
+        "dev-weaved-smartplug-rt5350"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "one plug",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "OpenWrt 25.12.7, MQTT, HA discovery."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-deadline039-mi-plug3",
+      "name": "mi-plug3",
+      "url": "https://github.com/Deadline039/mi-plug3",
+      "devices": [
+        "dev-xiaomi-cuco-plug-v3"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author's plug",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "ESP-IDF 6, dual OTA rollback."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-marcofilius-lsc-ipc202ks3-av130l",
+      "name": "LSC-IPC202KS3-AV130L",
+      "url": "https://github.com/MarcoFilius/LSC-IPC202KS3-AV130L",
+      "devices": [
+        "dev-lsc-ipc202ks3-av130l"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "steady",
+      "works": "one sample",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "SD boot hook, dual RTSP."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-blaze-stack-roost",
+      "name": "roost",
+      "url": "https://github.com/Blaze-stack/roost",
+      "devices": [],
+      "stars": 3,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author's cameras",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "VicoHome bird-feeder hub; zero-flash SD overlay."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rinascimento-digitale-ezviz-rs2-local",
+      "name": "ezviz-rs2-local",
+      "url": "https://github.com/Rinascimento-Digitale/ezviz-rs2-local",
+      "devices": [
+        "dev-ezviz-rs2-cs-rs2-twt2"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Maps, rooms, zones; isolated network advised."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-borexola-dreame2mqtt",
+      "name": "Dreame2Mqtt",
+      "url": "https://github.com/borexola/Dreame2Mqtt",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes on L10s Ultra / Gen 2",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Local token or cloud stand-in."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-chipi-chapa-corp-local-vacuum",
+      "name": "local-vacuum",
+      "url": "https://github.com/Chipi-Chapa-Corp/local-vacuum",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "one robot",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Tuya vacuum LAN server, MCP server."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zamboyle-action-hdmi-syncbox-firmware-libre",
+      "name": "action-hdmi-syncbox-firmware-libre",
+      "url": "https://github.com/ZamBoyle/action-hdmi-syncbox-firmware-libre",
+      "devices": [
+        "dev-action-hdmi-syncbox-3225765"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "guide",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "AGENTS.en.md for agent-guided install."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-amlif-zth05-tuya-ota-bridge",
+      "name": "zth05-tuya-ota-bridge",
+      "url": "https://github.com/amlif/zth05-tuya-ota-bridge",
+      "devices": [
+        "dev-tuya-ts0201-zth05"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-24",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "First OTA route from stock firmware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-vbartusevicius-lsw3-local",
+      "name": "lsw3-local",
+      "url": "https://github.com/vbartusevicius/lsw3-local",
+      "devices": [
+        "dev-solarman-lsw3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes on author's stick",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "OpenBeken on RDA5981."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zelenenkyiyurii-motorola-mh7601",
+      "name": "motorola-mh7601",
+      "url": "https://github.com/ZelenenkyiYurii/motorola-mh7601",
+      "devices": [
+        "dev-motorola-mh7601"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author's routers",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Keeps vendor firmware; no flash writes."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-chilimonanta-bose-soundtouch-10-radio-bridge-localhost",
+      "name": "bose-soundTouch-10-radio-bridge-localhost",
+      "url": "https://github.com/ChiliMonanta/bose-soundTouch-10-radio-bridge-localhost",
+      "devices": [
+        "dev-bose-soundtouch-10"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "615 KB Rust binary on speaker."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-classic302-roomba-local-control",
+      "name": "roomba-local-control",
+      "url": "https://github.com/classic302/roomba-local-control",
+      "devices": [
+        "dev-irobot-roomba-j7-amethyst"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "one robot",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "BLE provisioning with own local password."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ownii-hoermann-matter",
+      "name": "hoermann-matter",
+      "url": "https://github.com/Ownii/hoermann-matter",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author's drive",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Hörmann series 4 via TyNet RS485 bridge as Matter cover."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ck3mp-shelly-1-gen4-outlet",
+      "name": "shelly-1-gen4-outlet",
+      "url": "https://github.com/ck3mp/shelly-1-gen4-outlet",
+      "devices": [
+        "dev-shelly-1-gen4"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "test version",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Matter over Thread plug."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ariellaub-zemismart-zm606-esphome",
+      "name": "zemismart-zm606-esphome",
+      "url": "https://github.com/ArielLaub/zemismart-zm606-esphome",
+      "devices": [
+        "dev-zemismart-zm606"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "No soldering."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-vpsman-switchbot-k11-local",
+      "name": "switchbot-k11-local",
+      "url": "https://github.com/vpsman/switchbot-k11-local",
+      "devices": [
+        "dev-switchbot-k11plus"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "yes",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Two-byte patch."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-isaun88-petivity-local",
+      "name": "petivity-local",
+      "url": "https://github.com/isaun88/petivity-local",
+      "devices": [
+        "dev-purina-petivity-cf1a"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "author's feeder",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Binary offsets firmware-specific."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rinascimento-digitale-ecoflow-local",
+      "name": "ecoflow-local",
+      "url": "https://github.com/Rinascimento-Digitale/ecoflow-local",
+      "devices": [
+        "dev-ecoflow-delta2"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "yes on fw 1.0.6.113",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Future CA validation would break it."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-k1cz-monument",
+      "name": "Monument",
+      "url": "https://github.com/k1cz/Monument",
+      "devices": [
+        "dev-monumentlabs-monument2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "224 Claude commits in 8 days."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-samuelloranger-openbeken-fan-repro",
+      "name": "openbeken-fan-repro",
+      "url": "https://github.com/samuelloranger/openbeken-fan-repro",
+      "devices": [
+        "dev-xianfeng-omnibreeze-towerfan"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-23",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "yes",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Fake-cloud OTA push."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-qiushanmu-nvc-fanlight-ble",
+      "name": "nvc-fanlight-ble",
+      "url": "https://github.com/QiuShanMu/nvc-fanlight-ble",
+      "devices": [],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "one unit",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "New BLE protocol, not LampSmart."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ufosys-langlow",
+      "name": "LanGlow",
+      "url": "https://github.com/ufosys/LanGlow",
+      "devices": [
+        "dev-wipro-next-smart-bulb"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "author's bulbs",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "India brand Wipro Next, Tuya 3.5 LAN."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-casatift-fp2-miot-bridge",
+      "name": "fp2-miot-bridge",
+      "url": "https://github.com/casatift/fp2-miot-bridge",
+      "devices": [],
+      "stars": 2,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "author's setup",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "FP2 HAP to Mi BLE presence sensors."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rafaeljabbour-echo-direct",
+      "name": "echo-direct",
+      "url": "https://github.com/rafaeljabbour/echo-direct",
+      "devices": [],
+      "stars": 5,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "yes (stock Echo)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "Voice control of Claude Code agents from old Echo; 717 Claude trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-jxlarrea-kiosk-satellite",
+      "name": "kiosk-satellite",
+      "url": "https://github.com/jxlarrea/kiosk-satellite",
+      "devices": [],
+      "stars": null,
+      "last_commit": null,
+      "archived": false,
+      "momentum": "rising",
+      "works": "referenced (not inspected today)",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "HA voice satellite app used by Echo images."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-h0m3us3r-espdr",
+      "name": "eSpDR",
+      "url": "https://github.com/h0m3us3r/eSpDR",
+      "devices": [
+        "dev-espressif-esp32s3-generic"
+      ],
+      "stars": 503,
+      "last_commit": "2026-10-02",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "ESP32 RF PLL tuning research",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-29",
+      "last_verified": "2026-12-29",
+      "notes": [
+        {
+          "date": "2026-12-29",
+          "text": "503 stars, pushed 2026-10-02; credited by esp32-sdr-rs."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -38687,6 +40817,27 @@
       "title": "55NANO796PC webOS 6.5.3 menu slow to open",
       "date": "2026-12-27",
       "first_seen": "2026-12-28"
+    },
+    {
+      "id": "disc-github-esphazigbeegw-status",
+      "url": "https://github.com/ConorShore/esphazigbeegw/blob/main/docs/STATUS.md",
+      "title": "esphazigbeegw status and known limits",
+      "date": "2026-12-29",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "disc-github-zth05-ota-correction",
+      "url": "https://github.com/amlif/zth05-tuya-ota-bridge",
+      "title": "ZTH05 OTA write-up correction: unmodified TS0201W works",
+      "date": "2026-12-23",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "disc-github-switchbot-k11-wifi-timer",
+      "url": "https://github.com/vpsman/switchbot-k11-local",
+      "title": "SwitchBot K11+ 120 s Wi-Fi retry timer patch",
+      "date": "2026-12-22",
+      "first_seen": "2026-12-29"
     }
   ]
 }
