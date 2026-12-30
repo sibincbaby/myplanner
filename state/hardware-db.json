@@ -4941,7 +4941,8 @@
         "OpenWrt (PR #26498, unmerged)",
         "jidu6j11-openwrt daily snapshots",
         "jidu6411-nas-firmware",
-        "MAXNET (unverified)"
+        "MAXNET (unverified)",
+        "JIDU-JBR3AK (root SSH + control app)"
       ],
       "power": "mains adapter",
       "evidence": "experimental",
@@ -4955,7 +4956,7 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-02",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-12-02",
@@ -4964,6 +4965,10 @@
         {
           "date": "2026-12-09",
           "text": "New tool JioRouter-Factory-TX-Power (2026-12-01) patches Factory-partition TX power targets for JIDU6101/6J01 family; regulatory and hardware-damage risk, not recommended."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "MATERIAL: JIDU-JBR3AK Android app (2026-12-25, 13 stars) automates owner root SSH on JIDU 6J01/6J11 from a phone on the LAN and adds a device/LED/service panel. Caveat: it leaves root with an empty password on the LAN until the owner sets one. jidu6j11-openwrt now 50 stars (pushed 2026-12-29). OpenWrt PR #26498 status could not be re-checked (GitHub API for openwrt/openwrt not reachable today)."
         }
       ]
     },
@@ -5102,7 +5107,8 @@
       "secure_boot": "none",
       "alt_firmware": [
         "vanilla OpenWrt",
-        "GL.iNet 4.11.3 (fixed)"
+        "GL.iNet 4.11.3 (fixed)",
+        "LinkWRT 4.0.3"
       ],
       "power": "mains adapter",
       "evidence": "proven",
@@ -5116,11 +5122,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-02",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-12-02",
           "text": "GoodCloud incident 2026-11-20: community saw root shells and an older backdoor on MT6000 units. Reinstall without Keep Settings before using a used unit. SoC/RAM from general knowledge, not re-verified today."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "LinkWRT 4.0.3 (2026-12-28) renames and merges the Milk firmwares: stock OpenWrt, kernel 6.18, LinkUI, for Flint 2 and Flint 4 (GL-BE14000)."
         }
       ]
     },
@@ -5449,25 +5459,31 @@
       "bootloader": "ChromeOS verified boot; Developer Mode",
       "secure_boot": "yes",
       "alt_firmware": [
-        "Kali ARM64 USB scripts (untested on hardware)"
+        "Kali ARM64 USB scripts (untested on hardware)",
+        "Permux (Debian 13, Panfrost/PanVK, hw video decode)",
+        "skywalker-arch (Arch Linux ARM dual-boot)"
       ],
       "power": "battery",
-      "evidence": "hypothesis",
+      "evidence": "experimental",
       "india_price": {
         "inr": null,
         "source_url": null,
         "checked": null
       },
-      "acquisition_priority": "low",
-      "score": 3,
-      "confidence": "low",
-      "status": "new",
+      "acquisition_priority": "medium",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
       "first_seen": "2026-12-02",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-12-02",
           "text": "No mainline DT for tarkin; project tested only in an x86 sandbox."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "MATERIAL: Permux (2026-12-22) ships Debian 13 with linux-next 7.3-rc6 + MT8189 series: Panfrost OpenGL 3.3/4.3 stable, PanVK experimental, H.264/VP9 hw decode, HDMI, audio, Wi-Fi/BT, suspend; signed APT; trial-boot kernel with ChromeOS kernel fallback; firmware never modified. Claude-assisted. skywalker-arch (2026-12-24) adds Arch dual-boot tested on TARKIN_FUTR. Previous status was untested Kali scripts."
         }
       ]
     },
@@ -16378,7 +16394,9 @@
       "secure_boot": "",
       "alt_firmware": [
         "PonWrt (czghzh/immortalwrt-wen)",
-        "ZWRT-Mod"
+        "ZWRT-Mod",
+        "FerroOS 6.1.5",
+        "zwrt-uboot-oneclick"
       ],
       "power": "DC",
       "evidence": "experimental",
@@ -16392,11 +16410,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-12-23",
           "text": "ImmortalWrt 6.18 with OMCI/OAM stack and PP/NP/WOE offload; ISP-owned units: check ownership and ISP terms. India availability of these exact models not checked."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "MATERIAL: FerroOS 6.1.5 (C + Rust, Linux 7.3.10, OpenWrt 25.12) for ZTE G100S-17N3 / G100P-17N3 / G100P-17N6 10G ONTs claims MT7993 Wi-Fi 7 to NPU to PON full hardware offload; zwrt-uboot-oneclick (27 stars) bundles U-Boot installers for 30 ZWRT models incl. ZTE G100. ISP-owned units: check ownership."
         }
       ]
     },
@@ -20430,6 +20452,712 @@
           "text": "India brand; LAN control after one-time key extraction; no firmware change."
         }
       ]
+    },
+    {
+      "id": "dev-asus-rt-ax55-v1",
+      "name": "ASUS RT-AX55 (AX1800)",
+      "maker": "ASUS",
+      "model": "RT-AX55",
+      "revision": "1.0 (HwId B)",
+      "sector": "C",
+      "soc": "Broadcom BCM6755",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi 6 2x2, 4x GbE LAN + WAN",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "RT-AX55-OpenWrt 0.1.0 (unofficial, build-it-yourself)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Unofficial OpenWrt port boots from flash with stock kept in other slot; Ethernet, 2.4/5 GHz AP+client, LuCI, sysupgrade work on one router. No packet accelerator; Wi-Fi driver is Broadcom's, extracted from ASUS firmware at build time. Mostly AI-written, little human review; serial header recommended."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-archerax73-v1",
+      "name": "TP-Link Archer AX73 v1",
+      "maker": "TP-Link",
+      "model": "Archer AX73",
+      "revision": "v1",
+      "sector": "C",
+      "soc": "Broadcom BCM6750",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "openwrt-archer-ax73-gx90 (source only, WIP)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Experimental OpenWrt port; 2.4 GHz radio has no driver yet. Source only, no images. Not for daily use."
+        }
+      ]
+    },
+    {
+      "id": "dev-tplink-archer-gx90-v1",
+      "name": "TP-Link Archer GX90 v1",
+      "maker": "TP-Link",
+      "model": "Archer GX90",
+      "revision": "v1",
+      "sector": "C",
+      "soc": "Broadcom BCM6755",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "openwrt-archer-ax73-gx90 (RAM boot only)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Same port as AX73 v1; GX90 starts from RAM only, 2.4 GHz and first 5 GHz radio have no driver."
+        }
+      ]
+    },
+    {
+      "id": "dev-beeline-smartbox-one",
+      "name": "Beeline Smart Box One",
+      "maker": "Beeline (Sercomm)",
+      "model": "Smart Box One",
+      "revision": "",
+      "sector": "C",
+      "soc": "Realtek RTL8197DL (Lexra RLX5281)",
+      "ram": "64 MiB DDR2",
+      "storage": "16 MiB SPI-NOR",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt 25.12 / Linux 6.18.68 (openwrt-rtl8197d)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "OpenWrt 25.12 port with Lexra toolchain, DSA switch driver and ASIC NAT (~95-97 Mbit/s at <3% CPU). Russia ISP unit; not an India device."
+        }
+      ]
+    },
+    {
+      "id": "dev-beeline-smartbox-n300",
+      "name": "Beeline Smart Box N300",
+      "maker": "Beeline",
+      "model": "Smart Box N300",
+      "revision": "",
+      "sector": "C",
+      "soc": "Realtek RTL8197D (Lexra RLX5281)",
+      "ram": "64 MiB DDR2",
+      "storage": "16 MiB SPI-NOR",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt 25.12 (openwrt-rtl8197d)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Same port as Smart Box One; 2.4 GHz only."
+        }
+      ]
+    },
+    {
+      "id": "dev-ruijie-rg-ma3063",
+      "name": "Ruijie RG-MA3063 (CMCC variant)",
+      "maker": "Ruijie",
+      "model": "RG-MA3063",
+      "revision": "CMCC",
+      "sector": "C",
+      "soc": "Qualcomm IPQ5018",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt via IPQ50xx custom U-Boot + spare rootfs slot (router-installer)",
+        "ruijie-rg-ma3063-dashboard"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Indonesian community installer backs up all MTD partitions, keeps stock in slot 0 and boots OpenWrt from slot 1. China/Indonesia ISP unit; India availability not checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-linksys-nas200",
+      "name": "Linksys NAS200",
+      "maker": "Linksys",
+      "model": "NAS200",
+      "revision": "",
+      "sector": "C",
+      "soc": "RDC R3210 (i486SX)",
+      "ram": "32 MB",
+      "storage": "8 MB NOR, 2x SATA",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "NAS200+ / nas200Updated / nas200Basic (Linux 6.12 Buildroot, beta)"
+      ],
+      "power": "",
+      "evidence": "hypothesis",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Linux 6.12 firmware with A/B updates verified only in QEMU i486/32 MB; real hardware bring-up still in progress per README."
+        }
+      ]
+    },
+    {
+      "id": "dev-netgear-stora-ms2000",
+      "name": "Netgear Stora (MS2000/MS2110)",
+      "maker": "Netgear",
+      "model": "Stora",
+      "revision": "MS2000/MS2110",
+      "sector": "C",
+      "soc": "Marvell 88F6281 (Kirkwood) 1 GHz",
+      "ram": "128 MiB",
+      "storage": "256 MiB NAND",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "OpenWrt 25.12.7 kirkwood netgear_stora (official target) + NAS build overlay"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "New CI build adds ksmbd SMB, WebDAV, wsdd2 and fan curve on top of the official OpenWrt target; the overlay itself is brand new and untested by others."
+        }
+      ]
+    },
+    {
+      "id": "dev-qnap-ts219pplus",
+      "name": "QNAP TS-219P+",
+      "maker": "QNAP",
+      "model": "TS-219P+",
+      "revision": "",
+      "sector": "C",
+      "soc": "Marvell Kirkwood 88F6282",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "featherNAS (young, one unit since 2026-12-24)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "featherNAS replaces QTS with a RAM-run file server and signed updates; final install step not yet done on any real NAS per README. SoC from general knowledge, not verified today."
+        }
+      ]
+    },
+    {
+      "id": "dev-apple-imac12x-2011",
+      "name": "Apple iMac12,1 / iMac12,2 (2011)",
+      "maker": "Apple",
+      "model": "iMac12,1 (820-3126) / iMac12,2 (820-2828)",
+      "revision": "",
+      "sector": "C",
+      "soc": "Intel Sandy Bridge (Ivy Bridge upgrade path)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "coreboot (native port, 2 boards)",
+        "patched Apple EFI r28/r29A"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "imac12x-ivy-firmware: coreboot and patched EFI enabling Ivy Bridge CPUs and AMD GCN MXM sleep/wake; 500+ flashes on bench; external SPI programmer mandatory; never cross-flash board numbers."
+        }
+      ]
+    },
+    {
+      "id": "dev-gigabyte-ga-z77x-ud5h-r11",
+      "name": "Gigabyte GA-Z77X-UD5H rev 1.1",
+      "maker": "Gigabyte",
+      "model": "GA-Z77X-UD5H",
+      "revision": "1.1",
+      "sector": "C",
+      "soc": "Intel Z77 (LGA1155 Sandy/Ivy)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "coreboot + MrChromebox EDK2 (3 patches on Gerrit)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Upstream-ready coreboot port with NVMe boot, DualBIOS tooling; blobs must come from own SPI dump."
+        }
+      ]
+    },
+    {
+      "id": "dev-gigabyte-b550-aorus-elite-v2-r10",
+      "name": "Gigabyte B550 AORUS ELITE V2 rev 1.0",
+      "maker": "Gigabyte",
+      "model": "B550 AORUS ELITE V2",
+      "revision": "1.0",
+      "sector": "C",
+      "soc": "AMD B550 (AM4, Ryzen 5000)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "coreboot + edk2/GRUB (boot switch alongside vendor BIOS)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Rare open AM4 desktop coreboot: tested on 5950X with PCIe Gen4, ReBAR, NVMe; no S3, no APUs, rev 1.2+ unsupported. Needs 1.8 V WSON-8 programmer. PSP still does RAM training."
+        }
+      ]
+    },
+    {
+      "id": "dev-intel-nuc6i5syh",
+      "name": "Intel NUC6i5SYH / SYK (NUC6i5SYB board)",
+      "maker": "Intel",
+      "model": "NUC6i5SYH",
+      "revision": "H81131-504",
+      "sector": "C",
+      "soc": "Intel Core i5-6260U (Skylake-U)",
+      "ram": "",
+      "storage": "8 MiB SPI flash",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "coreboot + EDK2 (MrChromebox UEFIPAYLOAD)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Runs on the NUC: Wi-Fi, NVMe, SATA, USB, BT, audio, fan curve, IR via userspace decoder; ~1.9 s warm boot; ME absent; SD reader not exposed. Internal flashing works without a clip. One developer, one unit."
+        }
+      ]
+    },
+    {
+      "id": "dev-cwwk-cw-adln-nas",
+      "name": "CWWK CW-ADLN-NAS (Twin Lake)",
+      "maker": "CWWK",
+      "model": "CW-ADLN-NAS",
+      "revision": "",
+      "sector": "C",
+      "soc": "Intel Twin Lake",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "coreboot + CrabEFI vboot images (tomfitzhenry, 2026-12-15)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Community coreboot build with test keys and mock secdata; BIOS-region-only image, must not be written over the whole SPI chip."
+        }
+      ]
+    },
+    {
+      "id": "dev-rainforest-eagle3",
+      "name": "Rainforest Automation EAGLE-3",
+      "maker": "Rainforest Automation",
+      "model": "EAGLE-3",
+      "revision": "",
+      "sector": "B",
+      "soc": "MediaTek MT7628AN",
+      "ram": "64 MiB",
+      "storage": "64 MiB SPI NOR",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "openwrt-eagle3 (OpenWrt 25.12.7 + local Zigbee SE bridge)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Cloudless OpenWrt with EZSP Smart Energy meter bridge to Home Assistant via MQTT. US utility hardware; not EAGLE-1/200."
+        }
+      ]
+    },
+    {
+      "id": "dev-jio-jiofiber-en7528-ont",
+      "name": "JioFiber ONT router (EcoNet EN7528 family)",
+      "maker": "Reliance Jio",
+      "model": "JioFiber ONT (EN7528 units; exact model per unit)",
+      "revision": "",
+      "sector": "C",
+      "soc": "EcoNet EN7528 (MIPS32)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "persistent LAN-only Dropbear SSH (jiofiber-ssh)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Project adds key-only LAN SSH to a unit the owner already has shell on, without touching the read-only rootfs. ISP-owned CPE: check your Jio terms before modifying. Exact model numbers covered not verified."
+        }
+      ]
+    },
+    {
+      "id": "dev-zyxel-pmg5617-r20b-airtel",
+      "name": "Zyxel PMG5617-R20B (Airtel GPON)",
+      "maker": "Zyxel",
+      "model": "PMG5617-R20B",
+      "revision": "V100ACCU0b9_RC",
+      "sector": "C",
+      "soc": "Realtek RTL9607C",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ZyExtend (on-stock add-on, beta)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "ZyExtend adds a dashboard and dual-band repeater on top of stock firmware on Airtel units; no NAND rewrite. ISP-owned CPE; beta."
+        }
+      ]
+    },
+    {
+      "id": "dev-nokia-aod311nk-airtel",
+      "name": "Nokia FastMile AOD311NK (Airtel 5G outdoor)",
+      "maker": "Nokia",
+      "model": "AOD311NK",
+      "revision": "R3 (R4 unverified)",
+      "sector": "C",
+      "soc": "ARMv7 (exact SoC not checked)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "AOD311NK Console (needs existing root)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Local dashboard (signal, bands, APN, IPA offload) for already-rooted units on Airtel R3 firmware; does not root the device itself."
+        }
+      ]
+    },
+    {
+      "id": "dev-lenovo-ideapad-slim3-chromebook-quigon",
+      "name": "Lenovo IdeaPad Slim 3 Chromebook (quigon)",
+      "maker": "Lenovo",
+      "model": "IdeaPad Slim 3 Chromebook",
+      "revision": "quigon",
+      "sector": "C",
+      "soc": "MediaTek Kompanio 540 (MT8189), Mali-G57",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Arch Linux ARM + Omarchy (zoan37)",
+        "quigon kernel patches reused by Permux"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Same Google skywalker baseboard as ASUS CM1406 (tarkin); its GPU, display, HDMI, vcodec and audio patches underpin Permux."
+        }
+      ]
     }
   ],
   "projects": [
@@ -20612,16 +21340,16 @@
       "name": "hw-harness",
       "url": "https://github.com/cschalle/hw-harness",
       "devices": [],
-      "stars": 258,
+      "stars": 263,
       "last_commit": "2026-10-14",
       "archived": false,
-      "momentum": "steady",
+      "momentum": "stalled",
       "works": "Used for a Plustek film scanner SANE backend and Intel IPU7+IMX471 camera fix",
       "ai_assisted": true,
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-11-19",
@@ -20634,6 +21362,10 @@
         {
           "date": "2026-11-25",
           "text": "Re-verified: No new commits since 2026-10-14."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Re-verified: 263 stars (was 258), no push since 2026-10-14."
         }
       ]
     },
@@ -20776,8 +21508,8 @@
       "name": "wire-pod",
       "url": "https://github.com/kercre123/wire-pod",
       "devices": [],
-      "stars": 850,
-      "last_commit": "2026-11-17",
+      "stars": 864,
+      "last_commit": "2026-12-28",
       "archived": false,
       "momentum": "steady",
       "works": "Production: local server replacing Anki/DDL Vector cloud",
@@ -20785,7 +21517,7 @@
       "score": 6,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-11-19",
@@ -20798,6 +21530,10 @@
         {
           "date": "2026-11-25",
           "text": "Re-verified: Alive; last push 2026-11-17."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Re-verified: 864 stars (was 850), pushed 2026-12-28 with bug-fix PR #573."
         }
       ]
     },
@@ -23237,7 +23973,7 @@
       "devices": [
         "dev-shark-matrix-vacuum"
       ],
-      "stars": 1,
+      "stars": 2,
       "last_commit": "2026-11-07",
       "archived": false,
       "momentum": "stalled",
@@ -23246,11 +23982,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-07."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Re-verified: 2 stars, no push since 2026-11-07."
         }
       ]
     },
@@ -23353,8 +24093,8 @@
       "name": "Tuyeasie",
       "url": "https://github.com/esauvisky/Tuyeasie",
       "devices": [],
-      "stars": 33,
-      "last_commit": "2026-11-24",
+      "stars": 200,
+      "last_commit": "2026-12-19",
       "archived": false,
       "momentum": "rising",
       "works": "Local-first Tuya onboarding for HA (BLE pairing, tuya-local import, ONVIF/RTSP cameras)",
@@ -23362,11 +24102,15 @@
       "score": 4,
       "confidence": "low",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-29. README not reviewed in depth."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Re-verified: 200 stars (was 33), v4.1.0 on 2026-12-19 adds bulk Wi-Fi moves and IP-change detection."
         }
       ]
     },
@@ -25568,8 +26312,8 @@
       "devices": [
         "dev-jio-jidu6j11-ax6000"
       ],
-      "stars": 25,
-      "last_commit": "2026-12-01",
+      "stars": 50,
+      "last_commit": "2026-12-29",
       "archived": false,
       "momentum": "rising",
       "works": "Daily per-SKU sysupgrade + initramfs images",
@@ -25577,11 +26321,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-12-02",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-12-02",
           "text": "Companion to openwrt/openwrt#26498 (open)."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "50 stars (was 25), 18 forks, pushed 2026-12-29."
         }
       ]
     },
@@ -36119,8 +36867,8 @@
       "devices": [
         "dev-zte-zx27913x-onts"
       ],
-      "stars": 52,
-      "last_commit": "2026-12-23",
+      "stars": 67,
+      "last_commit": "2026-12-30",
       "archived": false,
       "momentum": "rising",
       "works": "Releases for F7005MV3 / G7615AV5",
@@ -36128,11 +36876,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-30",
       "notes": [
         {
           "date": "2026-12-23",
           "text": "Modified ZWRT; Claude co-authored commits seen in search."
+        },
+        {
+          "date": "2026-12-30",
+          "text": "67 stars (was 52), pushed 2026-12-30."
         }
       ]
     },
@@ -40199,6 +40951,697 @@
           "text": "503 stars, pushed 2026-10-02; credited by esp32-sdr-rs."
         }
       ]
+    },
+    {
+      "id": "proj-github-heroicus-ferroos",
+      "name": "FerroOS",
+      "url": "https://github.com/Heroicus/FerroOS",
+      "devices": [
+        "dev-zte-zx27913x-onts"
+      ],
+      "stars": 21,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "10G ONT router OS, release 6.1.5",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-27 (continues the ZWRT-G100S-17N3 line). Claims unverified by third parties."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-1948067484-zwrt-uboot-oneclick",
+      "name": "ZWRT U-Boot one-click (Windows)",
+      "url": "https://github.com/1948067484/zwrt-uboot-oneclick",
+      "devices": [
+        "dev-zte-zx27913x-onts"
+      ],
+      "stars": 27,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "U-Boot installer for 30 ZWRT models, refuses on model mismatch",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mineogo-jidu-jbr3ak",
+      "name": "airfiber jbr3ak",
+      "url": "https://github.com/MINEOGO/JIDU-JBR3AK",
+      "devices": [
+        "dev-jio-jidu6j11-ax6000"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android app: owner root SSH + router panel for JIDU 6J01/6J11",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-25. Leaves passwordless root on LAN until changed."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-kaushikieeee-jiofiber-ssh",
+      "name": "JioFiber Dropbear SSH",
+      "url": "https://github.com/kaushikieeee/jiofiber-ssh",
+      "devices": [
+        "dev-jio-jiofiber-en7528-ont"
+      ],
+      "stars": 4,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Key-only LAN SSH, verified on one unit",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-21."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ac001-labs-zyextend",
+      "name": "ZyExtend",
+      "url": "https://github.com/AC001-Labs/ZyExtend",
+      "devices": [
+        "dev-zyxel-pmg5617-r20b-airtel"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-20",
+      "archived": false,
+      "momentum": "steady",
+      "works": "On-stock dashboard + repeater, beta",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-20."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-biswajr-nokia-aod311nk-console",
+      "name": "Nokia AOD311NK Console",
+      "url": "https://github.com/biswajr/Nokia-AOD311NK-Console",
+      "devices": [
+        "dev-nokia-aod311nk-airtel"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-22",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Local 5G stats dashboard for rooted units",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-21; v1.0.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sankalprai224-jiofi-m2-hacking",
+      "name": "JioFi M2 research workspace",
+      "url": "https://github.com/Sankalprai224/jiofi-m2-hacking",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-21",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Agent workspace only; no results published",
+      "ai_assisted": true,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "README is an agent task scaffold; no demonstrated result."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-chloezoey-rt-ax55-openwrt",
+      "name": "RT-AX55 OpenWrt",
+      "url": "https://github.com/ChloeZoey/RT-AX55-OpenWrt",
+      "devices": [
+        "dev-asus-rt-ax55-v1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Boots, Ethernet + Wi-Fi AP/client work on one router",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-29; README says mostly vibecoded with an AI model, little human review."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mlody1212-openwrt-archer-ax73-gx90",
+      "name": "OpenWrt Archer AX73/GX90",
+      "url": "https://github.com/mlody1212/openwrt-archer-ax73-gx90",
+      "devices": [
+        "dev-tplink-archerax73-v1",
+        "dev-tplink-archer-gx90-v1"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Partial: radios missing",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-27; source only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-veranson-cyber-openwrt-rtl8197d",
+      "name": "OpenWrt 25.12 for RTL8197D",
+      "url": "https://github.com/veranson-cyber/openwrt-rtl8197d",
+      "devices": [
+        "dev-beeline-smartbox-one",
+        "dev-beeline-smartbox-n300"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Images published; DSA + HW NAT",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-25; Linux 6.18.68."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fritech2-router-installer",
+      "name": "IPQ50xx OpenWrt router-installer",
+      "url": "https://github.com/fritech2/router-installer",
+      "devices": [
+        "dev-ruijie-rg-ma3063"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Scripted dual-slot install with full backup",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-27."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mohikhwan-ruijie-rg-ma3063-dashboard",
+      "name": "Ruijie RG-MA3063 dashboard",
+      "url": "https://github.com/mohikhwan/ruijie-rg-ma3063-dashboard",
+      "devices": [
+        "dev-ruijie-rg-ma3063"
+      ],
+      "stars": 13,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Web UI on stock OpenWrt stack",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-25."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-crysister-bcm685xx-factory",
+      "name": "bcm685xx-factory",
+      "url": "https://github.com/crysister/bcm685xx-factory",
+      "devices": [],
+      "stars": 10,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Rust factory-partition backup/generator for BCM68560/6858/6855 ONTs",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-26; excludes credentials by design."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-krazy998-openwrt-eagle3",
+      "name": "EAGLE-3 OpenWrt + Smart Energy bridge",
+      "url": "https://github.com/Krazy998/openwrt-eagle3",
+      "devices": [
+        "dev-rainforest-eagle3"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Cloudless meter bridge to HA",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-29."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-turajbjt-nas200plus",
+      "name": "NAS200+",
+      "url": "https://github.com/turajbjt/nas200Plus",
+      "devices": [
+        "dev-linksys-nas200"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "QEMU-verified only",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Siblings nas200Updated and nas200Basic created 2026-12-23/25."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ozerkov-k-openwrt-stora",
+      "name": "OpenWrt Netgear Stora NAS build",
+      "url": "https://github.com/ozerkov-k/openwrt-stora",
+      "devices": [
+        "dev-netgear-stora-ms2000"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "CI ImageBuilder overlay",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-30."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-andre-cmd-rgb-feathernas",
+      "name": "featherNAS",
+      "url": "https://github.com/Andre-cmd-rgb/feathernas",
+      "devices": [
+        "dev-qnap-ts219pplus"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Running on one NAS since 2026-12-24",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-permuxlinux-permux",
+      "name": "Permux",
+      "url": "https://github.com/permuxlinux/permux",
+      "devices": [
+        "dev-asus-chromebook-cm1406-tarkin",
+        "dev-lenovo-ideapad-slim3-chromebook-quigon"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debian 13 desktop with GPU, video decode, audio, suspend",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-22; README credits Claude-assisted development."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-vinzlehacker-skywalker-arch",
+      "name": "skywalker-arch",
+      "url": "https://github.com/VINZlehacker/skywalker-arch",
+      "devices": [
+        "dev-asus-chromebook-cm1406-tarkin"
+      ],
+      "stars": 7,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Arch dual-boot; OpenGL 3.1; no BT",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-24."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zoan37-lenovo-slim3-chromebook-omarchy",
+      "name": "Lenovo Slim 3 Chromebook Omarchy",
+      "url": "https://github.com/zoan37/lenovo-slim3-chromebook-omarchy",
+      "devices": [
+        "dev-lenovo-ideapad-slim3-chromebook-quigon"
+      ],
+      "stars": 5,
+      "last_commit": "2026-10-13",
+      "archived": false,
+      "momentum": "stalled",
+      "works": "Arch Linux ARM + Omarchy on quigon",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-10-08; found via Permux credits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-protocold-imac12x-ivy-firmware",
+      "name": "iMac12,x Ivy firmware",
+      "url": "https://github.com/protocold/imac12x-ivy-firmware",
+      "devices": [
+        "dev-apple-imac12x-2011"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Bench-proven coreboot + patched EFI",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-22."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-daniel-rudnicki-ga-z77x-ud5h-coreboot",
+      "name": "GA-Z77X-UD5H coreboot",
+      "url": "https://github.com/daniel-rudnicki/ga-z77x-ud5h-coreboot",
+      "devices": [
+        "dev-gigabyte-ga-z77x-ud5h-r11"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "coreboot + EDK2 on live hardware; 3 patches on Gerrit",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-27."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-24bit192khz-b550-coreboot",
+      "name": "b550-coreboot",
+      "url": "https://github.com/24bit192kHz/b550-coreboot",
+      "devices": [
+        "dev-gigabyte-b550-aorus-elite-v2-r10"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Boots Linux on 5950X",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-23."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-st3p40-nuc6i5syh-coreboot",
+      "name": "NUC6i5SYH coreboot",
+      "url": "https://github.com/St3p40/nuc6i5syh-coreboot",
+      "devices": [
+        "dev-intel-nuc6i5syh"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Runs on the NUC",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-28."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-tomfitzhenry-coreboot",
+      "name": "coreboot APU2/APU3/CWWK + CrabEFI",
+      "url": "https://github.com/tomfitzhenry/coreboot",
+      "devices": [
+        "dev-cwwk-cw-adln-nas"
+      ],
+      "stars": null,
+      "last_commit": "2026-12-15",
+      "archived": false,
+      "momentum": "steady",
+      "works": "vboot images with test keys",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Release apu2-apu3-cwwk-crabefi-2026-12-15."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-imetn-homelab-os",
+      "name": "HomeLab OS",
+      "url": "https://github.com/imetn/homelab-os",
+      "devices": [
+        "dev-xiaomi-be6500pro-rd08"
+      ],
+      "stars": 1201,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "OpenWrt gateway console with rollback guard and opt-in MCP",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-23; 1,201 stars in 7 days; README tells users to have an AI assistant adapt it."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-reffixx-linkwrt",
+      "name": "LinkWRT",
+      "url": "https://github.com/REFFIXX/LinkWRT",
+      "devices": [
+        "dev-glinet-gl-mt6000"
+      ],
+      "stars": 21,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Stock OpenWrt + LinkUI for GL.iNet",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-28; renames the Milk firmwares."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-alanhc-openbmc-agent-port",
+      "name": "openbmc-agent-port",
+      "url": "https://github.com/alanhc/openbmc-agent-port",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "AI agent ports an OpenBMC driver 6.6 to 6.12 to 6.18, QEMU-verified",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Created 2026-12-29. Driver touches no real hardware."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-lemurdaniel-claude-unwire",
+      "name": "claude-unwire",
+      "url": "https://github.com/LemurDaniel/claude-unwire",
+      "devices": [],
+      "stars": 0,
+      "last_commit": null,
+      "archived": false,
+      "momentum": "steady",
+      "works": "Read-only web-UI API mapper to OpenAPI, v0.6.0 prototype",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "notes": [
+        {
+          "date": "2026-12-30",
+          "text": "Tested on mock router and Gitea, not real routers."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -40838,6 +42281,20 @@
       "title": "SwitchBot K11+ 120 s Wi-Fi retry timer patch",
       "date": "2026-12-22",
       "first_seen": "2026-12-29"
+    },
+    {
+      "id": "disc-openwrt-25-12-7-release",
+      "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
+      "title": "OpenWrt 25.12.7 service release (adds TP-Link Deco M5 v1-v3, Festa F52-Outdoor v1)",
+      "date": "2026-12-21",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "disc-github-tomfitzhenry-crabefi-release",
+      "url": "https://github.com/tomfitzhenry/coreboot/releases/tag/apu2-apu3-cwwk-crabefi-2026-12-15-0d20346e",
+      "title": "coreboot + CrabEFI images for APU2/APU3 and CWWK CW-ADLN-NAS",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-30"
     }
   ]
 }

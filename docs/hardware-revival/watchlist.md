@@ -1,6 +1,6 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-29_
+_Updated 2026-12-30_
 
 | Device | SoC | What it unlocks | India price | Priority | Last verified |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ _Updated 2026-12-29_
 | MagCubic HY310 / HY300PRO-G-EU / L018 projectors (Allwinner H713) | Allwinner H713 (sun50iw12p1), Mali GPU | H713 Linux v0.97-beta (mainline Linux 6.18, Debian 13, Kodi) | not checked | high | 2026-12-13 |
 | Amazon Echo Show 5 (2nd gen, 2021) | MediaTek MT8163 | LineageOS 18.1, TECHO5 (Alpine Linux + Go daemon, HA voice satellite) | not checked | high | 2026-12-14 |
 | Amazon Echo Show 8 (2nd gen, 2021) | MediaTek MT8183 (4xA73+4xA53) | TECHO5 ATHENA on 64-bit mainline Linux 6.18, linux-amazon-echo 7.2.13 kernels | not checked | high | 2026-12-14 |
-| JioRouter AX6000 (JIDU6J11 series) | Qualcomm IPQ9554 (4x Cortex-A73, 1488 MHz fused on one unit) | OpenWrt (PR #26498, unmerged), jidu6j11-openwrt daily snapshots, jidu6411-nas-firmware, MAXNET (unverified) | not checked | high | 2026-12-09 |
+| JioRouter AX6000 (JIDU6J11 series) | Qualcomm IPQ9554 (4x Cortex-A73, 1488 MHz fused on one unit) | OpenWrt (PR #26498, unmerged), jidu6j11-openwrt daily snapshots, jidu6411-nas-firmware, MAXNET (unverified), JIDU-JBR3AK (root SSH + control app) | not checked | high | 2026-12-30 |
 | Ola Electric S1 Pro Gen 1 (Android dashboard) | Qualcomm SDM450 per ola-s1-pro-gen1 (S1Mods README says APQ8009; conflicting) | OpenDash, ola-dash-sdk 0.1, OlaMate, S1Mods | not checked | high | 2026-12-05 |
 | ZOYI ZT703S handheld oscilloscope multimeter | STMicro STM32H7 (per OpenOSC vendor tree) | OpenOSC v0.9.x (scope, DMM, generator, SCPI, protocol decoders incl. CAN FD/I2C/SPI/UART/DMX512, Bode) | not checked | high | 2026-12-06 |
 | Nokia G-2425G-A GPON ONT (Tata Play Fiber / Airtel) | EcoNet EN7528 (MIPS 1004Kc) | g2425g-openwrt (OpenWrt main, Linux 6.18, GPON PPPoE, FXS SIP) | not checked | high | 2026-12-09 |
@@ -41,6 +41,7 @@ _Updated 2026-12-29_
 | JD DingDong mini2 smart speaker | MediaTek MT8516 (4x Cortex-A35) | mt8516-speaker-firmware (root/ADB/SSH via unsigned userdata partition) | not checked | medium | 2026-12-01 |
 | Sophos XGS 2300 firewall | x86 host + Marvell OCTEON TX NPU on PCIe (177d:a300) | pfSense CE + xgs_octep, Linux xgs-octeon-linux | not checked | medium | 2026-12-02 |
 | QNAP TS-328 | Realtek RTD1296 (4x Cortex-A53) | ts328-unchained (Linux 6.18 + Debian 12) | not checked | medium | 2026-12-02 |
+| ASUS Chromebook CM1406 | MediaTek MT8189 (Kompanio 540), Mali-G57 MC2 | Kali ARM64 USB scripts (untested on hardware), Permux (Debian 13, Panfrost/PanVK, hw video decode), skywalker-arch (Arch Linux ARM dual-boot) | not checked | medium | 2026-12-30 |
 | DJI Goggles N3 | not verified (Verisilicon vc8000e/vc8000d codec blocks) | N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods), OpenDJI (ADB root, Sparrow2 SDR, analog RX), OpenOFDM (extremely experimental, fw 0900) | not checked | medium | 2026-12-24 |
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO), T100-LiDAR (sdcnm, gandizm), mid360-agras-tools | not checked | medium | 2026-12-03 |
 | Ola Electric S1 Pro Gen 2 (Android dashboard) | Qualcomm Snapdragon 625 (msm8953) per S1Mods | S1Mods, OpenDash (beta) | not checked | medium | 2026-12-05 |
@@ -111,7 +112,7 @@ _Updated 2026-12-29_
 | Xiaomi Mi Robot Vacuum-Mop Essential (MJSTG1) | ESP32 (Wi-Fi module) + Amicro motion controller | IoT-Liberator Xiaomi-ESP32-Matter 0.9.2 (Matter RVC), XDUMPER BLE flash backup | not checked | medium | 2026-12-24 |
 | Xiaomi Mi Air Purifier 3H | ESP32 (Wi-Fi) + STM32F412RE controller | IoT-Liberator Xiaomi-ESP32-Matter, Xiaomi-STM32-Embassy (Rust controller fw), XDUMPER | not checked | medium | 2026-12-24 |
 | NIIMBOT D110 thermal label printer (fw 13.15) | YiCHiP YC3121 (ARM Cortex-M) | niimbot-d110-rfid-unlock (1-byte patch removes RFID consumable lock, Error 20) | not checked | medium | 2026-12-25 |
-| Datalogic Memor 10 (dl35eu) enterprise handheld | MediaTek MT6763 (Helio P23) | memor10-a9-fix (kernel capacity patch, A10->A9 cross-flash) | not checked | medium | 2026-12-25 |
+| Datalogic Memor 10 (dl35eu) enterprise handheld | MediaTek MT6763 (Helio P23) | memor10-a9-fix (kernel capacity patch, A10-A9 cross-flash) | not checked | medium | 2026-12-25 |
 | Hanshow Stellar M3 2.13-inch BWR ESL (low-res, CC2640R2F) | TI CC2640R2F | OpenEink Stack, Hanshow-CC2640-InkTag (ink-tag port) | not checked | medium | 2026-12-25 |
 | Jinyun Reypu RP-13S-35A-007 13S e-scooter BMS | STM32F072 + TI bq76940 | rp-13s-35a-007-custom-fw (standalone BMS) | not checked | medium | 2026-12-26 |
 | Magcubic HY320F 'M' projector (Allwinner H726, Android 14) | Allwinner H726 (FEL id 0x1911) | hy320f-root (Magisk + boot launcher module) | not checked | medium | 2026-12-27 |
@@ -120,6 +121,8 @@ _Updated 2026-12-29_
 | Amazon Echo Pop (1st gen, 2023, churro, C2H4R9) | MediaTek (per techo5-dot) | t, e, c, h, o, 5, -, d, o, t,  , (, H, A,  , v, o, i, c, e,  , s, a, t, e, l, l, i, t, e, ) | not checked | medium | 2026-12-28 |
 | Xiaomi Redmi Pad (yunluo) | MediaTek Helio G99 (MT8781/MT6789) | L, i, n, u, x,  , 7, ., 4,  , +,  , L, i, n, e, a, g, e, O, S,  , 2, 4,  , o, n,  , m, a, i, n, l, i, n, e,  , k, e, r, n, e, l | not checked | medium | 2026-12-28 |
 | Sonoff Zigbee Bridge Pro (ZBBridge-P) | ESP32 + Zigbee module | NamiBridge32, Tasmota | not checked | medium | 2026-12-29 |
+| ASUS RT-AX55 (AX1800) | Broadcom BCM6755 | RT-AX55-OpenWrt 0.1.0 (unofficial, build-it-yourself) | not checked | medium | 2026-12-30 |
+| Lenovo IdeaPad Slim 3 Chromebook (quigon) | MediaTek Kompanio 540 (MT8189), Mali-G57 | Arch Linux ARM + Omarchy (zoan37), quigon kernel patches reused by Permux | not checked | medium | 2026-12-30 |
 | Sunmi V2 handheld Android POS | MediaTek (exact part not verified) | Magisk-rooted stock (Android 7.1), TWRP (requires root) | not checked | medium | 2026-11-29 |
 | QUBO Q400 smart air purifier |  | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 2026-12-26 |
 | Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 2026-11-26 |
@@ -131,3 +134,7 @@ _Updated 2026-12-29_
 | NoiseFit Curve Calling smartwatch | not documented | noisefit-offline companion app (APRICOT BLE protocol) | not checked | medium | 2026-12-08 |
 | Honeywell EDA51 enterprise handheld | not verified (aboot partitions suggest Qualcomm) | Magisk 31.1 root (stock) | not checked | medium | 2026-12-18 |
 | Qubo 10A Smart Plug HSP02 | ESP32 + metering IC | QOmeter (offline BLE app; stock firmware) | not checked | medium | 2026-12-22 |
+| Intel NUC6i5SYH / SYK (NUC6i5SYB board) | Intel Core i5-6260U (Skylake-U) | coreboot + EDK2 (MrChromebox UEFIPAYLOAD) | not checked | medium | 2026-12-30 |
+| JioFiber ONT router (EcoNet EN7528 family) | EcoNet EN7528 (MIPS32) | persistent LAN-only Dropbear SSH (jiofiber-ssh) | not checked | medium | 2026-12-30 |
+| Zyxel PMG5617-R20B (Airtel GPON) | Realtek RTL9607C | ZyExtend (on-stock add-on, beta) | not checked | medium | 2026-12-30 |
+| Nokia FastMile AOD311NK (Airtel 5G outdoor) | ARMv7 (exact SoC not checked) | AOD311NK Console (needs existing root) | not checked | medium | 2026-12-30 |
