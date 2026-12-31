@@ -4234,5 +4234,53 @@
   {
     "app": "insightsoftware Spreadsheet Server (ERP-linked GXL report workbooks in Excel); Jet Reports desktop NL/NF/GL workbooks as a second connector",
     "date_seen": "2026-12-27"
+  },
+  {
+    "app": "Print-style report exports in Excel / Google Sheets ('Report Untangler'): grouped, subtotalled, merged-header reports turned into flat pivot-ready tables, as a plain-language replacement for Altair Monarch-style report mining",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Adobe Illustrator + InDesign: client-corrections layer ('Amends Operator': marked-up PDF proofs, emails and Word notes applied to the live artwork)",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Excel 13-week cash flow forecast (direct method, weekly rolling) fed from QuickBooks Online or Xero: 'Cash Desk'",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Label, barcode and badge sheets from a spreadsheet ('Label Sheet Operator'): Word Mailings > Labels as the app people have, with gLabels (gLabels-qt) as the open-source engine",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Azure Logic Apps (Consumption + Standard): failed-run forensics and safe bulk replay ('Run Doctor')",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Schedule documents into Outlook and Google Calendar ('Schedule Loader'): rosters, fixtures, timetables, term dates and course plans kept in Excel, Word or PDF, loaded and then re-synced when version 2 arrives",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Declarative Lookup Rollup Summaries (DLRS) for Salesforce: 'Rollup Operator'",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Google Sheets performance doctor ('Sheet Speed Operator'): finds why a sheet is slow and rewrites the formulas without changing results",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Shopify fulfillment orders: holds, location assignment, splits and rerouting: 'Stuck Order Desk'",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Dynamics 365 / Dataverse solution layers: 'Why didn't my deployment show up?' Layer Doctor",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Tableau accessibility remediation: whole-site WCAG fix-up of workbooks (Tableau Cloud/Server)",
+    "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Business Central Financial Reports (row and column definitions, formerly Account Schedules), with Management Reporter / FRx definitions as the migration input: 'Statement Builder'",
+    "date_seen": "2026-12-31"
   }
 ]
