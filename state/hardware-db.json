@@ -125,7 +125,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-19",
@@ -138,6 +138,10 @@
         {
           "date": "2026-12-10",
           "text": "MATERIAL: mova-local-ha (created 2026-12-05) runs a MOVA V50 Ultra (fw 4.3.9) fully local on stock firmware, no root: the add-on stands in for the cloud via DNS overrides, ~150 HA entities, live camera. Catch: needs a TLS chain under the vendor root, which the repo does not supply or explain. Other MOVA/Dreame models untried."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "MATERIAL: Valetudo 2026.12.0 (2026-12-15) adds V50/Z60 quirks (turbo fan speed, more quirks) after Nov model-ID additions and Wi-Fi docs fix."
         }
       ]
     },
@@ -170,7 +174,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-19",
@@ -179,6 +183,10 @@
         {
           "date": "2026-11-25",
           "text": "Re-verified: no change (Valetudo still 2026.10.0; cyberdog_ros2 still stalled)."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Related: Besenrein (2026-11-29) Rust Valetudo replacement targets sibling J15 Max Ultra."
         }
       ]
     },
@@ -3443,11 +3451,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-26",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-26",
           "text": "cozmo-stack reconstructs Anki transport + 161-message catalog from libcozmoEngine.so; cozmo-roverd (2026-11-22) bridges Cozmo into MultiRoombaRover via PyCozmo."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "cozmo-desk-assistant (2026-12-26): Claude-built pycozmo desk assistant with offline voice and charger self-parking."
         }
       ]
     },
@@ -3483,11 +3495,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-26",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-26",
           "text": "MBot (created 2026-11-24) streams raw audio from all 4 mics before the wake-word gate via an on-robot shim; Claude or Ollama drives behaviour."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "WallyOS (2026-12-20, 12 stars, v1.4.7 2026-12-30): personal WireOS-based firmware with HA companion integration."
         }
       ]
     },
@@ -5564,7 +5580,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-12-03",
@@ -5577,6 +5593,10 @@
         {
           "date": "2026-12-24",
           "text": "MATERIAL: OpenOFDM v0.2.3 (2026-12) decodes HDZero 5.8 GHz digital video on the goggles' own radio, flown; +15 dB LNA fix. fpvOS mod links an AR8030 air unit on the bench. tinkerglass now 319 stars, v0.4.0."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "MATERIAL: IM-TAP (created 2026-12-17) taps the O4 air unit's native H.264/H.265 stream (60+ Mbit/s, 1440x1080, no OSD) over USB-C; experimental root mod."
         }
       ]
     },
@@ -5613,7 +5633,7 @@
       "confidence": "medium",
       "status": "watching",
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-12-03",
@@ -5626,6 +5646,10 @@
         {
           "date": "2026-12-24",
           "text": "MATERIAL: OpenOFDM v0.2.3 adds extremely experimental N3 support (fw 0900, E3T narrowband 540p60), test-flown, glitchy."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "dji-n3-adb-keypad (2026-12-29): remote 5D-button control over existing root ADB, fw V01.00.0900."
         }
       ]
     },
@@ -21158,6 +21182,435 @@
           "text": "Same Google skywalker baseboard as ASUS CM1406 (tarkin); its GPU, display, HDMI, vcodec and audio patches underpin Permux."
         }
       ]
+    },
+    {
+      "id": "dev-qihoo-360-s7",
+      "name": "Qihoo 360 S7 robot vacuum",
+      "maker": "Qihoo 360",
+      "model": "S7",
+      "revision": "",
+      "sector": "D",
+      "soc": "Rockchip RK3308 (4x Cortex-A35)",
+      "ram": "256 MB DDR3",
+      "storage": "128 MB SLC NAND (TC58NVG0S3HTA00)",
+      "connectivity": "Wi-Fi RTL8189FS",
+      "interfaces": [
+        "Micro-USB (MaskROM)",
+        "UART"
+      ],
+      "bootloader": "U-Boot 2017.09, bootdelay=0",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Root via MaskROM (qihoo-360-s7-hacking)",
+        "Local Go webapp with MQTT/HA (same repo)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "MaskROM by shorting NAND I/O1 (pin 29) to GND; rkdeveloptool backup; Camsense X1 lidar on ttyS1 documented; MCU protocol documented. One unit; MaskROM reads may return 0xCC for rootfs."
+        }
+      ]
+    },
+    {
+      "id": "dev-dreame-d10plus-gen2-rld32gd",
+      "name": "Dreame D10 Plus Gen 2 (RLD32GD, dreame.vacuum.r2423)",
+      "maker": "Dreame",
+      "model": "D10 Plus Gen 2",
+      "revision": "RLD32GD fw 4.3.3_1438",
+      "sector": "D",
+      "soc": "Allwinner R328",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "debug socket UART",
+        "USB FEL"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Dream-Vacuum-Unbrick-Unlock (patched xfel, U-Boot, error-30 patch)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "One bricked robot revived via FEL with patched xfel (stock xfel damages odd blocks on this NAND); false 'error 30' fan fault patched. Tested on one unit only."
+        }
+      ]
+    },
+    {
+      "id": "dev-eureka-j15maxultra",
+      "name": "Eureka (Midea) J15 Max Ultra",
+      "maker": "Eureka / Midea",
+      "model": "J15 Max Ultra",
+      "revision": "",
+      "sector": "D",
+      "soc": "not stated in repo",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Valetudo",
+        "Besenrein (Rust replacement, beta)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Besenrein runs on one J15 at ~6.6-8.8 MB RSS vs Valetudo's ~83 MB; signed rollback updates. Sibling of dev-eureka-j15max."
+        }
+      ]
+    },
+    {
+      "id": "dev-dreame-h11-gd32f303",
+      "name": "Dreame H11 wet/dry floor washer",
+      "maker": "Dreame",
+      "model": "H11",
+      "revision": "",
+      "sector": "D",
+      "soc": "GigaDevice GD32F303RCT6 + Nuvoton MS51TC0AE BMS",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "SWD",
+        "UART4 9600 8N1"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "none (firmware dumps + RE notes)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "SWD open, RDP off; BMS ICP unlocked. E3 fault traced to telemetry bytes stuck at 0xFF; patch masks E3 but dock signal PA4 never goes high. Unsolved."
+        }
+      ]
+    },
+    {
+      "id": "dev-irobot-roomba-combo-j7plus",
+      "name": "iRobot Roomba Combo j7+ (sapphire)",
+      "maker": "iRobot",
+      "model": "Roomba Combo j7+",
+      "revision": "sapphire",
+      "sector": "D",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "roomba-local-bridge (local MQTT, dorita980 protocol)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "One-time cloud import of maps/rooms, then local MQTT control as HA add-on. Created 2026-12-28; mostly Claude-written."
+        }
+      ]
+    },
+    {
+      "id": "dev-towerpro-mg996r",
+      "name": "TowerPro MG996R hobby servo (and clones)",
+      "maker": "TowerPro / clones",
+      "model": "MG996R",
+      "revision": "",
+      "sector": "D",
+      "soc": "replacement board: WCH CH32V203F8U6 (RISC-V)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "TTL half-duplex bus up to 4 Mbps"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "MG996PRO (Dynamixel Protocol 2.0 bus servo conversion)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "high",
+      "score": 7,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "MG996PRO V1.0 board (2026-12-17) adds MT6701 magnetic encoder, current sensing, AT8236 driver; implements XL330-M288 control table. Builder video claims ~28 CNY per servo."
+        }
+      ]
+    },
+    {
+      "id": "dev-lego-ev3-31313",
+      "name": "LEGO MINDSTORMS EV3 brick (31313)",
+      "maker": "LEGO",
+      "model": "MINDSTORMS EV3",
+      "revision": "31313",
+      "sector": "D",
+      "soc": "not verified today",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "USB",
+        "Bluetooth",
+        "SD",
+        "4 motor + 4 sensor ports"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "ev3dev",
+        "Bricked OS (Linux 7.3.1, SD boot)",
+        "EV3 Lab in browser (OpenSilver port, WIP)"
+      ],
+      "power": "",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Bricked OS boots Linux 7.3.1 from SD, stock firmware kept; Python/Java/C++ API, VS Code/IntelliJ, Android remote. SoC/RAM and used-market availability not verified today."
+        }
+      ]
+    },
+    {
+      "id": "dev-dji-goggles-integra",
+      "name": "DJI Goggles Integra",
+      "maker": "DJI",
+      "model": "Goggles Integra",
+      "revision": "",
+      "sector": "D",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "IM-TAP (native O4 stream over USB, root mod)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "IM-TAP passes the drone's untouched H.264/H.265 stream (up to 50 Mbit/s) over USB after a one-time SD bootstrap. Experimental, AI-assisted repo."
+        }
+      ]
+    },
+    {
+      "id": "dev-generic-e88-wifi-drone",
+      "name": "E88-class foldable Wi-Fi toy drone",
+      "maker": "generic (China)",
+      "model": "E88",
+      "revision": "",
+      "sector": "D",
+      "soc": "not stated",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "drone-gps-free (Mac-side optical-flow position hold)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "UDP 8090 control, 8080 video. Belly-camera optical-flow hold kept within ~13 cm for up to 46 s (author's figures, height assumed). Last test hit an obstacle."
+        }
+      ]
+    },
+    {
+      "id": "dev-dreame-l10-lds-lidar",
+      "name": "Dreame L10 / Roborock S8 Plus / Red RV-RL6100S LDS lidar module",
+      "maker": "Dreame / Roborock (OEM)",
+      "model": "LDS module",
+      "revision": "",
+      "sector": "D",
+      "soc": "n/a",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "UART 115200"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "dreame-roborock-lds-lidar-ros2 (Python driver, protocol doc)"
+      ],
+      "power": "",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "UART 115200 protocol verified on a Dreame L10 module; encoder calibration published. ROS 2 node is roadmap, not done."
+        }
+      ]
+    },
+    {
+      "id": "dev-segway-ninebot-x3-display",
+      "name": "Segway-Ninebot X3-series scooter dashboard (G3 / GT3 / ZT3)",
+      "maker": "Segway-Ninebot",
+      "model": "G3 / GT3 / ZT3",
+      "revision": "",
+      "sector": "F",
+      "soc": "n/a",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "x3_SendWay (VESC package, untested)"
+      ],
+      "power": "",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "v0.1-alpha 'statically verified, untested' VESC LispBM package that keeps the stock X3 dash over CAN with a VESC replacing the stock ESC."
+        }
+      ]
     }
   ],
   "projects": [
@@ -21172,8 +21625,8 @@
         "dev-eureka-j15max",
         "dev-dreame-l40ultra-r2492"
       ],
-      "stars": 10126,
-      "last_commit": "2026-11-21",
+      "stars": 10223,
+      "last_commit": "2026-12-28",
       "archived": false,
       "momentum": "steady",
       "works": "Production: local-only cloud replacement for supported vacuums",
@@ -21181,7 +21634,7 @@
       "score": 8,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-19",
@@ -21206,6 +21659,10 @@
         {
           "date": "2026-12-10",
           "text": "Re-verified: 10,126 stars, 547 forks, last commit 2026-11-21, latest tag 2026.10.0. No change."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "MATERIAL: release 2026.12.0 tagged 2026-12-15 (first since 2026.10.0): MOVA V50/Z60 quirks incl. turbo fan speed, more Dreame error codes, PWA fix with basic auth, L/Z10 replacement-PCB note. 10,223 stars, pushed 2026-12-28."
         }
       ]
     },
@@ -21509,7 +21966,7 @@
       "url": "https://github.com/kercre123/wire-pod",
       "devices": [],
       "stars": 864,
-      "last_commit": "2026-12-28",
+      "last_commit": "2026-12-29",
       "archived": false,
       "momentum": "steady",
       "works": "Production: local server replacing Anki/DDL Vector cloud",
@@ -21517,7 +21974,7 @@
       "score": 6,
       "confidence": "high",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-30",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-19",
@@ -21534,6 +21991,10 @@
         {
           "date": "2026-12-30",
           "text": "Re-verified: 864 stars (was 850), pushed 2026-12-28 with bug-fix PR #573."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Re-verified: 864 stars, pushed 2026-12-29."
         }
       ]
     },
@@ -21663,13 +22124,13 @@
       "stars": 739,
       "last_commit": "2023-12-12",
       "archived": false,
-      "momentum": "stalled",
+      "momentum": "dead",
       "works": "Partial open ROS 2 stack",
       "ai_assisted": false,
       "score": 4,
       "confidence": "medium",
       "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-19",
@@ -21678,6 +22139,10 @@
         {
           "date": "2026-11-25",
           "text": "Re-verified: Still stalled; last push 2023-12-12, not archived."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Re-verified: still 739 stars, last push 2023-12-12; dead upstream."
         }
       ]
     },
@@ -24001,8 +24466,8 @@
       "devices": [
         "dev-wyze-camv3-t31"
       ],
-      "stars": 1,
-      "last_commit": "2026-11-24",
+      "stars": 2,
+      "last_commit": "2026-12-25",
       "archived": false,
       "momentum": "rising",
       "works": "Detector runs on T31/T41; not yet wired into raptor",
@@ -24010,11 +24475,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-11-23."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Re-verified: 2 stars, pushed 2026-12-25."
         }
       ]
     },
@@ -24049,8 +24518,8 @@
       "name": "UnTuyaOS3 Home Assistant app",
       "url": "https://github.com/seb5594/Home-Assistant-UnTuyaOS3-App",
       "devices": [],
-      "stars": 0,
-      "last_commit": "2026-11-20",
+      "stars": 2,
+      "last_commit": "2026-12-21",
       "archived": false,
       "momentum": "steady",
       "works": "1 worked, 1 partly, 1 accepted, 1 rejected",
@@ -24058,11 +24527,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-10-27, v1.0.5. Only AR9271 adapter has flashed."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Re-verified: 2 stars, pushed 2026-12-21."
         }
       ]
     },
@@ -24071,7 +24544,7 @@
       "name": "UnTuyaOS3",
       "url": "https://github.com/tuya-cloudcutter/UnTuyaOS3",
       "devices": [],
-      "stars": 11,
+      "stars": 20,
       "last_commit": "2026-10-30",
       "archived": false,
       "momentum": "steady",
@@ -24080,11 +24553,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24",
+      "last_verified": "2026-12-31",
       "notes": [
         {
           "date": "2026-11-24",
           "text": "Created 2026-02-07. Exploit by kuba2k2."
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Re-verified: 20 stars, no push since 2026-10-30."
         }
       ]
     },
@@ -41642,6 +42119,481 @@
           "text": "Tested on mock router and Gitea, not real routers."
         }
       ]
+    },
+    {
+      "id": "proj-github-roccstar17-qihoo-360-s7-hacking",
+      "name": "qihoo-360-s7-hacking",
+      "url": "https://github.com/Roccstar17/qihoo-360-s7-hacking",
+      "devices": [
+        "dev-qihoo-360-s7"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Root via MaskROM + docs + local webapp; one unit",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-13; 4 commits; RK3308 loader included."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hudden01-dream-vacuum-unbrick-unlock",
+      "name": "Dream-Vacuum-Unbrick-Unlock",
+      "url": "https://github.com/hudden01/Dream-Vacuum-Unbrick-Unlock",
+      "devices": [
+        "dev-dreame-d10plus-gen2-rld32gd"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Unbrick works on one robot; error-30 fix one room tested",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-25; both commits co-authored by Claude; ships AGENTS.md and PROMPT.md so owners can be walked through by an AI."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dominicboettger-besenrein",
+      "name": "besenrein",
+      "url": "https://github.com/DominicBoettger/besenrein",
+      "devices": [
+        "dev-eureka-j15maxultra"
+      ],
+      "stars": 2,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Beta: vacuum/mop runs and signed updates on one J15 Max Ultra",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Rust; ~6.6-8.8 MB RSS vs Valetudo ~83 MB measured on robot; commits co-authored by Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ctsite-chiribridge32",
+      "name": "ChiriBridge32",
+      "url": "https://github.com/ctsite/ChiriBridge32",
+      "devices": [
+        "dev-roborock-s5max"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32-S3 bridge: Roborock protocol 1.0 robots to web UI, HomeKit/Matter, MQTT; maps still need cloud",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-30; grew out of homebridge-roborock-vacuum."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-denshepelev-dreame-roborock-lds-lidar-ros2",
+      "name": "dreame-roborock-lds-lidar-ros2",
+      "url": "https://github.com/denshepelev/dreame-roborock-lds-lidar-ros2",
+      "devices": [
+        "dev-dreame-l10-lds-lidar"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Python driver verified on a Dreame L10 lidar; ROS 2 roadmap",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-30."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dmihai95-dreame-h11-reverse-engineering",
+      "name": "dreame-h11-reverse-engineering",
+      "url": "https://github.com/dmihai95/dreame-h11-reverse-engineering",
+      "devices": [
+        "dev-dreame-h11-gd32f303"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Dumps + E3 mechanism found; no clean fix",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Open request for help."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-abdumutalipabay0-itwalks",
+      "name": "itwalks",
+      "url": "https://github.com/abdumutalipabay0/itwalks",
+      "devices": [],
+      "stars": 12,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "3D-printed 12-servo ESP32 quadruped + Claude Code skill/MCP that edits the design",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-23; 85 of 107 commits co-authored by Claude Opus. MG996R build ~$440 per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bie-is-ee-mg996pro",
+      "name": "MG996PRO",
+      "url": "https://github.com/Bie-is-EE/MG996PRO",
+      "devices": [
+        "dev-towerpro-mg996r"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "rising",
+      "works": "V1.0 hardware + Dynamixel 2.0 firmware with TTL OTA",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-19; 36 commits; Bilibili build video."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bornaradusin-wallyos",
+      "name": "WallyOS",
+      "url": "https://github.com/bornaradusin/WallyOS",
+      "devices": [
+        "dev-anki-vector-1gen"
+      ],
+      "stars": 12,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Personal Vector firmware on WireOS base, v1.4.7",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-20; companion wire-pod-homeassistant repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-malejmarabu-ev3-bricked",
+      "name": "ev3-bricked",
+      "url": "https://github.com/malejmarabu/ev3-bricked",
+      "devices": [
+        "dev-lego-ev3-31313"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-25",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SD-boot Linux 7.3.1 OS for EV3 with IDE plugins and Android remote",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-24; 11 of 14 commits co-authored by copilot-swe-agent."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-duckducktw-ev3lab-opensilver",
+      "name": "ev3lab-opensilver",
+      "url": "https://github.com/duckducktw/ev3lab-opensilver",
+      "devices": [
+        "dev-lego-ev3-31313"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Decompiled EV3 Lab Silverlight app in browser; editor shell works, drag-drop and download WIP",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Agent task briefs and reports (AGY_REPORT) in repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-4v3n0-dji-n3-adb-keypad",
+      "name": "dji-n3-adb-keypad",
+      "url": "https://github.com/4v3n0/dji-n3-adb-keypad",
+      "devices": [
+        "dev-dji-goggles-n3"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Windows + Android/Wear OS remote menu control over root ADB (fw 0900 only)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Needs existing root ADB; checks device/firmware before sending."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-imfpv-im-tap",
+      "name": "IM-TAP",
+      "url": "https://github.com/IMFPV/IM-TAP",
+      "devices": [
+        "dev-dji-goggles3-e3t",
+        "dev-dji-goggles-integra"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Experimental root mod: native O4 stream over USB",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-17; all 7 commits co-authored by Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-bolgerru-cozmo-desk-assistant",
+      "name": "cozmo-desk-assistant",
+      "url": "https://github.com/bolgerru/cozmo-desk-assistant",
+      "devices": [
+        "dev-anki-cozmo"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Cozmo voice desk assistant on Windows via pycozmo; no Anki cloud",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "23 of 24 commits co-authored by Claude Opus; Whisper + Kokoro offline voice."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-furktunay-drive-your-vacuum",
+      "name": "drive-your-vacuum",
+      "url": "https://github.com/furktunay/drive-your-vacuum",
+      "devices": [
+        "dev-roborock-q7b-s031apro"
+      ],
+      "stars": 15,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Drive a Roborock from keyboard through an AI-built Blender model of the home",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "One commit; the AI step is user's own agent drawing the home."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-georgezeng997-rv1106-lidar-robot-vacuum",
+      "name": "rv1106-lidar-robot-vacuum",
+      "url": "https://github.com/GeorgeZeng997/rv1106-lidar-robot-vacuum",
+      "devices": [],
+      "stars": 0,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Open-hardware RV1106 vacuum mainboard; digital EVT only, no physical bring-up",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "KiCad 10 + Build123d; CERN-OHL-P."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-misaelzse-esp-fpv",
+      "name": "esp-fpv",
+      "url": "https://github.com/misaelzse/esp-fpv",
+      "devices": [],
+      "stars": 7,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32-C5 receives 5.8 GHz analog video, ESP32-C3 sends ExpressLRS; bench only",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Created 2026-12-29 (public); 185 commits; up to 320x240 NTSC."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-checkelmann-roomba-local-bridge",
+      "name": "roomba-local-bridge",
+      "url": "https://github.com/checkelmann/roomba-local-bridge",
+      "devices": [
+        "dev-irobot-roomba-combo-j7plus"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "HA add-on: one-time cloud import, then local MQTT",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "25 of 40 commits co-authored by Claude."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-s1m0n-x-x3_sendway",
+      "name": "x3_SendWay",
+      "url": "https://github.com/s1m0n-x/x3_SendWay",
+      "devices": [
+        "dev-segway-ninebot-x3-display"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Untested alpha VESC package",
+      "ai_assisted": false,
+      "score": 2,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Speculative."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-pausabater13-drone-gps-free",
+      "name": "drone-gps-free",
+      "url": "https://github.com/pausabater13/drone-gps-free",
+      "devices": [
+        "dev-generic-e88-wifi-drone"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Optical-flow hold works briefly; missions locked off",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "notes": [
+        {
+          "date": "2026-12-31",
+          "text": "Depth Anything V2 + NanoDet on Mac."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -42295,6 +43247,20 @@
       "title": "coreboot + CrabEFI images for APU2/APU3 and CWWK CW-ADLN-NAS",
       "date": "2026-12-15",
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "disc-github-dmihai95-dreame-h11-e3-help",
+      "url": "https://github.com/dmihai95/dreame-h11-reverse-engineering",
+      "title": "Dreame H11 E3 fault with healthy battery: dumps and help request",
+      "date": "2026-12-30",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "disc-github-hudden01-xfel-odd-block-damage",
+      "url": "https://github.com/hudden01/Dream-Vacuum-Unbrick-Unlock",
+      "title": "Stock xfel damages every odd block on the D10 Plus Gen 2 NAND (how the robot was bricked)",
+      "date": "2026-12-25",
+      "first_seen": "2026-12-31"
     }
   ]
 }

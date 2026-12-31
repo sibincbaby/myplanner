@@ -1,6 +1,6 @@
 # India Acquisition Watchlist
 
-_Updated 2026-12-30_
+_Updated 2026-12-31_
 
 | Device | SoC | What it unlocks | India price | Priority | Last verified |
 |---|---|---|---|---|---|
@@ -19,9 +19,10 @@ _Updated 2026-12-30_
 | Proscenic M6 Pro (3irobotix CRL-200S platform) | CRL-200S: GD32 motor controller MCU + Delta-2D lidar (per VacuumTiger README); main SoC not verified today | Valetudo (CRL-200S family), VacuumTiger/SangamIO + vacuum_ros2_bridge (ROS 2) | not checked | high | 2026-12-08 |
 | Blue Star smart-ready inverter split AC | Tuya MCU protocol on display board (MCU not identified) | bluestar-ac-esphome (ESP32-C3 ESPHome) | not checked | high | 2026-12-26 |
 | Amazon Echo Show 5 (1st gen, 2019, checkers, H23K37) | MediaTek MT8163 class | T, E, C, H, O, 5,  , (, o, p, t, i, o, n, a, l,  , L, i, n, u, x,  , 6, ., 1, 8, ), ,,  , e, c, h, o, -, s, h, o, w, -, d, e, b, i, a, n,  , (, D, e, b, i, a, n,  , 1, 3,  , o, n,  , 4, ., 9, ., 3, 3, 7,  , k, e, r, n, e, l, ), ,,  , L, i, n, e, a, g, e, O, S | not checked | high | 2026-12-28 |
+| TowerPro MG996R hobby servo (and clones) | replacement board: WCH CH32V203F8U6 (RISC-V) | MG996PRO (Dynamixel Protocol 2.0 bus servo conversion) | not checked | high | 2026-12-31 |
 | Drobo 5N 5-bay NAS | Marvell Armada XP MV78460 | drobo-5n kit: Debian 13 armhf from stock U-Boot (georgestephanis/drobo-5n) | not checked | medium | 2026-11-25 |
 | Ecovacs Deebot T20 Omni | Rockchip RK3326 (4x Cortex-A35) | ecovacs-t20-local-control (root via iot/p2p/shell, HA ~60 entities, local map) | not checked | medium | 2026-11-26 |
-| DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600), Shramko Goggles Link (PC display + head tracking), natartos / toolya, OpenDJI (ADB root, Sparrow2 SDR, analog RX, mod loader), OpenGoggles (persistent root + analog menu, fw 1600), OpenG3 (boot-persistent mod loader, fw 1600), free-visor (analog RX research prototype), G3AR (AR race gates, runtime root), OpenOFDM (HDZero-compatible OFDM RX on Sparrow2 DSP), fpvOS/Open8030 RX mod (bench alpha) | not checked | medium | 2026-12-24 |
+| DJI Goggles 3 | 4x Cortex-A55 (DJI E3T platform) | tinkerglass mod platform (fw 01.00.1600), Shramko Goggles Link (PC display + head tracking), natartos / toolya, OpenDJI (ADB root, Sparrow2 SDR, analog RX, mod loader), OpenGoggles (persistent root + analog menu, fw 1600), OpenG3 (boot-persistent mod loader, fw 1600), free-visor (analog RX research prototype), G3AR (AR race gates, runtime root), OpenOFDM (HDZero-compatible OFDM RX on Sparrow2 DSP), fpvOS/Open8030 RX mod (bench alpha) | not checked | medium | 2026-12-31 |
 | Mersive Solstice Pod Gen3 (SP8096) | Qualcomm Snapdragon 820 / APQ8096 (MSM8996), Kryo + Adreno 530 | Stock Android 7.1.1 debloated to Android TV box (erikb-lab), LineageOS 22.2 / Android 15 on Linux 4.4.302, Mainline Linux 6.12.22 + Debian 12 with HDMI-in capture, OpenPod local collaboration/signage suite, One-KVM PoE+ IP-KVM on mainline 6.12.22 (birwin88) | not checked | medium | 2026-12-11 |
 | BMW/MINI NBT Evo head unit (iDrive 5/6; also Toyota GR Supra A90) | TI OMAP5 (Cortex-A15) per nbt-evo-homebrew; QNX 6.5 | NBT Manager, NBTApps, nbt-evo-homebrew, nbtevo-carplay-advanced, nbt-evo-wired-carplay, supra-native-hud | not checked | medium | 2026-12-26 |
 | PSA/Stellantis NAC head unit | NXP i.MX6 | root via open-my-nac USB usbserial overflow, psa-nac-toolbox (wireless/fullscreen AA, tried on 42.01.72.32), NAC Wave 4 WHD fullscreen CarPlay/AA v0.3.16 | not checked | medium | 2026-12-26 |
@@ -42,7 +43,7 @@ _Updated 2026-12-30_
 | Sophos XGS 2300 firewall | x86 host + Marvell OCTEON TX NPU on PCIe (177d:a300) | pfSense CE + xgs_octep, Linux xgs-octeon-linux | not checked | medium | 2026-12-02 |
 | QNAP TS-328 | Realtek RTD1296 (4x Cortex-A53) | ts328-unchained (Linux 6.18 + Debian 12) | not checked | medium | 2026-12-02 |
 | ASUS Chromebook CM1406 | MediaTek MT8189 (Kompanio 540), Mali-G57 MC2 | Kali ARM64 USB scripts (untested on hardware), Permux (Debian 13, Panfrost/PanVK, hw video decode), skywalker-arch (Arch Linux ARM dual-boot) | not checked | medium | 2026-12-30 |
-| DJI Goggles N3 | not verified (Verisilicon vc8000e/vc8000d codec blocks) | N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods), OpenDJI (ADB root, Sparrow2 SDR, analog RX), OpenOFDM (extremely experimental, fw 0900) | not checked | medium | 2026-12-24 |
+| DJI Goggles N3 | not verified (Verisilicon vc8000e/vc8000d codec blocks) | N3 ROOT control deck (session-only root, 1080p60 goggles-to-PC video, /vendor mods), OpenDJI (ADB root, Sparrow2 SDR, analog RX), OpenOFDM (extremely experimental, fw 0900) | not checked | medium | 2026-12-31 |
 | DJI Agras T100 LiDAR (MID360-agras) | not verified | mid360_agras_t100_lidar_driver (C++/ROS 2/FAST-LIO), T100-LiDAR (sdcnm, gandizm), mid360-agras-tools | not checked | medium | 2026-12-03 |
 | Ola Electric S1 Pro Gen 2 (Android dashboard) | Qualcomm Snapdragon 625 (msm8953) per S1Mods | S1Mods, OpenDash (beta) | not checked | medium | 2026-12-05 |
 | IK Multimedia ToneX One guitar pedal | Arm Cortex-M7 class MCU, 600 MHz (per tonex-one-cfw docs; exact part not verified) | tonex-one-cfw (Neural Amp Modeler A2-Lite captures, 2 amps, cab IRs, EQ, reverb) | not checked | medium | 2026-12-06 |
@@ -70,8 +71,8 @@ _Updated 2026-12-30_
 | MISIRUN C17 smartwatch (Kospet Magic3 relative) | Nordic nRF52840 | P, e, b, b, l, e, O, S,  , (, c, 1, 7, -, w, a, t, c, h, -, p, o, r, t, ), ,,  , E, s, p, r, u, i, n, o | not checked | medium | 2026-12-28 |
 | ESP32-S3 boards (e.g. Waveshare ESP32-S3-LCD-1.28) | Espressif ESP32-S3 | esphazigbeegw (Zigbee via SDR), NoModem (LTE/NR, receive-only scanner), esp32-sdr-rs, ESP-SDR | not checked | medium | 2026-12-29 |
 | Roborock S5 Max |  | Valetudo, VacuumTiger SangamIO driver (feat/roborock-s5max branch) | not checked | medium | 2026-12-10 |
-| Mova V50 |  | Valetudo, mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 2026-12-10 |
-| Eureka J15 Max |  | Valetudo | not checked | medium | 2026-11-25 |
+| Mova V50 |  | Valetudo, mova-local-ha (cloud stand-in, stock firmware, V50 Ultra fw 4.3.9) | not checked | medium | 2026-12-31 |
+| Eureka J15 Max |  | Valetudo | not checked | medium | 2026-12-31 |
 | Meta (Oculus) Quest 1 | Qualcomm Snapdragon 835 |  | not checked | medium | 2026-12-15 |
 | Xiaomi TV Box S (2nd Gen) | Amlogic S905X4 (4xA55) | Ubuntu 26.10 kernel 6.18.59 from USB (PoC), Armbian 26.11 trixie (6.18.67-ophub) server/LXQt builds | not checked | medium | 2026-12-19 |
 | Amazon Kindle Paperwhite 3 (7th gen) / 4 (10th gen) |  | Inkwell (Alpine userspace, offline SmolLM2 via llama.cpp), KOReader, Verso | not checked | medium | 2026-12-20 |
@@ -123,9 +124,10 @@ _Updated 2026-12-30_
 | Sonoff Zigbee Bridge Pro (ZBBridge-P) | ESP32 + Zigbee module | NamiBridge32, Tasmota | not checked | medium | 2026-12-29 |
 | ASUS RT-AX55 (AX1800) | Broadcom BCM6755 | RT-AX55-OpenWrt 0.1.0 (unofficial, build-it-yourself) | not checked | medium | 2026-12-30 |
 | Lenovo IdeaPad Slim 3 Chromebook (quigon) | MediaTek Kompanio 540 (MT8189), Mali-G57 | Arch Linux ARM + Omarchy (zoan37), quigon kernel patches reused by Permux | not checked | medium | 2026-12-30 |
+| Qihoo 360 S7 robot vacuum | Rockchip RK3308 (4x Cortex-A35) | Root via MaskROM (qihoo-360-s7-hacking), Local Go webapp with MQTT/HA (same repo) | not checked | medium | 2026-12-31 |
 | Sunmi V2 handheld Android POS | MediaTek (exact part not verified) | Magisk-rooted stock (Android 7.1), TWRP (requires root) | not checked | medium | 2026-11-29 |
 | QUBO Q400 smart air purifier |  | qubo-local-bridge (cloud path tested; local path via DNS redirect + private CA) | not checked | medium | 2026-12-26 |
-| Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 2026-11-26 |
+| Anki Cozmo | not verified | PyCozmo (app-less SDK); cozmo-stack (C#/.NET reliable-UDP stack, private WIP); cozmo-roverd | not checked | medium | 2026-12-31 |
 | Hanshow Stellar-L3N ESL | Telink TLSR8359 | stellar-prog (pogo fixture + web flasher) | not checked | medium | 2026-12-01 |
 | Qubo Smart Wi-Fi Video Doorbell Pro | unknown | ha-qubo-doorbell (local P2P stream, needs Qubo account) | not checked | medium | 2026-12-01 |
 | Jio Set-Top Box JMSD200A | Amlogic (model not verified) | JioSTB-JMSD200A-Unlock (ADB, debloat) | not checked | medium | 2026-12-02 |
@@ -135,6 +137,8 @@ _Updated 2026-12-30_
 | Honeywell EDA51 enterprise handheld | not verified (aboot partitions suggest Qualcomm) | Magisk 31.1 root (stock) | not checked | medium | 2026-12-18 |
 | Qubo 10A Smart Plug HSP02 | ESP32 + metering IC | QOmeter (offline BLE app; stock firmware) | not checked | medium | 2026-12-22 |
 | Intel NUC6i5SYH / SYK (NUC6i5SYB board) | Intel Core i5-6260U (Skylake-U) | coreboot + EDK2 (MrChromebox UEFIPAYLOAD) | not checked | medium | 2026-12-30 |
+| LEGO MINDSTORMS EV3 brick (31313) | not verified today | ev3dev, Bricked OS (Linux 7.3.1, SD boot), EV3 Lab in browser (OpenSilver port, WIP) | not checked | medium | 2026-12-31 |
+| Dreame L10 / Roborock S8 Plus / Red RV-RL6100S LDS lidar module | n/a | dreame-roborock-lds-lidar-ros2 (Python driver, protocol doc) | not checked | medium | 2026-12-31 |
 | JioFiber ONT router (EcoNet EN7528 family) | EcoNet EN7528 (MIPS32) | persistent LAN-only Dropbear SSH (jiofiber-ssh) | not checked | medium | 2026-12-30 |
 | Zyxel PMG5617-R20B (Airtel GPON) | Realtek RTL9607C | ZyExtend (on-stock add-on, beta) | not checked | medium | 2026-12-30 |
 | Nokia FastMile AOD311NK (Airtel 5G outdoor) | ARMv7 (exact SoC not checked) | AOD311NK Console (needs existing root) | not checked | medium | 2026-12-30 |
