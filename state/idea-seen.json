@@ -4290,5 +4290,13 @@
   {
     "app": "Zoom to Teams recurring-meeting switchover ('Meeting Switcher'): live Outlook series converted to Teams before the Zoom contract ends",
     "date_seen": "2027-01-01"
+  },
+  {
+    "app": "Microsoft To Do to Planner switchover ('To Do Mover'): every user's lists, steps and repeating tasks rebuilt in Planner before the apps retire on 30 June 2027",
+    "date_seen": "2027-01-02"
+  },
+  {
+    "app": "Zoom Phone to Teams Phone switchover ('Call Flow Mover'): menus, call queues, opening hours and holidays rebuilt in Teams",
+    "date_seen": "2027-01-02"
   }
 ]
