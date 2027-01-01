@@ -4282,5 +4282,13 @@
   {
     "app": "Business Central Financial Reports (row and column definitions, formerly Account Schedules), with Management Reporter / FRx definitions as the migration input: 'Statement Builder'",
     "date_seen": "2026-12-31"
+  },
+  {
+    "app": "Google Groups to Microsoft 365 switchover ('Group Mover'): each group rebuilt as the right Exchange object with its posting, moderation and outside-member rules",
+    "date_seen": "2027-01-01"
+  },
+  {
+    "app": "Zoom to Teams recurring-meeting switchover ('Meeting Switcher'): live Outlook series converted to Teams before the Zoom contract ends",
+    "date_seen": "2027-01-01"
   }
 ]
