@@ -510,7 +510,7 @@
       "model": "V2",
       "revision": "ex-Deliveroo units (Australia) per repo",
       "sector": "E",
-      "soc": "MediaTek (exact part not verified)",
+      "soc": "MediaTek MT6739",
       "ram": "not verified",
       "storage": "not verified",
       "connectivity": "Wi-Fi/4G (not verified per unit)",
@@ -522,25 +522,30 @@
       "secure_boot": "MTK auth file needed for SP Flash Tool",
       "alt_firmware": [
         "Magisk-rooted stock (Android 7.1)",
-        "TWRP (requires root)"
+        "TWRP (requires root)",
+        "Debloated stock via dm-verity-off boot.img (sunmi-v2-deliveroo-unlock)"
       ],
       "power": "battery",
-      "evidence": "experimental",
+      "evidence": "proven",
       "india_price": {
         "inr": null,
         "source_url": null,
         "checked": null
       },
       "acquisition_priority": "medium",
-      "score": 5,
-      "confidence": "low",
+      "score": 6,
+      "confidence": "medium",
       "status": "new",
       "first_seen": "2026-11-20",
-      "last_verified": "2026-11-29",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-11-20",
           "text": "Community repo dafish7/Sunmi-v2-Firmware- (73 stars, last push 2024-08-03) documents root + TWRP; firmware hosted off-GitHub. V2 Pro specific unlock not verified. Sunmi devices are common in Indian retail; used price not checked."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "MATERIAL: The-Chri/sunmi-v2-deliveroo-unlock (2026-12-31) frees MDM-locked ex-Deliveroo V2 units: SoC confirmed MT6739 (board SP3900_MB_PCB_V1, Android 7.1.1 user build); mtkclient BROM backup, strip managed apps from system.img while keeping the printer service woyou.aidlservice.jiuiv5, remove 'verify' from fstab in boot.img to stop dm-verity reverting changes, then authorise ADB. Field-tested on one unit."
         }
       ],
       "id": "dev-sunmi-v2"
@@ -1212,7 +1217,7 @@
         "checked": null
       },
       "first_seen": "2026-11-22",
-      "last_verified": "2026-12-20",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-11-22",
@@ -1225,6 +1230,10 @@
         {
           "date": "2026-12-20",
           "text": "tiramisu (2026-12-17) claims runtime kernel root on Quest 2 too; unverified."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "MATERIAL: QuestUnlocker v2.3.0 adds a Quest 2 engine for build 52371960023100150 (critical unlock via keymaster TA). README itself warns the Quest 2 unlock is unreliable."
         }
       ]
     },
@@ -4534,11 +4543,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-01",
           "text": "ZBee154 build verified; live Zigbee pairing not yet tested (README 2026-11-30)."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Related: the 154R-N (C3HB) variant now has RE notes showing stock OTA is AES-128 encrypted; see dev-hanshow-nebular-154r-n-c3hb. steanlab/zbee-ota (2026-12-25) gives a unified Z2M OTA feed for ZBee154/213/350/420/437."
         }
       ]
     },
@@ -9456,7 +9469,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-28",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-09",
@@ -9469,6 +9482,10 @@
         {
           "date": "2026-12-28",
           "text": "2026-12-25 JIOSTB-Android-17-Ported installer for Franklin OS r20 (AOSP 17 TV) with TWRP backup and auto-rollback; r20 daily on one C200, D200 tested once by ROM author; installer only simulated."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Update: prnvitx-ctrl/Jio-stb-gapps (2026-12-30, 8 stars) gives a Fastboot-free, TWRP-free bootloader unlock + systemless Magisk + Android TV 11 GApps over network ADB; JHSD200 build 11.3.46 primary tested. Xevanta/FranklinGApps (2026-12-30) covers B200 V5/C200 V5/D200 V3 with a similar flow."
         }
       ]
     },
@@ -14375,7 +14392,7 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-20",
-      "last_verified": "2026-12-27",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-20",
@@ -14384,6 +14401,10 @@
         {
           "date": "2026-12-27",
           "text": "More runtime-root ports appeared 2026-12-23..27 (BingsuQuest3sRoot for 3S, Raynox, custard for Quest 2). Bingsu README says patched on newest kernel as of 2026-12-25; Raynox says discontinued for lack of a reliable CVE. Still no persistent root."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "MATERIAL: GoshaByte/Quest3Unlocker (QuestUnlocker v2.3.0, 73 stars, pushed 2026-12-31) claims a persistent bootloader unlock across 27 Quest 3 builds via a keymaster64 ROP write after temporary root (tiramisu or Cranberry), flashing patched boot + vbmeta. Wipes data. Secure Boot stays on; never flash xbl/abl/tz. Single developer, not independently reproduced here."
         }
       ]
     },
@@ -15004,7 +15025,7 @@
       "confidence": "medium",
       "status": "recommended",
       "first_seen": "2026-12-09",
-      "last_verified": "2026-12-28",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-21",
@@ -15013,6 +15034,10 @@
         {
           "date": "2026-12-28",
           "text": "2026-12-25 JIOSTB-Android-17-Ported installer for Franklin OS r20 (AOSP 17 TV) with TWRP backup and auto-rollback; r20 daily on one C200, D200 tested once by ROM author; installer only simulated."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Update: Jio-stb-gapps lists JHSC200 and JHSB200 as supported on matching Android 11 g12a builds (JHSD200 is the tested one)."
         }
       ]
     },
@@ -17325,7 +17350,8 @@
       "secure_boot": "",
       "alt_firmware": [
         "imagotag-v300-esp32 (WIP: ESP32 drives panel, stock MCU held in reset)",
-        "imagotag-v300-zigbee (Zigbee2MQTT device, erases factory firmware)"
+        "imagotag-v300-zigbee (Zigbee2MQTT device, erases factory firmware)",
+        "gecko-slide (standalone BLE slideshow)"
       ],
       "power": "5x CR2450",
       "evidence": "proven",
@@ -17335,11 +17361,11 @@
         "checked": "2026-12-25"
       },
       "acquisition_priority": "low",
-      "score": 6,
+      "score": 7,
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-25",
-      "last_verified": "2026-12-29",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-25",
@@ -17348,6 +17374,10 @@
         {
           "date": "2026-12-29",
           "text": "Material change: thmgpl/imagotag-v300-zigbee (2026-12-25) works on coin cells, climate screen via Z2M; 720x256 four-colour panel."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Update: thmgpl's Zigbee firmware renamed to ses-imagotag-v300-zigbee-firmware and released v0.2.4 (2026-12-29) and v0.2.5 (2026-12-30) with OTA over Zigbee and A/B rollback. Separately steanlab/gecko-slide (v2.0.0-rc1, 150 commits since 2026-11-08) is a standalone BLE slideshow firmware with NFC-gated access; Enivseven toolkit adds a GU510 Display Studio PWA."
         }
       ]
     },
@@ -19147,11 +19177,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-28",
-      "last_verified": "2026-12-28",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-28",
           "text": "375 commits in 4 days by obra; reader, newspaper and AI-session client over Tailscale. Also experimental ports for EEGO A4 and Xteink X4."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Update: a second firmware, ryancarlmercer/metalio-eink4-plus-firmware (v0.9.0, 2026-12-22..31), dual-boots alongside stock in ota_1 and documents e-ink driver, TCA9555 buttons and FT6336U touch; all 37 commits Claude co-authored."
         }
       ]
     },
@@ -21609,6 +21643,597 @@
         {
           "date": "2026-12-31",
           "text": "v0.1-alpha 'statically verified, untested' VESC LispBM package that keeps the stock X3 dash over CAN with a VESC replacing the stock ESC."
+        }
+      ]
+    },
+    {
+      "id": "dev-sunmi-p2-t6900",
+      "name": "Sunmi P2 (T6900) Android payment terminal",
+      "maker": "Sunmi",
+      "model": "P2",
+      "revision": "T6900, 8 GB eMMC",
+      "sector": "E",
+      "soc": "MediaTek MT6739",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/4G (per unit)",
+      "interfaces": [
+        "USB",
+        "built-in thermal printer"
+      ],
+      "bootloader": "Unlocked via mtkclient BROM (function key + battery out)",
+      "secure_boot": "MTK BROM exploit bypasses",
+      "alt_firmware": [
+        "Stock B1691 with restrictions removed, optional Magisk 30.7 (markovavia/sunmi-p2-firmware)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "markovavia/sunmi-p2-firmware v1.0 (2026-12-26): one-run Windows installer, BROM backup, unlock, Aurora Store, OTA disabled. Payment functions stop working. Tested on author's terminal only."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-nebular-154r-n-c3hb",
+      "name": "Hanshow Nebular 154R-N (C3HB) 1.54-inch BWR e-paper label",
+      "maker": "Hanshow",
+      "model": "Nebular 154R-N",
+      "revision": "C3HB",
+      "sector": "E",
+      "soc": "Telink TLSR825x-family (marked HS9118, CHIPID 0x5562)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "2.4 GHz proprietary",
+      "interfaces": [
+        "SWS"
+      ],
+      "bootloader": "SWS read/write",
+      "secure_boot": "Stock OTA downlink AES-128 with per-deployment key",
+      "alt_firmware": [
+        "OpenEPaperLink (wired flash)"
+      ],
+      "power": "coin cell",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "DerImWaldWohnt/hanshow-nebular-154r-re (2026-12-27): display/command layer documented from an SWS dump; OTA control of stock tags blocked by AES-128 downlink. Negative result worth knowing."
+        }
+      ]
+    },
+    {
+      "id": "dev-solum-newton-m3-29-nrf52811",
+      "name": "SoluM Newton M3 2.9-inch BWR label (2.4 GHz, nRF52811)",
+      "maker": "SoluM",
+      "model": "Newton M3 2.9",
+      "revision": "nRF52811 variant, hwType 0x33",
+      "sector": "E",
+      "soc": "Nordic nRF52811",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE (custom port)",
+      "interfaces": [
+        "SWD",
+        "UART"
+      ],
+      "bootloader": "SWD",
+      "secure_boot": "",
+      "alt_firmware": [
+        "openepaperlink-ble (BLE transport port, experimental)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "FerdiFuchs64/openepaperlink-ble (2026-12-26): OEPL over BLE to an ESP32-S3 AP; an earlier build drew images, later builds unvalidated."
+        }
+      ]
+    },
+    {
+      "id": "dev-solum-newton-m3-29-cc1310",
+      "name": "SoluM Newton M3 2.9-inch BWR label (sub-GHz, CC1310, EL029D3WRA)",
+      "maker": "SoluM",
+      "model": "Newton M3 2.9 EL029D3WRA",
+      "revision": "CC1310 variant, hwType 0x33",
+      "sector": "E",
+      "soc": "TI CC1310F128",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Sub-GHz 868/915 MHz",
+      "interfaces": [
+        "UART bootloader",
+        "JTAG"
+      ],
+      "bootloader": "Serial/OpenOCD first flash",
+      "secure_boot": "",
+      "alt_firmware": [
+        "Tag_FW_CC1310_Newton_M3 (OpenEPaperLink, OTA after first flash)"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "fl0eb/Tag_FW_CC1310_Newton_M3 v1.1 (2026-12-29); tested in 868 MHz band. Same hwType as nRF52811 variant: wrong OTA file can brick."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-polaris-pro-420qn",
+      "name": "Hanshow Polaris Pro 420 QN 4.2-inch BWRY label (HSEL3_04_20M_32)",
+      "maker": "Hanshow",
+      "model": "Polaris Pro 420 QN",
+      "revision": "HSEL3_04_20M_32",
+      "sector": "E",
+      "soc": "Telink TLSR8359/825x",
+      "ram": "",
+      "storage": "",
+      "connectivity": "BLE",
+      "interfaces": [
+        "SWS",
+        "NFC ST25DV"
+      ],
+      "bootloader": "Wired first flash",
+      "secure_boot": "",
+      "alt_firmware": [
+        "pigment420 (BLE photo frame)",
+        "ZBee420 (Zigbee)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "steanlab/pigment420 (2026-12-29): standalone 4-colour photo frame with Web Bluetooth console, ported from badge437."
+        }
+      ]
+    },
+    {
+      "id": "dev-hanshow-nebular-pro-266q",
+      "name": "Hanshow Nebular Pro 266Q 2.66-inch 4-colour label",
+      "maker": "Hanshow",
+      "model": "Nebular Pro 266Q",
+      "revision": "152x296 4-colour",
+      "sector": "E",
+      "soc": "Telink TLSR (SWS)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "2.4 GHz",
+      "interfaces": [
+        "SWS",
+        "UART"
+      ],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "esl-v300-nebular-toolkit (experimental drivers)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Enivseven/esl-v300-nebular-toolkit (2026-12-29) has experimental Nebular drivers and Pico SWS capture tools; state report in repo."
+        }
+      ]
+    },
+    {
+      "id": "dev-zebra-kr203",
+      "name": "Zebra KR203 / TTP 2000-7000 kiosk printers (KPL)",
+      "maker": "Zebra",
+      "model": "KR203, TTP 2110/2130/7030",
+      "revision": "discontinued",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "kpl-printer (userspace ESC/POS + IPP bridge, untested on hardware)"
+      ],
+      "power": "mains",
+      "evidence": "theoretical",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "low",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "CountParadox/kpl-printer (2026-12-29) written from Zebra manuals and tested only against its own emulator. Surplus kiosk printers could become networked receipt printers."
+        }
+      ]
+    },
+    {
+      "id": "dev-essl-zkteco-adms-terminals",
+      "name": "eSSL / ZKTeco ADMS-capable biometric attendance terminals",
+      "maker": "eSSL / ZKTeco",
+      "model": "ADMS (PUSH) models",
+      "revision": "varies",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet/Wi-Fi",
+      "interfaces": [
+        "Ethernet",
+        "Wiegand"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "Biometric Bridge (self-hosted ADMS server)"
+      ],
+      "power": "12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "medium",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Biometric Bridge v1.0.0 (2027-01-01) replaces vendor cloud/software; tested with one device. eSSL units are very common in Indian offices, so surplus supply is plausible (no listing checked)."
+        }
+      ]
+    },
+    {
+      "id": "dev-aritech-ats-classic",
+      "name": "Aritech / Interlogix ATS Classic alarm panel",
+      "maker": "Aritech / Interlogix / UTC",
+      "model": "ATS Classic",
+      "revision": "",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "RS485 keypad bus, RS232",
+      "interfaces": [
+        "RS485",
+        "RS232"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "ATSGateway (ESP32-S3 keypad emulator to MQTT)",
+        "ATSConnect (RS232)"
+      ],
+      "power": "mains+battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "HPdeVries/ATSGateway (2026-12-30) joins the keypad bus as a RAS; arming off by default. Claude Opus co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-siemens-s7-1200-1500",
+      "name": "Siemens S7-1200 / S7-1500 PLCs (S7CommPlus)",
+      "maker": "Siemens",
+      "model": "S7-1200 / S7-1500",
+      "revision": "CPU 1211C/1215C/1511-1/1512SP tested",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Ethernet (S7CommPlus, TLS 1.3)",
+      "interfaces": [
+        "PROFINET"
+      ],
+      "bootloader": "n/a",
+      "secure_boot": "n/a",
+      "alt_firmware": [
+        "s7commplus-lean/-go/-c/-rust (open client implementations)"
+      ],
+      "power": "24 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "gijzelaerr/s7commplus-lean v0.3.0: machine-checked Lean 4 codecs; client reads/writes real CPUs incl. SessionKey and TLS 1.3 sessions. Not for production plants."
+        }
+      ]
+    },
+    {
+      "id": "dev-adyen-android-terminals",
+      "name": "Adyen Android payment terminals",
+      "maker": "Adyen",
+      "model": "Android terminals (models not listed in README)",
+      "revision": "",
+      "sector": "E",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi/4G",
+      "interfaces": [],
+      "bootloader": "locked",
+      "secure_boot": "vendor-signed apps",
+      "alt_firmware": [
+        "Mini mPOS (runs as an Adyen terminal app)"
+      ],
+      "power": "battery",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "astiskala/minimpos v2.3.5 (pushed 2026-12-31): open-source POS app on the terminal itself via Adyen's app platform. Not a jailbreak; needs an Adyen account."
+        }
+      ]
+    },
+    {
+      "id": "dev-defafon-wifi-board",
+      "name": "Defafon Wi-Fi intercom board (ESP-based)",
+      "maker": "Sergey Pushkin design",
+      "model": "Defafon Wi-Fi",
+      "revision": "",
+      "sector": "B",
+      "soc": "ESP (exact chip per board)",
+      "ram": "",
+      "storage": "",
+      "connectivity": "Wi-Fi",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "open (esptool)",
+      "secure_boot": "none",
+      "alt_firmware": [
+        "esp-ha-defafon (ESPHome)"
+      ],
+      "power": "intercom line",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 3,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "zwulf1k/esp-ha-defafon (2026-12-31) replaces stock firmware with ESPHome for coordinate-matrix apartment intercoms (Russia). Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "dev-vw-rns510",
+      "name": "Volkswagen RNS-510 navigation head unit",
+      "maker": "VW / Technisat",
+      "model": "RNS-510",
+      "revision": "firmware 900-6276",
+      "sector": "F",
+      "soc": "",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [],
+      "bootloader": "",
+      "secure_boot": "",
+      "alt_firmware": [
+        "RNS510-Firmware-Host (runs stock Java HMI on a PC with a C++ navcore stand-in)"
+      ],
+      "power": "12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "medium",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "krcenov/RNS510-Firmware-Host (2026-12-28 to 2027-01-01): 51/52 commits Claude co-authored; all 32 bootable discs tried."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-galaxy-s24-ultra-sm-s928b",
+      "name": "Samsung Galaxy S24 Ultra (SM-S928B, Snapdragon)",
+      "maker": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "revision": "SM-S928B",
+      "sector": "A",
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "Unlock via One UI 7 bootloader written to toolsfv (pre-Dec-2026 firmware only)",
+      "secure_boot": "Knox trips permanently",
+      "alt_firmware": [
+        "toolsfv unlock (rabaimor/s24u-unlock)",
+        "OneUnlock app"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "low",
+      "score": 5,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "rabaimor/s24u-unlock (2026-12-28): worked on the author's phone; one irreversible write can hard-brick. README says Samsung's December 2026 build closes it. CVE-2026-25302 named by OneUnlock, not independently confirmed."
+        }
+      ]
+    },
+    {
+      "id": "dev-samsung-galaxy-z-fold6-sm-f956b",
+      "name": "Samsung Galaxy Z Fold 6 (SM-F956B)",
+      "maker": "Samsung",
+      "model": "Galaxy Z Fold 6",
+      "revision": "SM-F956B",
+      "sector": "A",
+      "soc": "Qualcomm Snapdragon 8 Gen 3",
+      "ram": "",
+      "storage": "",
+      "connectivity": "",
+      "interfaces": [
+        "USB-C"
+      ],
+      "bootloader": "toolsfv unlock reported",
+      "secure_boot": "Knox trips",
+      "alt_firmware": [
+        "OneUnlock (F956BXXU2BYGB pinned)"
+      ],
+      "power": "battery",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": "2027-01-01"
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "s24u-unlock README links plomens/fold6-toolsfv-unlock; that repo was not reachable today. OneUnlock pins firmware F956BXXU2BYGB."
         }
       ]
     }
@@ -24598,7 +25223,7 @@
       "devices": [
         "dev-drobo-5n"
       ],
-      "stars": 5,
+      "stars": 10,
       "last_commit": "2026-11-12",
       "archived": false,
       "momentum": "steady",
@@ -24607,11 +25232,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Created 2026-11-11. Claude Code wrote most scripts and the boot stub over ~24 h active time (9-12 Nov 2026); human did all hardware work. Ships an Agent Skill."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Re-verified: 10 stars (was 5), last push 2026-11-12; no new code."
         }
       ]
     },
@@ -24622,8 +25251,8 @@
       "devices": [
         "dev-dlink-dns320l-a"
       ],
-      "stars": 18,
-      "last_commit": "2026-11-24",
+      "stars": 34,
+      "last_commit": "2026-12-31",
       "archived": false,
       "momentum": "rising",
       "works": "Beta alt firmware, flashes from stock/Alt-F web UI, self-updates",
@@ -24631,11 +25260,15 @@
       "score": 7,
       "confidence": "medium",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Fork of Alt-F; README: all code, builds, tests and docs by Claude, owner tested on real box."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Re-verified: 34 stars (was 18), pushed 2026-12-31, still active."
         }
       ]
     },
@@ -24646,8 +25279,8 @@
       "devices": [
         "dev-netgear-readynas-duo-v1"
       ],
-      "stars": 0,
-      "last_commit": "2026-11-19",
+      "stars": 2,
+      "last_commit": "2026-12-21",
       "archived": false,
       "momentum": "steady",
       "works": "Linux 6.18 from USB via RAIDiator relay; SMB3/NFS; experimental",
@@ -24655,11 +25288,15 @@
       "score": 5,
       "confidence": "low",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Created 2026-11-16. One NAS validated."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Re-verified: 2 stars, pushed 2026-12-21; small activity."
         }
       ]
     },
@@ -24670,7 +25307,7 @@
       "devices": [
         "dev-seagate-nas-2bay-srpd20"
       ],
-      "stars": 10,
+      "stars": 11,
       "last_commit": "2026-11-19",
       "archived": false,
       "momentum": "steady",
@@ -24679,11 +25316,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Created 2026-11-03. One unit tested."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Re-verified: 11 stars, last push 2026-11-19; no change."
         }
       ]
     },
@@ -40728,12 +41369,12 @@
     {
       "id": "proj-github-thmgpl-imagotag-v300-zigbee",
       "name": "imagotag-v300-zigbee",
-      "url": "https://github.com/thmgpl/imagotag-v300-zigbee",
+      "url": "https://github.com/thmgpl/ses-imagotag-v300-zigbee-firmware",
       "devices": [
         "dev-sesimagotag-v300-gu510"
       ],
       "stars": 0,
-      "last_commit": "2026-12-25",
+      "last_commit": "2026-12-30",
       "archived": false,
       "momentum": "steady",
       "works": "works on coin cells",
@@ -40741,11 +41382,15 @@
       "score": 6,
       "confidence": "medium",
       "first_seen": "2026-12-29",
-      "last_verified": "2026-12-29",
+      "last_verified": "2027-01-01",
       "notes": [
         {
           "date": "2026-12-29",
           "text": "EFR32FG22 Zigbee firmware; erases factory firmware."
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Renamed to thmgpl/ses-imagotag-v300-zigbee-firmware (same HEAD 75fb23e). Released v0.2.4 (2026-12-29) and v0.2.5 (2026-12-30)."
         }
       ]
     },
@@ -42594,6 +43239,607 @@
           "text": "Depth Anything V2 + NanoDet on Mac."
         }
       ]
+    },
+    {
+      "id": "proj-github-the-chri-sunmi-v2-deliveroo-unlock",
+      "name": "sunmi-v2-deliveroo-unlock",
+      "url": "https://github.com/The-Chri/sunmi-v2-deliveroo-unlock",
+      "devices": [
+        "dev-sunmi-v2"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Field-tested guide (one unit)",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Italian guide; dm-verity off in boot.img is the key step; printer service kept."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-markovavia-sunmi-p2-firmware",
+      "name": "sunmi-p2-firmware",
+      "url": "https://github.com/markovavia/sunmi-p2-firmware",
+      "devices": [
+        "dev-sunmi-p2-t6900"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Tested on author's terminal",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "v1.0; 8/8 commits Claude Opus 5.5 co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-gecko-slide",
+      "name": "gecko-slide",
+      "url": "https://github.com/steanlab/gecko-slide",
+      "devices": [
+        "dev-sesimagotag-v300-gu510"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Working standalone firmware",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "v2.0.0-rc1; own BLE link layer on Silicon Labs RAIL; Web Bluetooth PWA."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-enivseven-esl-v300-nebular-toolkit",
+      "name": "esl-v300-nebular-toolkit",
+      "url": "https://github.com/Enivseven/esl-v300-nebular-toolkit",
+      "devices": [
+        "dev-sesimagotag-v300-gu510",
+        "dev-hanshow-nebular-pro-266q"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Tools + experimental drivers",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Single commit dump of sources and tests."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-derimwaldwohnt-hanshow-nebular-154r-re",
+      "name": "hanshow-nebular-154r-re",
+      "url": "https://github.com/DerImWaldWohnt/hanshow-nebular-154r-re",
+      "devices": [
+        "dev-hanshow-nebular-154r-n-c3hb"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "RE notes; OTA to stock blocked",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "SWS dumps have ~1% byte errors; use multiple reads."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ferdifuchs64-openepaperlink-ble",
+      "name": "openepaperlink-ble",
+      "url": "https://github.com/FerdiFuchs64/openepaperlink-ble",
+      "devices": [
+        "dev-solum-newton-m3-29-nrf52811"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-26",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Experimental",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Consolidated from a 108-commit dev repo."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-fl0eb-tag-fw-cc1310-newton-m3",
+      "name": "Tag_FW_CC1310_Newton_M3",
+      "url": "https://github.com/fl0eb/Tag_FW_CC1310_Newton_M3",
+      "devices": [
+        "dev-solum-newton-m3-29-cc1310"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Works (868 MHz tested)",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "v1/v1.1 built by GitHub Actions; Claude co-authored commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-zbee-ota",
+      "name": "zbee-ota",
+      "url": "https://github.com/steanlab/zbee-ota",
+      "devices": [
+        "dev-hanshow-nebular-154"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Working OTA index",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Unified Zigbee2MQTT OTA feed for five ZBee tag families."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-steanlab-pigment420",
+      "name": "pigment420",
+      "url": "https://github.com/steanlab/pigment420",
+      "devices": [
+        "dev-hanshow-polaris-pro-420qn"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Firmware 420-0.2",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Port of badge437."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-countparadox-kpl-printer",
+      "name": "kpl-printer",
+      "url": "https://github.com/CountParadox/kpl-printer",
+      "devices": [
+        "dev-zebra-kr203"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Untested on real hardware",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Claude Code co-authored; emulator-only testing."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ckcodex5-svg-biometric-bridge-adms-zkteco-essl",
+      "name": "biometric-bridge-adms-zkteco-essl",
+      "url": "https://github.com/ckcodex5-svg/biometric-bridge-adms-zkteco-essl",
+      "devices": [
+        "dev-essl-zkteco-adms-terminals"
+      ],
+      "stars": 0,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v1.0.0; tested with one device",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "All commits Claude Sonnet co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gijzelaerr-s7commplus-lean",
+      "name": "s7commplus-lean",
+      "url": "https://github.com/gijzelaerr/s7commplus-lean",
+      "devices": [
+        "dev-siemens-s7-1200-1500"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Works on real CPUs",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "148 commits, 43 Claude Opus 5.5 co-authored; Go/C/Rust siblings checked against it."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-gijzelaerr-s7commplus-go",
+      "name": "s7commplus-go",
+      "url": "https://github.com/gijzelaerr/s7commplus-go",
+      "devices": [
+        "dev-siemens-s7-1200-1500"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Conformance-checked",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-astiskala-minimpos",
+      "name": "minimpos",
+      "url": "https://github.com/astiskala/minimpos",
+      "devices": [
+        "dev-adyen-android-terminals"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Releases v2.3.x",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "463 commits since 2026-10-01."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-hpdevries-atsgateway",
+      "name": "ATSGateway",
+      "url": "https://github.com/HPdeVries/ATSGateway",
+      "devices": [
+        "dev-aritech-ats-classic"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Hobby; single commit",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "Dutch UI."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zwulf1k-esp-ha-defafon",
+      "name": "esp-ha-defafon",
+      "url": "https://github.com/zwulf1k/esp-ha-defafon",
+      "devices": [
+        "dev-defafon-wifi-board"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "steady",
+      "works": "ESPHome config",
+      "ai_assisted": true,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aronreid-ups-to-esp32",
+      "name": "ups-to-esp32",
+      "url": "https://github.com/aronreid/ups-to-esp32",
+      "devices": [],
+      "stars": 150,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v0.20.9; own board",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "high",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "ESP32-S3 NUT server for USB-only UPSes; sells My UPS Pal board."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-maverick1982-esp32-nut",
+      "name": "esp32-nut",
+      "url": "https://github.com/maverick1982/esp32-nut",
+      "devices": [],
+      "stars": 215,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v1.9.0",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "high",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "ESP32-S3/P4 NUT bridge; 345 of 455 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-krcenov-rns510-firmware-host",
+      "name": "RNS510-Firmware-Host",
+      "url": "https://github.com/krcenov/RNS510-Firmware-Host",
+      "devices": [
+        "dev-vw-rns510"
+      ],
+      "stars": 9,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Runs stock HMI on PC",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "51/52 commits Claude co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-ryancarlmercer-metalio-eink4-plus-firmware",
+      "name": "metalio-eink4-plus-firmware",
+      "url": "https://github.com/ryancarlmercer/metalio-eink4-plus-firmware",
+      "devices": [
+        "dev-metalio-eink4plus"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v0.9.0 dual-boot",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "All commits Claude Opus co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-goshabyte-quest3unlocker",
+      "name": "Quest3Unlocker",
+      "url": "https://github.com/GoshaByte/Quest3Unlocker",
+      "devices": [
+        "dev-meta-quest3-eureka",
+        "dev-meta-quest2"
+      ],
+      "stars": 73,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Claimed; Quest 2 path unreliable",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "QuestUnlocker v2.3.0 Windows exe; data wipe."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nonamebuilder-oneunlock",
+      "name": "oneunlock",
+      "url": "https://github.com/NoNameBuilder/oneunlock",
+      "devices": [
+        "dev-samsung-galaxy-s24-ultra-sm-s928b",
+        "dev-samsung-galaxy-z-fold6-sm-f956b"
+      ],
+      "stars": 9,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Debug-signed APK; 20 safety gates",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "23/23 commits co-authored."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rabaimor-s24u-unlock",
+      "name": "s24u-unlock",
+      "url": "https://github.com/rabaimor/s24u-unlock",
+      "devices": [
+        "dev-samsung-galaxy-s24-ultra-sm-s928b"
+      ],
+      "stars": 46,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Worked on one phone",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "CC-BY-4.0 guide."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-xevanta-franklingapps",
+      "name": "FranklinGApps",
+      "url": "https://github.com/Xevanta/FranklinGApps",
+      "devices": [
+        "dev-jio-jhsd200-franklin",
+        "dev-jio-jhsc200-franklin"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Guide; toolkit zip",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-prnvitx-ctrl-jio-stb-gapps",
+      "name": "Jio-stb-gapps",
+      "url": "https://github.com/prnvitx-ctrl/Jio-stb-gapps",
+      "devices": [
+        "dev-jio-jhsd200-franklin",
+        "dev-jio-jhsc200-franklin"
+      ],
+      "stars": 8,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "JHSD200 11.3.46 tested",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "medium",
+      "first_seen": "2027-01-01",
+      "last_verified": "2027-01-01",
+      "notes": [
+        {
+          "date": "2027-01-01",
+          "text": "43 commits."
+        }
+      ]
     }
   ],
   "discussions": [
@@ -43261,6 +44507,20 @@
       "title": "Stock xfel damages every odd block on the D10 Plus Gen 2 NAND (how the robot was bricked)",
       "date": "2026-12-25",
       "first_seen": "2026-12-31"
+    },
+    {
+      "id": "disc-github-rabaimor-s24u-dec-build-closes",
+      "url": "https://github.com/rabaimor/s24u-unlock",
+      "title": "S24 Ultra unlock guide: December 2026 build closes the toolsfv route; Fold 6 followed within a day",
+      "date": "2026-12-28",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "disc-github-derimwaldwohnt-154r-aes-downlink",
+      "url": "https://github.com/DerImWaldWohnt/hanshow-nebular-154r-re",
+      "title": "Hanshow 154R-N: stock OTA downlink is AES-128 with a per-deployment key; flash OEPL instead",
+      "date": "2026-12-27",
+      "first_seen": "2027-01-01"
     }
   ]
 }
