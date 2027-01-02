@@ -4298,5 +4298,9 @@
   {
     "app": "Zoom Phone to Teams Phone switchover ('Call Flow Mover'): menus, call queues, opening hours and holidays rebuilt in Teams",
     "date_seen": "2027-01-02"
+  },
+  {
+    "app": "Adobe Acrobat Sign to Docusign switchover ('Template Mover'): library templates rebuilt in Docusign with their fields, signer roles and conditions",
+    "date_seen": "2027-01-03"
   }
 ]
