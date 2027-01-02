@@ -6854,11 +6854,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-05",
-      "last_verified": "2026-12-05",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-12-05",
           "text": "Cluster map (altScreen) on this model per the repo table; other models need modified images; one dongle needed SPI recovery during development."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Firmware 26060818.7115.2 passes the iPhone map to the Volvo Sensus driver display with CarPlay Full (IHU 3.2, 2019 XC60); XUDA 2025 does not."
         }
       ]
     },
@@ -10517,7 +10521,7 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-12",
-      "last_verified": "2026-12-26",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-12-12",
@@ -10530,6 +10534,10 @@
         {
           "date": "2026-12-26",
           "text": "psa-nac-emulator (2026-12-25) runs NAC firmware under QEMU from own dump."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Nactopus (2026-12-28): homebrew app store/package manager for NAC, tested in emulator on Wave 4 fw 44.07.33.32 only; no in-car evidence yet."
         }
       ]
     },
@@ -13917,7 +13925,7 @@
       "secure_boot": "",
       "alt_firmware": [],
       "power": "vehicle 12 V",
-      "evidence": "hypothesis",
+      "evidence": "experimental",
       "india_price": {
         "inr": null,
         "source_url": null,
@@ -13928,11 +13936,15 @@
       "confidence": "low",
       "status": "new",
       "first_seen": "2026-12-19",
-      "last_verified": "2026-12-19",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-12-19",
           "text": "Fullscreen CarPlay/AA on NTG6 is an open question; time4cs repo collects evidence, no verified procedure as of 2026-12-17."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "MATERIAL: CyberNinjaNo9/MBUX-NTG6-Toolkit (2026-12-30) gives an open root path: PwnKit CVE-2021-4034 chained with CVE-2023-34404 (GCF injection) over a Raspberry Pi USB NCM gadget; ephemeral full-caps root shell; fullscreen CarPlay patch with backups and revert."
         }
       ]
     },
@@ -17683,11 +17695,15 @@
       "confidence": "medium",
       "status": "new",
       "first_seen": "2026-12-26",
-      "last_verified": "2026-12-26",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-12-26",
           "text": "Native wireless CarPlay on the unit (no dongle) works in one car at 2.4 GHz; 5 GHz never joined; uses the car's own Apple auth chip."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "New native apps on MHI2 (Dec 2026): MIBTube native YouTube (brisoleg), native sound editor (OneB1t), software DAB+ (devkapa), mib2h-toolchain builds without QNX SDK."
         }
       ]
     },
@@ -22236,6 +22252,370 @@
           "text": "s24u-unlock README links plomens/fold6-toolsfv-unlock; that repo was not reachable today. OneUnlock pins firmware F956BXXU2BYGB."
         }
       ]
+    },
+    {
+      "id": "dev-volvo-sensus-ihu-3x",
+      "name": "Volvo Sensus IHU 3.0/3.1/3.2 (SPA platform head unit)",
+      "maker": "Volvo Cars",
+      "model": "Sensus IHU (SPA1: XC90/XC60/S90/V90/S60/V60 c. 2016-2022)",
+      "revision": "IHU 3.0, 3.1, 3.2",
+      "sector": "F",
+      "soc": "ARM (exact SoC not verified today)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "USB, Wi-Fi hotspot, Bluetooth, cellular",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "No bootloader unlock needed: USB VBF install offered as a 'Gracenote update' accepts community app packages",
+      "secure_boot": "Not bypassed; app-level install path only",
+      "alt_firmware": [
+        "Homebrew (aaayd/SPAppstore)",
+        "CarPlay Full",
+        "SensusCarPlay",
+        "Android Auto+",
+        "Lysview",
+        "OpenIHU SDK"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 8,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Windows CE 7, ARM, Qt 5.1 per Android Auto+ description. Late Dec 2026: app store plus several full-screen (748x856) CarPlay/Android Auto apps installed from a FAT32 USB stick; car-tested by multiple owners. Not relevant for India acquisition (car itself)."
+        }
+      ]
+    },
+    {
+      "id": "dev-tesla-mcu2-intel-atom-a3950",
+      "name": "Tesla Intel MCU2 infotainment computer",
+      "maker": "Tesla",
+      "model": "MCU2 (Intel Atom)",
+      "revision": "Atom A3950; tested Model 3 China firmware 2026.26.200.11 and 2021 Model 3 fw 2026.2.11",
+      "sector": "F",
+      "soc": "Intel Atom A3950 (x86_64)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "USB, Wi-Fi, BLE, LTE",
+      "interfaces": [
+        "USB",
+        "Ethernet (internal)"
+      ],
+      "bootloader": "Requires existing root/SSH; no public root method in these repos",
+      "secure_boot": "Signed firmware; root method not covered",
+      "alt_firmware": [
+        "DooperJ/MCU2-CarPlay",
+        "AfeiFun/MCU2-CarPlay",
+        "CarWith-to-Tesla"
+      ],
+      "power": "vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 6,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Native wired CarPlay receiver (v1.0.1) running as root on MCU2; needs user-supplied MFi certificate and key. AMD/MCU3 not supported."
+        }
+      ]
+    },
+    {
+      "id": "dev-toyota-entune2-panasonic-dra74x",
+      "name": "Toyota Entune 2.0 head unit (Panasonic, TI DRA74x)",
+      "maker": "Panasonic for Toyota",
+      "model": "Entune 2.0, e.g. Panasonic 13.5CY 13TDANNA-DA11",
+      "revision": "Entune 2.0 DRA74x; firmware 0146 and 0167 verified",
+      "sector": "F",
+      "soc": "TI DRA74x (Jacinto 6)",
+      "ram": "not verified",
+      "storage": "eMMC",
+      "connectivity": "USB, Bluetooth",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "USB image install (OpenEntune v0.1.6 via balenaEtcher bmap image)",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "OpenEntune"
+      ],
+      "power": "vehicle 12 V",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "low",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "QNX Neutrino. OpenEntune: Android Auto working, CarPlay bench-verified on iPhone XS (iOS 18.7.13); speaker/mic hardware validation still open."
+        }
+      ]
+    },
+    {
+      "id": "dev-bmw-entrynav1-hu-entrynav",
+      "name": "BMW EntryNav1 (HU_ENTRYNAV)",
+      "maker": "BMW",
+      "model": "HU_ENTRYNAV",
+      "revision": "SW 130.026.001 (F31 LCI 2018)",
+      "sector": "F",
+      "soc": "NVIDIA Tegra 2 (dual Cortex-A9 1 GHz, VFPv3-D16, no NEON)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "USB, Bluetooth, MOST",
+      "interfaces": [
+        "USB",
+        "MOST"
+      ],
+      "bootloader": "Root SSH reported available by owner (method not in repos)",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "entrynav1-android-auto (PC-only so far)",
+        "entrynav-carplay (in-car experiments)"
+      ],
+      "power": "vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Linux glibc 2.15, GENIVI LayerManager. Wired CarPlay best run 2027-01-02: audio, picture and iDrive input together, not fully smooth."
+        }
+      ]
+    },
+    {
+      "id": "dev-bmw-nbt-evo-id4",
+      "name": "BMW/MINI NBT Evo with iDrive 4",
+      "maker": "BMW (Harman)",
+      "model": "NBT Evo ID4",
+      "revision": "Software NBTevo_C14484J, D15182I, D15252I, E15351B, E15413A tested",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "HDD/flash",
+      "connectivity": "USB, Wi-Fi hotspot, Bluetooth",
+      "interfaces": [
+        "USB",
+        "ENET"
+      ],
+      "bootloader": "Needs root SSH first; project does not provide it",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "NBT-EVO-ID4-AACP",
+        "myEVO4Apps"
+      ],
+      "power": "vehicle",
+      "evidence": "proven",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 7,
+      "confidence": "medium",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "AA/CarPlay on stock screen with iDrive controller, wired or wireless; owner reports in ~10 cars (F20/F30/F32/F33/F36, MINI F54) for 1.7.x-1.8.3. Separate from dev-bmw-nbt-evo-id5-id6."
+        }
+      ]
+    },
+    {
+      "id": "dev-hyundai-veloster-2014-lg-nav",
+      "name": "Hyundai Veloster 2014 LG factory navigation head unit",
+      "maker": "LG for Hyundai",
+      "model": "2014 Veloster navigation unit (Korea, PYL trim)",
+      "revision": "one unit/firmware build only",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "USB",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "Native app install on WinCE (method documented for one unit)",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "veloster-link"
+      ],
+      "power": "vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Windows CE. Drives a Carlinkit CPC200-CCPA dongle from a native app in the DMB source slot; wired and wireless CarPlay work in car (2027-01-01). Author warns builds are firmware-exact."
+        }
+      ]
+    },
+    {
+      "id": "dev-ottocast-p3-pro-pcs61",
+      "name": "Ottocast P3 Pro AI box",
+      "maker": "Ottocast",
+      "model": "P3 Pro (PCS61)",
+      "revision": "Android 13",
+      "sector": "F",
+      "soc": "Qualcomm SM6225 (Snapdragon 680)",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "USB, Wi-Fi, Bluetooth, GPS",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "Rooted with Magisk v31.1 (root method not in this tutorial); EDL backup used",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "Native Android Auto on the box (KN RoleFix module, unreleased)"
+      ],
+      "power": "USB from car",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "medium",
+      "score": 6,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Runs Google Android Auto 16.9.666314 on the box itself with Open Headunit as receiver; proven on one box in a Toyota Yaris. Carlinkit/Ottocast boxes are sold in India; price not checked."
+        }
+      ]
+    },
+    {
+      "id": "dev-vw-delphi-mib2-dm-3q0035864c",
+      "name": "VW Delphi MIB2 Discover Media (STD2Nav)",
+      "maker": "Delphi for VW",
+      "model": "3Q0 035 864 C",
+      "revision": "firmware MST2_EU_VW_P0879D",
+      "sector": "F",
+      "soc": "not verified",
+      "ram": "not verified",
+      "storage": "SD card",
+      "connectivity": "USB, Wi-Fi, Bluetooth",
+      "interfaces": [
+        "USB",
+        "SD"
+      ],
+      "bootloader": "Runs delphi.sh from SD (activator) or root shell",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "mib2-delphi-airplay"
+      ],
+      "power": "vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 4,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "AirPlay screen mirroring receiver on the radio, tried in one VW Polo GTI 2019 only."
+        }
+      ]
+    },
+    {
+      "id": "dev-audi-mhi2q-apq8064",
+      "name": "Audi MHI2Q (MIB2 High, Qualcomm)",
+      "maker": "Harman for Audi",
+      "model": "MHI2Q",
+      "revision": "QNX 6.5",
+      "sector": "F",
+      "soc": "Qualcomm APQ8064 (Snapdragon 602A), Adreno 320",
+      "ram": "not verified",
+      "storage": "not verified",
+      "connectivity": "USB, Wi-Fi, LTE",
+      "interfaces": [
+        "USB"
+      ],
+      "bootloader": "not covered",
+      "secure_boot": "not verified",
+      "alt_firmware": [
+        "qnx65-adreno-gfx (Mesa freedreno A3xx GLES 3.0 port)"
+      ],
+      "power": "vehicle",
+      "evidence": "experimental",
+      "india_price": {
+        "inr": null,
+        "source_url": null,
+        "checked": null
+      },
+      "acquisition_priority": "none",
+      "score": 5,
+      "confidence": "low",
+      "status": "watching",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Open GLES 3.0 / EGL 1.4 userspace driver over stock QNX GSL kernel interface (qnx65-adreno-gfx)."
+        }
+      ]
     }
   ],
   "projects": [
@@ -25344,11 +25724,15 @@
       "score": 4,
       "confidence": "high",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Guide for an upstream OpenWrt target."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Re-verified: 1 star, last push 2026-11-19, not archived; no change."
         }
       ]
     },
@@ -25407,8 +25791,8 @@
       "devices": [
         "dev-google-onhub-tgr1900"
       ],
-      "stars": 154,
-      "last_commit": "2026-11-24",
+      "stars": 240,
+      "last_commit": "2027-01-02",
       "archived": false,
       "momentum": "rising",
       "works": "OpenWrt APs adopted by a UniFi controller; 5 devices tested",
@@ -25416,11 +25800,15 @@
       "score": 8,
       "confidence": "medium",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Created 2026-11-13, 154 stars in 12 days. Never applies Ubiquiti firmware; auto-rollback on failure."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Re-verified: 154 -> 240 stars, pushed 2027-01-01; added FT-EAP on Enterprise WLANs, Cudy WR3000 v1 tested."
         }
       ]
     },
@@ -25431,8 +25819,8 @@
       "devices": [
         "dev-h3c-nx30-ipq50xx"
       ],
-      "stars": 13,
-      "last_commit": "2026-11-17",
+      "stars": 36,
+      "last_commit": "2027-01-01",
       "archived": false,
       "momentum": "rising",
       "works": "Web-recovery U-Boot for IPQ50xx routers; browser installer for H3C",
@@ -25440,11 +25828,15 @@
       "score": 5,
       "confidence": "medium",
       "first_seen": "2026-11-25",
-      "last_verified": "2026-11-25",
+      "last_verified": "2027-01-02",
       "notes": [
         {
           "date": "2026-11-25",
           "text": "Created 2026-11-08."
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Re-verified: 13 -> 36 stars; BootBridge BB2-R12 / v0.4.1 (2027-01-01), NX54 recovery trial, MIBIB preset validation."
         }
       ]
     },
@@ -43840,6 +44232,530 @@
           "text": "43 commits."
         }
       ]
+    },
+    {
+      "id": "proj-github-x119-openihu",
+      "name": "OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "devices": [
+        "dev-volvo-sensus-ihu-3x"
+      ],
+      "stars": 470,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "rising",
+      "works": "SDK v0.1 runs in emulator, untested in car; fullscreen CarPlay patch scripts reproduce car-tested build",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Community hub for Sensus apps after Volvo retired HERE-based apps. Builds on sls13n/sensus-sdk."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aaayd-spappstore",
+      "name": "SPAppstore",
+      "url": "https://github.com/aaayd/SPAppstore",
+      "devices": [
+        "dev-volvo-sensus-ihu-3x"
+      ],
+      "stars": 389,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Installs in car as 'Homebrew' via Gracenote USB update; IHU 3.0/3.1 must avoid <=1.1.3 (boot loops)",
+      "ai_assisted": true,
+      "score": 8,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Created 2026-12-24; 232 commits; 75 Claude Opus 5.6 co-author trailers; README says 'almost entirely written by an LLM'."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-nis057489-sensus_fullscreen_carplay",
+      "name": "Sensus_Fullscreen_Carplay",
+      "url": "https://github.com/nis057489/Sensus_Fullscreen_Carplay",
+      "devices": [
+        "dev-volvo-sensus-ihu-3x"
+      ],
+      "stars": 110,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Full-screen 748x856 CarPlay up to 60 fps, map on driver display (experimental); IHU 3.0/3.1/3.2",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "73 commits since 2026-12-26; 84 Claude Opus 5.6 trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-klusekp-sensuscarplay-source",
+      "name": "SensusCarPlay-Source",
+      "url": "https://github.com/klusekP/SensusCarPlay-Source",
+      "devices": [
+        "dev-volvo-sensus-ihu-3x"
+      ],
+      "stars": 99,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Independent CarPlay receiver (based on LIVI) works by cable in car; wireless not working yet",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "1.0.21-beta; 129 commits; 42 Claude Opus 5.6 trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-aaayd-sensusandroidautoplus",
+      "name": "SensusAndroidAutoPlus",
+      "url": "https://github.com/aaayd/SensusAndroidAutoPlus",
+      "devices": [
+        "dev-volvo-sensus-ihu-3x"
+      ],
+      "stars": 74,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Android Auto full screen, cable or Wi-Fi, IHU 3.0-3.2",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "GPL-3.0, based on openauto-prodigy/aasdk; LLM-written per README."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zephyre195-lysviewv2.0",
+      "name": "lysviewv2.0",
+      "url": "https://github.com/Zephyre195/lysviewv2.0",
+      "devices": [
+        "dev-volvo-sensus-ihu-3x"
+      ],
+      "stars": 106,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Dashboard with CarPlay/AA full view on IHU 3.2; beta for IHU 3.0",
+      "ai_assisted": false,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Also promotes paid Northdial service."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-dooperj-mcu2-carplay",
+      "name": "MCU2-CarPlay",
+      "url": "https://github.com/DooperJ/MCU2-CarPlay",
+      "devices": [
+        "dev-tesla-mcu2-intel-atom-a3950"
+      ],
+      "stars": 159,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v1.0.1 wired+wireless CarPlay in author's car; needs root and own MFi cert",
+      "ai_assisted": true,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "33 Claude Opus 5.6 trailers in 35 commits."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-afeifun-mcu2-carplay",
+      "name": "MCU2-CarPlay",
+      "url": "https://github.com/AfeiFun/MCU2-CarPlay",
+      "devices": [
+        "dev-tesla-mcu2-intel-atom-a3950"
+      ],
+      "stars": 61,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Fork: fullscreen/card, P-gear USB screen mirroring, day/night sync; source only",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "0.9.4-rc.1."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-victorhall6055-carwith-to-tesla",
+      "name": "CarWith-to-Tesla",
+      "url": "https://github.com/VictorHall6055/CarWith-to-Tesla",
+      "devices": [
+        "dev-tesla-mcu2-intel-atom-a3950"
+      ],
+      "stars": 11,
+      "last_commit": "2026-12-30",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Xiaomi CarWith (ICCOA CarLink) receiver v0.1.0, research snapshot",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Verified on 2021 Model 3 fw 2026.2.11 only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-cyberninjano9-mbux-ntg6-toolkit",
+      "name": "MBUX-NTG6-Toolkit",
+      "url": "https://github.com/CyberNinjaNo9/MBUX-NTG6-Toolkit",
+      "devices": [
+        "dev-mercedes-mbux-ntg6-hu6"
+      ],
+      "stars": 31,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Root via public CVE chain + fullscreen CarPlay patch",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Needs Raspberry Pi 4B/5/Zero 2 W as USB NCM gadget."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-cars-done-nbt-evo-id4-aacp",
+      "name": "NBT-EVO-ID4-AACP",
+      "url": "https://github.com/cars-done/NBT-EVO-ID4-AACP",
+      "devices": [
+        "dev-bmw-nbt-evo-id4"
+      ],
+      "stars": 108,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "AA/CarPlay on NBT Evo ID4, runs in ~10 owner cars (1.8.1)",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "PolyForm NC / GPL-3.0 dual licence; 1.8.4 PC-only."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-coltb45-openentune",
+      "name": "OpenEntune",
+      "url": "https://github.com/ColtB45/OpenEntune",
+      "devices": [
+        "dev-toyota-entune2-panasonic-dra74x"
+      ],
+      "stars": 24,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "rising",
+      "works": "v0.1.6 pre-release; AA working, CarPlay bench-verified",
+      "ai_assisted": false,
+      "score": 7,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Open app platform daemon for QNX Entune 2.0."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-sirnumb-entrynav1-android-auto",
+      "name": "entrynav1-android-auto",
+      "url": "https://github.com/SirNumb/entrynav1-android-auto",
+      "devices": [
+        "dev-bmw-entrynav1-hu-entrynav"
+      ],
+      "stars": 9,
+      "last_commit": "2027-01-01",
+      "archived": false,
+      "momentum": "steady",
+      "works": "PC/QEMU only; not confirmed on real unit",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Pure C AA client with Tegra 2 NVOMX decoding + QEMU IDEmu."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-entrynav-dev-entrynav-carplay",
+      "name": "entrynav-carplay",
+      "url": "https://github.com/entrynav-dev/entrynav-carplay",
+      "devices": [
+        "dev-bmw-entrynav1-hu-entrynav"
+      ],
+      "stars": 4,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Best in-car run 2027-01-02: audio+picture+input, not smooth",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "F31 LCI 2018."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-prometheus-fyr-veloster-link",
+      "name": "veloster-link",
+      "url": "https://github.com/prometheus-fyr/veloster-link",
+      "devices": [
+        "dev-hyundai-veloster-2014-lg-nav"
+      ],
+      "stars": 3,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Wired+wireless CarPlay in car 2027-01-01; AA untested",
+      "ai_assisted": true,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "17 Claude Opus 5.6 trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-largewoodenspoon-native-android-auto-ai-box",
+      "name": "native-android-auto-ai-box",
+      "url": "https://github.com/largewoodenspoon/native-android-auto-ai-box",
+      "devices": [
+        "dev-ottocast-p3-pro-pcs61"
+      ],
+      "stars": 3,
+      "last_commit": "2026-12-27",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Proven on one P3 Pro; RoleFix Magisk module not yet released",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Written 2026-12-26; XDA thread 4814970."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-rootedetc-nactopus",
+      "name": "Nactopus",
+      "url": "https://github.com/rootedetc/Nactopus",
+      "devices": [
+        "dev-psa-stellantis-nac-imx6"
+      ],
+      "stars": 9,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Emulator only (Wave 4 44.07.33.32)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "MIT."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-zhengnanli-round-gauge",
+      "name": "round-gauge",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "devices": [],
+      "stars": 146,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "ESP32-S3 AMOLED 1.75 round gauge with BLE OBD and offline PMTiles map",
+      "ai_assisted": true,
+      "score": 6,
+      "confidence": "medium",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "37 of 38 commits carry Claude Opus 5.6 trailers."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-mrvelic-qnx65-adreno-gfx",
+      "name": "qnx65-adreno-gfx",
+      "url": "https://github.com/mrvelic/qnx65-adreno-gfx",
+      "devices": [
+        "dev-audi-mhi2q-apq8064"
+      ],
+      "stars": 0,
+      "last_commit": "2026-12-29",
+      "archived": false,
+      "momentum": "steady",
+      "works": "Mesa freedreno A3xx GLES3 port + Android Adreno shim on QNX 6.5",
+      "ai_assisted": false,
+      "score": 5,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Uses luka-dev/qnx65-armv7-toolchain."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-orzech1994-mib2-delphi-airplay",
+      "name": "mib2-delphi-airplay",
+      "url": "https://github.com/orzech1994/mib2-delphi-airplay",
+      "devices": [
+        "dev-vw-delphi-mib2-dm-3q0035864c"
+      ],
+      "stars": 1,
+      "last_commit": "2026-12-28",
+      "archived": false,
+      "momentum": "steady",
+      "works": "One car (Polo GTI 2019) only",
+      "ai_assisted": true,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "proj-github-oox0241-sketch-zcarplay-zkplay-zeekr",
+      "name": "ZCarPlay-ZKPlay-Zeekr",
+      "url": "https://github.com/oox0241-sketch/ZCarPlay-ZKPlay-Zeekr",
+      "devices": [],
+      "stars": 31,
+      "last_commit": "2027-01-02",
+      "archived": false,
+      "momentum": "rising",
+      "works": "Claims rootless CarPlay APK for Zeekr 8295 cockpits; unverified",
+      "ai_assisted": false,
+      "score": 3,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": "Links to commercial download site; treat as speculative."
+        }
+      ]
+    },
+    {
+      "id": "proj-github-brisoleg-mib2-high-native-youtube",
+      "name": "mib2-high-native-youtube",
+      "url": "https://github.com/brisoleg/mib2-high-native-youtube",
+      "devices": [
+        "dev-vw-mib2-high-mhi2-mu1367"
+      ],
+      "stars": 10,
+      "last_commit": "2026-12-31",
+      "archived": false,
+      "momentum": "rising",
+      "works": "MIBTube native YouTube on Discover Pro 9.2 (QNX)",
+      "ai_assisted": false,
+      "score": 4,
+      "confidence": "low",
+      "first_seen": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "notes": [
+        {
+          "date": "2027-01-02",
+          "text": ""
+        }
+      ]
     }
   ],
   "discussions": [
@@ -44521,6 +45437,20 @@
       "title": "Hanshow 154R-N: stock OTA downlink is AES-128 with a per-deployment key; flash OEPL instead",
       "date": "2026-12-27",
       "first_seen": "2027-01-01"
+    },
+    {
+      "id": "disc-xda-native-aa-ottocast-p3-pro",
+      "url": "https://xdaforums.com/t/guide-native-android-auto-running-on-an-ai-box-ottocast-p3-pro-no-phone-in-the-session.4814970/",
+      "title": "[GUIDE] Native Android Auto running on an AI box (Ottocast P3 Pro)",
+      "date": "2026-12-26",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "id": "disc-github-klusekp-sensuscarplay-issues",
+      "url": "https://github.com/klusekP/SensusCarPlay-Source/issues",
+      "title": "SensusCarPlay owner reports (V60 MY2020 connect workaround, IHU 3.1 reports)",
+      "date": "2026-12-31",
+      "first_seen": "2027-01-02"
     }
   ]
 }
